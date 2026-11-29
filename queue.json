@@ -61,7 +61,14 @@
       "t101d_thumbnail": false,
       "t101d_published": "2026-11-28T19:44:30+04:00",
       "t101d_playlist": true,
-      "t101d_note": "Found already on Tech101Daily (uploaded 19:44 Dubai, not recorded in queue.json by that run); recorded by the 22:41 run. Thumbnail not applied (channel not allowed yet)."
+      "t101d_note": "Found already on Tech101Daily (uploaded 19:44 Dubai, not recorded in queue.json by that run); recorded by the 22:41 run. Thumbnail not applied (channel not allowed yet).",
+      "rtl_long_id": "gfi19Tf5rt4",
+      "rtl_short_id": "IBxKmtgGJBM",
+      "rtl_long_title": "How a Microcontroller Runs Your Code — Full Explainer | Tech 101 Ep 2",
+      "rtl_short_title": "One Address Lights This LED #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 3,
@@ -80,7 +87,14 @@
       "drive_backup": true,
       "t101d_status": "failed",
       "t101d_attempts": 1,
-      "t101d_error": "2026-11-28 22:41 run: Zapier YouTube upload_video (long-form, from Drive file 1Pz1h4_J6IU5SFoeZfGoxTgLVNpc5lWVC via Zapier hydrate link) returned 'This action has been throttled without retry' twice; a third try was blocked. Nothing was uploaded (Tech101Daily uploads list checked). Retry next run."
+      "t101d_error": "2026-11-28 22:41 run: Zapier YouTube upload_video (long-form, from Drive file 1Pz1h4_J6IU5SFoeZfGoxTgLVNpc5lWVC via Zapier hydrate link) returned 'This action has been throttled without retry' twice; a third try was blocked. Nothing was uploaded (Tech101Daily uploads list checked). Retry next run.",
+      "rtl_long_id": "jpD48p_Gz8I",
+      "rtl_short_id": "UnVY26AQVKQ",
+      "rtl_long_title": "What Happens When You Press a Key — Full Explainer | Tech 101 Ep 3",
+      "rtl_short_title": "Your Keyboard Never Sends the Letter A #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 4,
@@ -96,7 +110,14 @@
       "long_length": "9:33",
       "short_seconds": 43,
       "note": "Remade 2026-11-28 at full length in the rotating styles. Not uploaded to YouTube (uploads paused pending a possible move to a new channel).",
-      "drive_backup": true
+      "drive_backup": true,
+      "rtl_long_id": "tGAsTFbKo8Q",
+      "rtl_short_id": "bLnyhSrYD1c",
+      "rtl_long_title": "Your PC Asks Every Device 'Who Are You?' (How USB Enumeration Works)",
+      "rtl_short_title": "Every USB Device Starts at Address Zero #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 5,
@@ -112,7 +133,14 @@
       "long_length": "8:18",
       "short_seconds": 38,
       "note": "Remade 2026-11-28 at full length in the rotating styles. Not uploaded to YouTube (uploads paused pending a possible move to a new channel).",
-      "drive_backup": true
+      "drive_backup": true,
+      "rtl_long_id": "ULUrJyVVoms",
+      "rtl_short_id": "kjecPRrUwkE",
+      "rtl_long_title": "How Chips Talk to Each Other (UART vs SPI vs I2C)",
+      "rtl_short_title": "Three Ways Chips Talk to Each Other #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 6,
@@ -120,7 +148,14 @@
       "status": "published",
       "long_id": "L_-kANzmOhM",
       "short_id": "tFq2lOvDY8k",
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "FYKfNZzFFAc",
+      "rtl_short_id": "47NbeUhB23M",
+      "rtl_long_title": "Why Your LED Flickers Too Fast to See (How PWM Dims an LED)",
+      "rtl_short_title": "This Pin Can't Do Half #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 7,
@@ -132,7 +167,14 @@
       "long_title": "Your CPU Never Checks the Button (How Interrupts Really Work)",
       "short_title": "Your CPU Never Checks This Button #Shorts",
       "drive_backup": true,
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "b2mMwKEJulI",
+      "rtl_short_id": "IXjL-HYbQI4",
+      "rtl_long_title": "Your CPU Never Checks the Button (How Interrupts Really Work)",
+      "rtl_short_title": "Your CPU Never Checks This Button #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 8,
@@ -149,7 +191,14 @@
       "long_title": "Your Chip Plays a Guessing Game (How an ADC Really Works)",
       "short_title": "Your Chip Guesses 12 Times to Read a Voltage #Shorts",
       "drive_backup": true,
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "xNxB-5l9WGY",
+      "rtl_short_id": "i94IhIKMuRY",
+      "rtl_long_title": "Your Chip Plays a Guessing Game (How an ADC Really Works)",
+      "rtl_short_title": "Your Chip Guesses 12 Times to Read a Voltage #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 9,
@@ -176,7 +225,14 @@
       "published": "2026-11-26T15:42:33+04:00",
       "short_title": "Your Wi-Fi Wiggles 2.4 Billion Times a Second #Shorts",
       "drive_backup": true,
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "SNB6q6QrW14",
+      "rtl_short_id": "6KeGQ4Eff_4",
+      "rtl_long_title": "Where Are the Bits in a Radio Wave? (How Wi-Fi & Bluetooth Work)",
+      "rtl_short_title": "Your Wi-Fi Wiggles 2.4 Billion Times a Second #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 11,
@@ -193,7 +249,14 @@
       "published": "2026-11-26T18:26:06+04:00",
       "long_title": "Your Brakes Can't Wait Their Turn (What Is an RTOS?)",
       "short_title": "Your Brakes Can't Wait for the Dashboard #Shorts",
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "ZigUg_ij9pw",
+      "rtl_short_id": "CI5x9EMmp8k",
+      "rtl_long_title": "Your Brakes Can't Wait Their Turn (What Is an RTOS?)",
+      "rtl_short_title": "Your Brakes Can't Wait for the Dashboard #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 12,
@@ -210,7 +273,14 @@
       "short_title": "Your 3D Printer Never Checks Its Nozzle #Shorts",
       "drive_backup": true,
       "published": "2026-11-27T13:45:24+04:00",
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "zJm8dJ49bwM",
+      "rtl_short_id": "qUEepoOmV0U",
+      "rtl_long_title": "Your 3D Printer Can't See. It Counts. (How It Knows Where It Is)",
+      "rtl_short_title": "Your 3D Printer Never Checks Its Nozzle #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 13,
@@ -227,7 +297,14 @@
       "short_id": "xllSvyRSnpw",
       "published": "2026-11-27T13:44:41+04:00",
       "drive_backup": true,
-      "style": "blueprint"
+      "style": "blueprint",
+      "rtl_long_id": "XLPPHJmp_gM",
+      "rtl_short_id": "gtOI-_bYjrs",
+      "rtl_long_title": "Your Watch Reads Your Pulse With Light (How Heart Rate Sensors Work)",
+      "rtl_short_title": "Your Watch Reads Your Pulse With a Green Light #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 14,
@@ -266,7 +343,14 @@
         "thumb": "1Pw1qxEmpj89atvl8k9kb4fqKOi0X1TJo"
       },
       "drive_backup": true,
-      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep14 in 'Tech101 Video Log'."
+      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep14 in 'Tech101 Video Log'.",
+      "rtl_long_id": "H_9fastpOrU",
+      "rtl_short_id": "ltewv7AOxJw",
+      "rtl_long_title": "This Hand Doesn't Read Your Mind (How Prosthetic Hands Read Muscles)",
+      "rtl_short_title": "Your Bionic Hand Listens to Muscles, Not Your Mind #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 15,
@@ -306,7 +390,14 @@
         "thumb": "19Nyvyl5NoUOqEA1SnXUkmLT2ujRibgFF"
       },
       "drive_backup": true,
-      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep15 in 'Tech101 Video Log'."
+      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep15 in 'Tech101 Video Log'.",
+      "rtl_long_id": "NyH12QtzJI4",
+      "rtl_short_id": "_MRHnn-X3co",
+      "rtl_long_title": "Your Brain Speaks in Spikes (How Brain-Computer Interfaces Work)",
+      "rtl_short_title": "A Brain Implant Counts Spikes, Not Thoughts #Shorts",
+      "rtl_published": "2026-11-29",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 16,
