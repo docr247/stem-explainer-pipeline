@@ -30,9 +30,13 @@
       "t101d_error": "Custom thumbnail refused (channel not yet allowed to set custom thumbnails). Apply Drive file 1Rsyi7aLa0Z7pvr8C3--cZRgmActHT6x6 later.",
       "t101d_published": "2026-11-28T16:45:30+04:00",
       "t101d_playlist": true,
-      "rtl_long_id": null,
-      "rtl_short_id": null,
-      "rtl_error": "2026-11-29 10:45 Dubai: Zapier throttled YouTube upload twice; nothing uploaded to Ravi's Tech Lab. Retry next run."
+      "rtl_long_id": "IB4TQSShlNI",
+      "rtl_short_id": "L9z8ku0SI_4",
+      "rtl_long_title": "How a Computer Boots — Full Explainer | Tech 101 Ep 1",
+      "rtl_short_title": "Your PC Wakes Up Knowing One Thing #Shorts",
+      "rtl_published": "2026-11-29T16:46:00+04:00",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true
     },
     {
       "n": 2,
