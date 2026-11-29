@@ -267,7 +267,42 @@
     {
       "n": 15,
       "topic": "How do brain-computer interfaces decode thoughts?",
-      "status": "queued"
+      "status": "made",
+      "planned_for": "2026-11-29",
+      "format": "deep-dive",
+      "style": "paper",
+      "created": "2026-11-29",
+      "long_title": "Your Brain Speaks in Spikes (How Brain-Computer Interfaces Work)",
+      "short_title": "A Brain Implant Counts Spikes, Not Thoughts #Shorts",
+      "description": "Someone imagines reaching for a cup, and a cursor moves. Is the computer reading their mind? Not quite: it's reading the brain's electricity, and decoding intended movement from patterns of spikes.\n\n0:00 Reading minds?\n0:16 What we'll cover\n0:32 Step 1: The spark\n1:45 Step 2: Listening in\n3:18 Step 3: Cleaning up\n4:30 Step 4: Decoding\n6:05 Step 5: No surgery\n7:22 Step 6: The loop\n8:01 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does GPS actually know where you are?\n\n#BCI #BrainComputerInterface #Neuroscience #Neurotech #Engineering #Tech101",
+      "short_description": "A brain implant doesn't read thoughts: it counts spikes from neurons and decodes intended movement. Watch the full video, \"Your Brain Speaks in Spikes\", on Ravi's Tech Lab.\n\n#Shorts #BCI #Neuroscience #Neurotech #Engineering",
+      "tags": [
+        "brain-computer interface",
+        "BCI",
+        "neurotechnology",
+        "EEG",
+        "ECoG",
+        "neural implant",
+        "action potential",
+        "motor cortex",
+        "population vector",
+        "P300 speller",
+        "SSVEP",
+        "neural decoding",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Reading minds? / 0:16 What we'll cover / 0:32 Step 1: The spark / 1:45 Step 2: Listening in / 3:18 Step 3: Cleaning up / 4:30 Step 4: Decoding / 6:05 Step 5: No surgery / 7:22 Step 6: The loop / 8:01 Recap",
+      "long_length": "8:34",
+      "short_seconds": 39,
+      "drive_folder_id": "1J-goYbCqBLMs7V7BRaIrOUC8aM-j5Yn6",
+      "drive_date_folder_id": "142UxmtiI20uwfTvOlk_qeGNTWzIymsf4",
+      "drive_files": {
+        "long": "1QfHXBUtQE1-vNeOIoRfP6st6BmGkdI5w",
+        "short": "17CS_r44nQBDnNuqzd7XHREiZPO1IuS0d",
+        "thumb": "19Nyvyl5NoUOqEA1SnXUkmLT2ujRibgFF"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep15 in 'Tech101 Video Log'."
     },
     {
       "n": 16,
