@@ -225,11 +225,41 @@
     {
       "n": 14,
       "topic": "How does a prosthetic hand read muscle signals? (EMG)",
-      "status": "planned",
-      "planned_for": "2026-11-27",
-      "slot": 3,
+      "status": "made",
+      "planned_for": "2026-11-29",
       "format": "myth-buster",
-      "style": "chalk"
+      "style": "chalk",
+      "created": "2026-11-29",
+      "long_title": "This Hand Doesn't Read Your Mind (How Prosthetic Hands Read Muscles)",
+      "short_title": "Your Bionic Hand Listens to Muscles, Not Your Mind #Shorts",
+      "description": "A prosthetic hand opens and closes when its wearer wants it to, with no buttons. So does it read your mind? We test three popular myths about myoelectric hands.\n\n0:00 No buttons\n0:17 Three myths\n0:37 Myth 1: It reads your mind\n2:27 Step 2: The signal\n3:55 Myth 2: It measures force\n5:39 Step 4: Two muscles, one hand\n6:43 Myth 3: A sensor per finger\n8:24 Step 6: What's still hard\n9:08 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How do brain-computer interfaces decode thoughts?\n\n#EMG #Prosthetics #BionicHand #Biomedical #Engineering #Tech101",
+      "short_description": "A myoelectric prosthetic hand doesn't read your mind: it listens to the muscles in the forearm. Watch the full video, \"This Hand Doesn't Read Your Mind\", on Ravi's Tech Lab.\n\n#Shorts #EMG #Prosthetics #BionicHand #Engineering",
+      "tags": [
+        "EMG",
+        "electromyography",
+        "prosthetic hand",
+        "myoelectric prosthesis",
+        "bionic hand",
+        "biomedical engineering",
+        "pattern recognition",
+        "muscle signals",
+        "rehabilitation robotics",
+        "differential amplifier",
+        "Tech 101",
+        "how it works"
+      ],
+      "chapters": "0:00 No buttons / 0:17 Three myths / 0:37 Myth 1: It reads your mind / 2:27 Step 2: The signal / 3:55 Myth 2: It measures force / 5:39 Step 4: Two muscles, one hand / 6:43 Myth 3: A sensor per finger / 8:24 Step 6: What's still hard / 9:08 Recap",
+      "long_length": "9:46",
+      "short_seconds": 48,
+      "drive_folder_id": "1LiSQE2gVyzXybFHK2RAjC3JI-8awuznl",
+      "drive_date_folder_id": "142UxmtiI20uwfTvOlk_qeGNTWzIymsf4",
+      "drive_files": {
+        "long": "1tcKD4Y3TIlMK5VJfaiqwY8nW8bLqIpBe",
+        "short": "14WS5Y323Mjbn_MRO3D5G8Nc0G2YwkFKX",
+        "thumb": "1Pw1qxEmpj89atvl8k9kb4fqKOi0X1TJo"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-11-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep14 in 'Tech101 Video Log'."
     },
     {
       "n": 15,
