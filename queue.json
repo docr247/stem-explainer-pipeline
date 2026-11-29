@@ -402,7 +402,41 @@
     {
       "n": 16,
       "topic": "How does GPS actually know where you are?",
-      "status": "queued"
+      "status": "made",
+      "planned_for": "2026-11-30",
+      "format": "what-happens-if",
+      "style": "blueprint",
+      "created": "2026-11-30",
+      "long_title": "GPS Satellites Don't Know Where You Are (How GPS Really Works)",
+      "short_title": "GPS Satellites Don't Know Where You Are #Shorts",
+      "description": "GPS satellites have no idea where you are: they only broadcast the time and their position. Your phone listens, times the signals to billionths of a second, and works out where it is by itself.\n\n0:00 They don't know\n0:21 The plan\n0:43 Step 1: The sky\n1:55 Step 2: The signal\n3:26 Step 3: Distance\n4:31 Step 4: The fix\n6:10 Step 5: Einstein\n6:59 Step 6: Errors\n8:40 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a lithium-ion battery actually store energy?\n\n#GPS #GNSS #Satellites #Relativity #Engineering #Tech101",
+      "short_description": "GPS satellites only broadcast the time and where they are. Your phone times the signals and does the maths. Watch the full video, \"GPS Satellites Don't Know Where You Are\", on Ravi's Tech Lab.\n\n#Shorts #GPS #Satellites #Engineering #Tech101",
+      "tags": [
+        "GPS",
+        "GNSS",
+        "how GPS works",
+        "trilateration",
+        "satellite navigation",
+        "atomic clock",
+        "relativity",
+        "pseudorange",
+        "Doppler",
+        "multipath",
+        "speed of light",
+        "Tech 101"
+      ],
+      "chapters": "0:00 They don't know / 0:21 The plan / 0:43 Step 1: The sky / 1:55 Step 2: The signal / 3:26 Step 3: Distance / 4:31 Step 4: The fix / 6:10 Step 5: Einstein / 6:59 Step 6: Errors / 8:40 Recap",
+      "long_length": "9:13",
+      "short_seconds": 42,
+      "drive_folder_id": "1EPSOjLF1DeTwzhq4RT-fFXtw0PGVPFiW",
+      "drive_date_folder_id": "17CkO8rzTHyDcuGOrdkvphZ4obTOR6bJk",
+      "drive_files": {
+        "long": "1YJlHfbPSLowFxyrrAnK7Lo02pDuW01kS",
+        "short": "1cwz3Ck1Om9sYd4P4Ak-8LRpx8LyqjOVL",
+        "thumb": "1MzYzREqRZ9za6WXEpX41n3HyDFK_iW5_"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-11-30 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep16 in 'Tech101 Video Log'."
     },
     {
       "n": 17,
