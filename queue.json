@@ -29,7 +29,10 @@
       "t101d_thumbnail": false,
       "t101d_error": "Custom thumbnail refused (channel not yet allowed to set custom thumbnails). Apply Drive file 1Rsyi7aLa0Z7pvr8C3--cZRgmActHT6x6 later.",
       "t101d_published": "2026-11-28T16:45:30+04:00",
-      "t101d_playlist": true
+      "t101d_playlist": true,
+      "rtl_long_id": null,
+      "rtl_short_id": null,
+      "rtl_error": "2026-11-29 10:45 Dubai: Zapier throttled YouTube upload twice; nothing uploaded to Ravi's Tech Lab. Retry next run."
     },
     {
       "n": 2,
