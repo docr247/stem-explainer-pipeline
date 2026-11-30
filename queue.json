@@ -538,7 +538,12 @@
     {
       "n": 19,
       "topic": "How does a web page actually reach you? (packets, routers and DNS)",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-01",
+      "format": "what-happens-if",
+      "style": "blueprint",
+      "claimed_at": "2026-12-01T01:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 20,
