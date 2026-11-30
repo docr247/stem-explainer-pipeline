@@ -441,7 +441,42 @@
     {
       "n": 17,
       "topic": "How does a lithium-ion battery actually store energy?",
-      "status": "queued"
+      "status": "made",
+      "planned_for": "2026-11-30",
+      "format": "deep-dive",
+      "style": "chalk",
+      "created": "2026-11-30",
+      "long_title": "Your Battery Doesn't Store Electricity (How Lithium-Ion Batteries Work)",
+      "short_title": "Your Battery Doesn't Store Electricity #Shorts",
+      "description": "Charging your phone doesn't fill a tank with electricity. It moves lithium to a high-energy place, and using the phone lets it fall back, with the electrons taking the long way round, through your device.\n\n0:00 Not a tank\n0:18 The plan\n0:35 Step 1: Inside the cell\n1:44 Step 2: Why lithium?\n2:47 Step 3: Discharging\n4:21 Step 4: Charging\n5:53 Step 5: Cells into packs\n7:07 Step 6: Ageing and safety\n8:21 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a satellite stay up without falling back to Earth?\n\n#Battery #LithiumIon #Electrochemistry #EV #Engineering #Tech101",
+      "short_description": "A lithium-ion battery doesn't store electricity like a tank: it parks lithium in graphite, and electrons take the long way through your phone. Watch the full video, \"Your Battery Doesn't Store Electricity\", on Ravi's Tech Lab.\n\n#Shorts #Battery #LithiumIon #Engineering #Tech101",
+      "tags": [
+        "lithium-ion battery",
+        "how batteries work",
+        "battery chemistry",
+        "graphite anode",
+        "cathode",
+        "electrolyte",
+        "intercalation",
+        "CC CV charging",
+        "battery management system",
+        "SEI",
+        "thermal runaway",
+        "LFP vs NMC",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Not a tank / 0:18 The plan / 0:35 Step 1: Inside the cell / 1:44 Step 2: Why lithium? / 2:47 Step 3: Discharging / 4:21 Step 4: Charging / 5:53 Step 5: Cells into packs / 7:07 Step 6: Ageing and safety / 8:21 Recap",
+      "long_length": "9:01",
+      "short_seconds": 45,
+      "drive_folder_id": "1HLHHtbRBrKcSX62PQUdkozeasf4nEjwT",
+      "drive_date_folder_id": "17CkO8rzTHyDcuGOrdkvphZ4obTOR6bJk",
+      "drive_files": {
+        "long": "1r_UUv7DIWl0B97dkli5P3hm-C0aVtSYx",
+        "short": "1CDvNWJsChU6iX1ivAZH4I7SLZc1Kiky5",
+        "thumb": "1TaX3TuLtTO_ELy-66uGGGQ_EZcouftAf"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-11-30 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep17 in 'Tech101 Video Log'."
     },
     {
       "n": 18,
@@ -461,6 +496,16 @@
     {
       "n": 21,
       "topic": "How does a chatbot actually predict the next word?",
+      "status": "queued"
+    },
+    {
+      "n": 22,
+      "topic": "How does a phone camera sensor turn light into a photo?",
+      "status": "queued"
+    },
+    {
+      "n": 23,
+      "topic": "How does a microwave oven actually heat your food?",
       "status": "queued"
     }
   ],
