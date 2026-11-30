@@ -538,12 +538,44 @@
     {
       "n": 19,
       "topic": "How does a web page actually reach you? (packets, routers and DNS)",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-01",
       "format": "what-happens-if",
       "style": "blueprint",
       "claimed_at": "2026-12-01T01:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-01",
+      "long_title": "What Really Happens When You Press Enter (How a Web Page Reaches You)",
+      "short_title": "Your Browser Doesn't Know Where Websites Are #Shorts",
+      "description": "You type a web address and press Enter. Less than a second later the page is there, after your request has crossed a chain of machines, maybe on another continent. We follow that one press of Enter: DNS, packets, routers, the TCP and TLS handshakes, the HTTP request, and how your browser paints the page.\n\n0:00 Press Enter\n0:21 The plan\n0:41 Step 1: The name (DNS)\n2:21 Step 2: Packets\n3:09 Step 3: The route\n5:08 Step 4: The connection\n6:49 Step 5: The request\n8:24 Step 6: The page\n9:11 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How do noise-cancelling headphones actually erase sound?\n\n#Internet #Networking #DNS #HowItWorks #Engineering #Tech101",
+      "short_description": "When you type a web address, your browser doesn't know where the site is: it asks DNS for directions, then sends packets hop by hop and sets up an encrypted connection. Watch the full video, \"What Really Happens When You Press Enter\", on Ravi's Tech Lab.\n\n#Shorts #Internet #DNS #Networking #Tech101",
+      "tags": [
+        "how the internet works",
+        "what happens when you type a URL",
+        "DNS",
+        "IP address",
+        "packets",
+        "routers",
+        "TCP handshake",
+        "TLS",
+        "HTTPS",
+        "HTTP",
+        "QUIC",
+        "CDN",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Press Enter / 0:21 The plan / 0:41 Step 1: The name (DNS) / 2:21 Step 2: Packets / 3:09 Step 3: The route / 5:08 Step 4: The connection / 6:49 Step 5: The request / 8:24 Step 6: The page / 9:11 Recap",
+      "long_length": "9:43",
+      "short_seconds": 44,
+      "drive_folder_id": "1c2cFRxc9MQAHGb3MMDeDPA4e7kY32f84",
+      "drive_date_folder_id": "1GzFYr68IZmK7xuzYFoLNwleo_GK-9az1",
+      "drive_files": {
+        "long": "1wOONV-A9iBN0WCNtxrkWc_z-ZfsgEKkY",
+        "short": "1QLnBAl6pV2SjmMd_4O_xHW4DLTaxQCP-",
+        "thumb": "1btT0BP1yk_Ibahud8f3PnitZ19DQdFn-"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-01 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep19 in 'Tech101 Video Log'."
     },
     {
       "n": 20,
@@ -568,6 +600,11 @@
     {
       "n": 24,
       "topic": "How does a tap-to-pay card or phone (NFC) actually work?",
+      "status": "queued"
+    },
+    {
+      "n": 25,
+      "topic": "How does a solar panel turn sunlight into electricity?",
       "status": "queued"
     }
   ],
