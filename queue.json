@@ -488,12 +488,43 @@
     {
       "n": 18,
       "topic": "How does a satellite stay up without falling back to Earth?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-11-30",
       "format": "myth-buster",
       "style": "paper",
-      "claimed_at": "2026-11-30T13:30:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-11-30",
+      "long_title": "Satellites Never Stop Falling (How Orbits Really Work)",
+      "short_title": "Satellites Never Stop Falling #Shorts",
+      "description": "Right now, a space station is falling toward Earth, and it never lands. We bust three common myths about satellites and find the one big idea behind every orbit: falling sideways, fast enough to keep missing the ground.\n\n0:00 Falling right now\n0:16 The plan\n0:33 Myth 1: No gravity in space?\n1:31 The big idea: falling sideways\n3:13 Myth 2: Engines to stay up?\n5:11 Higher is slower\n5:53 Myth 3: Up forever?\n7:10 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a web page actually reach you? (packets, routers and DNS)\n\n#Satellites #Orbit #Space #Physics #Engineering #Tech101",
+      "short_description": "Satellites aren't floating: they're falling sideways, fast enough that Earth curves away beneath them. Watch the full video, \"Satellites Never Stop Falling\", on Ravi's Tech Lab.\n\n#Shorts #Satellites #Orbit #Space #Physics",
+      "tags": [
+        "how satellites stay in orbit",
+        "orbital mechanics",
+        "orbit explained",
+        "satellite",
+        "space station",
+        "Newton's cannonball",
+        "free fall",
+        "weightlessness",
+        "geostationary orbit",
+        "orbital decay",
+        "atmospheric drag",
+        "escape velocity",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Falling right now / 0:16 The plan / 0:33 Myth 1: No gravity in space? / 1:31 The big idea: falling sideways / 3:13 Myth 2: Engines to stay up? / 5:11 Higher is slower / 5:53 Myth 3: Up forever? / 7:10 Recap",
+      "long_length": "7:41",
+      "short_seconds": 40,
+      "drive_folder_id": "1eCX6vV_bQkBuSjzdE3pLgU4161bJcoeq",
+      "drive_date_folder_id": "17CkO8rzTHyDcuGOrdkvphZ4obTOR6bJk",
+      "drive_files": {
+        "long": "1jlZZMT7kibhhWc6F39DVCDjeN0slhtOt",
+        "short": "1bc34uwplaL6CIlZee_dkni2SNE2XfF3D",
+        "thumb": "1s5jU7cn6yA_iG_iz4ZGKLZC7Nm5Uu152"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-11-30 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep18 in 'Tech101 Video Log'."
     },
     {
       "n": 19,
@@ -518,6 +549,11 @@
     {
       "n": 23,
       "topic": "How does a microwave oven actually heat your food?",
+      "status": "queued"
+    },
+    {
+      "n": 24,
+      "topic": "How does a tap-to-pay card or phone (NFC) actually work?",
       "status": "queued"
     }
   ],
