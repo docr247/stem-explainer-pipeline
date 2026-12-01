@@ -580,7 +580,12 @@
     {
       "n": 20,
       "topic": "How do noise-cancelling headphones actually erase sound?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-01",
+      "format": "deep-dive",
+      "style": "chalk",
+      "claimed_at": "2026-12-01T07:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 21,
