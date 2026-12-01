@@ -632,12 +632,44 @@
     {
       "n": 21,
       "topic": "How does a chatbot actually predict the next word?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-01",
       "format": "build-up",
       "style": "paper",
       "claimed_at": "2026-12-01T13:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-01",
+      "long_title": "Every Word Is a Guess (How Chatbots Predict the Next Word)",
+      "short_title": "A Chatbot Writes One Guess at a Time #Shorts",
+      "description": "Every word a chatbot writes is a guess: a very good guess about which piece of text comes next. We build one up layer by layer, from simple word counting to tokens, embeddings, attention and training, and see how a next-word predictor becomes an assistant.\n\n0:00 Every word is a guess\n0:16 What we'll build\n0:34 Step 1: One guess at a time\n1:27 Step 2: Counting words\n2:25 Step 3: Words as numbers\n3:21 Step 4: A network of dials\n4:18 Step 5: Attention\n5:18 Step 6: Learning from text\n6:14 Step 7: Becoming a chatbot\n7:12 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a phone camera sensor turn light into a photo?\n\n#AI #LLM #Chatbot #MachineLearning #Engineering #Tech101",
+      "short_description": "A chatbot doesn't write whole answers at once: it scores every possible next piece of text, picks one, adds it, and repeats. Watch the full video, \"Every Word Is a Guess\", on Ravi's Tech Lab.\n\n#Shorts #AI #LLM #Chatbot #Tech101",
+      "tags": [
+        "how chatbots work",
+        "large language model",
+        "LLM",
+        "next word prediction",
+        "tokens",
+        "embeddings",
+        "attention",
+        "transformer",
+        "neural network",
+        "temperature",
+        "machine learning",
+        "AI explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Every word is a guess / 0:16 What we'll build / 0:34 Step 1: One guess at a time / 1:27 Step 2: Counting words / 2:25 Step 3: Words as numbers / 3:21 Step 4: A network of dials / 4:18 Step 5: Attention / 5:18 Step 6: Learning from text / 6:14 Step 7: Becoming a chatbot / 7:12 Recap",
+      "long_length": "7:44",
+      "short_seconds": 37,
+      "drive_folder_id": "1guGjoES1-YOIbBPyzbyRkPYX6oZcxogq",
+      "drive_date_folder_id": "1GzFYr68IZmK7xuzYFoLNwleo_GK-9az1",
+      "drive_files": {
+        "long": "1wU32BVxtRk7WOIVJNij89TqbNogRmLkV",
+        "short": "1qEyjbVjtiL5fcG2M_pjWftYl5k2uoKW4",
+        "thumb": "1LwqN5h4w1VwCvicZ6rDFRWpQ8lrtXzCp"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-01 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep21 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy."
     },
     {
       "n": 22,
@@ -662,6 +694,11 @@
     {
       "n": 26,
       "topic": "How does a QR code store information (and still work when it's scratched)?",
+      "status": "queued"
+    },
+    {
+      "n": 27,
+      "topic": "How is a computer chip actually made? (from sand to silicon)",
       "status": "queued"
     }
   ],
