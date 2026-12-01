@@ -580,12 +580,44 @@
     {
       "n": 20,
       "topic": "How do noise-cancelling headphones actually erase sound?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-01",
       "format": "deep-dive",
       "style": "chalk",
       "claimed_at": "2026-12-01T07:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-01",
+      "long_title": "Your Headphones Erase Noise With Sound (How Noise Cancelling Works)",
+      "short_title": "Your Headphones Fight Noise With Noise #Shorts",
+      "description": "Noise-cancelling headphones don't just block sound: they add more of it. A tiny chip listens to the noise and plays the opposite wave, so the two cancel at your ear. We go step by step through how it works, and why it's brilliant on engine hum but struggles with voices.\n\n0:00 Silence made of sound?\n0:21 The plan\n0:43 Step 1: Sound is pressure\n1:34 Step 2: Block or cancel?\n2:20 Step 3: Anti-noise\n3:31 Step 4: The microphones\n5:05 Step 5: A race against time\n6:42 Step 6: Tricks and limits\n7:49 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a chatbot actually predict the next word?\n\n#NoiseCancelling #ANC #Headphones #Acoustics #Engineering #Tech101",
+      "short_description": "Noise-cancelling headphones play the opposite sound wave, so the noise cancels at your ear. Watch the full video, \"Your Headphones Erase Noise With Sound\", on Ravi's Tech Lab.\n\n#Shorts #NoiseCancelling #ANC #Headphones #Engineering",
+      "tags": [
+        "noise cancelling",
+        "active noise cancellation",
+        "ANC",
+        "how noise cancelling works",
+        "headphones",
+        "destructive interference",
+        "anti-noise",
+        "feedforward",
+        "feedback",
+        "adaptive filter",
+        "transparency mode",
+        "acoustics",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Silence made of sound? / 0:21 The plan / 0:43 Step 1: Sound is pressure / 1:34 Step 2: Block or cancel? / 2:20 Step 3: Anti-noise / 3:31 Step 4: The microphones / 5:05 Step 5: A race against time / 6:42 Step 6: Tricks and limits / 7:49 Recap",
+      "long_length": "8:23",
+      "short_seconds": 42,
+      "drive_folder_id": "1hfEIPmxIEWub9lpglYODp-CVu7qBrbjC",
+      "drive_date_folder_id": "1GzFYr68IZmK7xuzYFoLNwleo_GK-9az1",
+      "drive_files": {
+        "long": "1UgP-KVrQoj1UxhDUR3JWU03P4OLdCWOT",
+        "short": "1jioiJPodO_1mML0chA6E7cioywxNOHbM",
+        "thumb": "1xzjGOgL1rxVm7GNUMPBC1aWBA-ffvokw"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-01 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep20 in 'Tech101 Video Log'."
     },
     {
       "n": 21,
@@ -610,6 +642,11 @@
     {
       "n": 25,
       "topic": "How does a solar panel turn sunlight into electricity?",
+      "status": "queued"
+    },
+    {
+      "n": 26,
+      "topic": "How does a QR code store information (and still work when it's scratched)?",
       "status": "queued"
     }
   ],
