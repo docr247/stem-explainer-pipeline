@@ -632,7 +632,12 @@
     {
       "n": 21,
       "topic": "How does a chatbot actually predict the next word?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-01",
+      "format": "build-up",
+      "style": "paper",
+      "claimed_at": "2026-12-01T13:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 22,
