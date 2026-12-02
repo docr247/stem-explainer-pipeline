@@ -787,7 +787,12 @@
     {
       "n": 24,
       "topic": "How does a tap-to-pay card or phone (NFC) actually work?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-02",
+      "format": "myth-buster",
+      "style": "paper",
+      "claimed_at": "2026-12-02T13:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 25,
