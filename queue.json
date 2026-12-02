@@ -692,12 +692,44 @@
     {
       "n": 22,
       "topic": "How does a phone camera sensor turn light into a photo?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-02",
       "format": "deep-dive",
       "style": "blueprint",
       "claimed_at": "2026-12-02T05:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-02",
+      "long_title": "Your Camera Can't See Colour (How a Phone Camera Makes a Photo)",
+      "short_title": "Your Phone Camera Is Colour-Blind #Shorts",
+      "description": "Your phone's camera sensor has millions of pixels, and not one of them can see colour. We go step by step from light to a finished photo: lenses and microlenses, photons freeing electrons, the colour filter mosaic, row-by-row readout, noise, binning, burst merging and the image signal processor.\n\n0:00 Can't see colour\n0:22 What we'll cover\n0:44 Step 1: Light in\n2:26 Step 2: Photons to electrons\n3:43 Step 3: Colour\n4:57 Step 4: Reading out\n6:13 Step 5: Fighting noise\n7:35 Step 6: Making the photo\n9:14 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a microwave oven actually heat your food?\n\n#Camera #ImageSensor #Smartphone #Photography #Engineering #Tech101",
+      "short_description": "Every pixel in your phone's camera only counts light. A mosaic of red, green and blue filters, plus some clever software, turns that into colour. Watch the full video, \"Your Camera Can't See Colour\", on Ravi's Tech Lab.\n\n#Shorts #Camera #ImageSensor #Smartphone #Tech101",
+      "tags": [
+        "how a camera sensor works",
+        "phone camera",
+        "image sensor",
+        "CMOS sensor",
+        "Bayer filter",
+        "demosaicing",
+        "pixel binning",
+        "rolling shutter",
+        "night mode",
+        "HDR",
+        "image signal processor",
+        "photography explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Can't see colour / 0:22 What we'll cover / 0:44 Step 1: Light in / 2:26 Step 2: Photons to electrons / 3:43 Step 3: Colour / 4:57 Step 4: Reading out / 6:13 Step 5: Fighting noise / 7:35 Step 6: Making the photo / 9:14 Recap",
+      "long_length": "9:48",
+      "short_seconds": 45,
+      "drive_folder_id": "1syKxANoI0ZBeFWDnba53y_gomte0eq6l",
+      "drive_date_folder_id": "1DCMFoBFbMKEJ6v-kJ3LJwqfz6HWFymOh",
+      "drive_files": {
+        "long": "1qnLqSB1NFymmSCG0sb1dYUIXcGWJRq1Q",
+        "short": "1Z-7RYbn1NtYfAppapWXgiCy-UDzGr_6B",
+        "thumb": "1p37sYqzCLOYbTdNz73cZpAZFgkmVXY2y"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep22 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy."
     },
     {
       "n": 23,
@@ -722,6 +754,11 @@
     {
       "n": 27,
       "topic": "How is a computer chip actually made? (from sand to silicon)",
+      "status": "queued"
+    },
+    {
+      "n": 28,
+      "topic": "How does your phone know which way is up? (accelerometers and gyroscopes)",
       "status": "queued"
     }
   ],
