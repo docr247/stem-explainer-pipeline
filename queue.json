@@ -683,7 +683,12 @@
     {
       "n": 22,
       "topic": "How does a phone camera sensor turn light into a photo?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-02",
+      "format": "deep-dive",
+      "style": "blueprint",
+      "claimed_at": "2026-12-02T05:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 23,
