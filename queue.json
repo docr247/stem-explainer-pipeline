@@ -787,12 +787,44 @@
     {
       "n": 24,
       "topic": "How does a tap-to-pay card or phone (NFC) actually work?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-02",
       "format": "myth-buster",
       "style": "paper",
       "claimed_at": "2026-12-02T13:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-02",
+      "long_title": "Your Card Has No Battery (How Tap-to-Pay Really Works)",
+      "short_title": "Your Bank Card Has No Battery #Shorts",
+      "description": "Tap your card and the terminal beeps in well under a second, yet the card has no battery and never touches the machine. We bust three common tap-to-pay myths and see how two coils, a magnetic field and a one-time code make it work.\n\n0:00 Tap. Beep. Paid.\n0:16 Three myths\n0:37 Myth 1: A battery inside?\n1:10 The big idea: two coils\n2:12 How they talk\n3:13 Myth 2: Read from across a room?\n4:49 Myth 3: Does a tap give your card away?\n6:24 Bonus: your phone\n7:25 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a solar panel turn sunlight into electricity?\n\n#NFC #Contactless #TapToPay #HowItWorks #Engineering #Tech101",
+      "short_description": "Your bank card has no battery: the terminal's magnetic field powers it, and every tap makes a fresh one-time code. Watch the full video, \"Your Card Has No Battery\", on Ravi's Tech Lab.\n\n#Shorts #NFC #Contactless #HowItWorks #Tech101",
+      "tags": [
+        "how tap to pay works",
+        "NFC",
+        "contactless payment",
+        "near field communication",
+        "13.56 MHz",
+        "RFID",
+        "electromagnetic induction",
+        "load modulation",
+        "contactless card security",
+        "mobile wallet tokenization",
+        "physics explained",
+        "engineering explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Tap. Beep. Paid. / 0:16 Three myths / 0:37 Myth 1: A battery inside? / 1:10 The big idea: two coils / 2:12 How they talk / 3:13 Myth 2: Read from across a room? / 4:49 Myth 3: Does a tap give your card away? / 6:24 Bonus: your phone / 7:25 Recap",
+      "long_length": "7:57",
+      "short_seconds": 38,
+      "drive_folder_id": "1VXDT6kyNO9j6lAqnWcrkTFKbgcgWyljB",
+      "drive_date_folder_id": "1DCMFoBFbMKEJ6v-kJ3LJwqfz6HWFymOh",
+      "drive_files": {
+        "long": "1J_12JK5qfnMEpiSgWpr14FBzRf89hDCP",
+        "short": "1xpcz5u7YqIub0tqhk_r4lRFYP4UnpEZv",
+        "thumb": "1RsPt_ogM0WNGGn7PEwqHsYvhcCy_SKUO"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep24 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.4 dB mean); Short audio -2 dB (about -18 dB mean)."
     },
     {
       "n": 25,
@@ -817,6 +849,11 @@
     {
       "n": 29,
       "topic": "How does a fibre-optic cable carry the internet on light?",
+      "status": "queued"
+    },
+    {
+      "n": 30,
+      "topic": "How does a robot vacuum map your home? (lidar, bump sensors and SLAM)",
       "status": "queued"
     }
   ],
