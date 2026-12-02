@@ -162,7 +162,9 @@
       "rtl_short_title": "This Pin Can't Do Half #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgdOtLeO6QQ/",
+      "fb_post_link": "https://www.facebook.com/reel/1152605687630910"
     },
     {
       "n": 7,
@@ -798,7 +800,7 @@
     {
       "n": 24,
       "topic": "How does a tap-to-pay card or phone (NFC) actually work?",
-      "status": "made",
+      "status": "uploaded",
       "planned_for": "2026-12-02",
       "format": "myth-buster",
       "style": "paper",
@@ -835,7 +837,16 @@
         "thumb": "1RsPt_ogM0WNGGn7PEwqHsYvhcCy_SKUO"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep24 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.4 dB mean); Short audio -2 dB (about -18 dB mean)."
+      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep24 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.4 dB mean); Short audio -2 dB (about -18 dB mean).",
+      "rtl_long_id": "e1HS6lKOmg8",
+      "rtl_short_id": "mEC0ixeZQpQ",
+      "rtl_long_title": "Your Card Has No Battery (How Tap-to-Pay Really Works)",
+      "rtl_short_title": "Your Bank Card Has No Battery #Shorts",
+      "rtl_published": "2026-12-02T22:43:00+04:00",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgdOtDzyr_Q/",
+      "fb_post_link": "https://www.facebook.com/reel/2360311688078562"
     },
     {
       "n": 25,
