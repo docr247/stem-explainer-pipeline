@@ -120,7 +120,9 @@
       "rtl_short_title": "Every USB Device Starts at Address Zero #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/Dgb8X-9C_Jw/",
+      "fb_post_link": "https://www.facebook.com/reel/1600698875149132"
     },
     {
       "n": 5,
@@ -692,7 +694,7 @@
     {
       "n": 22,
       "topic": "How does a phone camera sensor turn light into a photo?",
-      "status": "made",
+      "status": "uploaded",
       "planned_for": "2026-12-02",
       "format": "deep-dive",
       "style": "blueprint",
@@ -729,7 +731,16 @@
         "thumb": "1p37sYqzCLOYbTdNz73cZpAZFgkmVXY2y"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep22 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy."
+      "note": "Made 2026-12-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep22 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy.",
+      "rtl_long_id": "hfAG-vGPKcg",
+      "rtl_short_id": "aGSl7zxff6E",
+      "rtl_long_title": "Your Camera Can't See Colour (How a Phone Camera Makes a Photo)",
+      "rtl_short_title": "Your Phone Camera Is Colour-Blind #Shorts",
+      "rtl_published": "2026-12-02",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/Dgb8UT9hD0p/",
+      "fb_post_link": "https://www.facebook.com/reel/1703607934894200"
     },
     {
       "n": 23,
