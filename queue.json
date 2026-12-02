@@ -851,12 +851,44 @@
     {
       "n": 25,
       "topic": "How does a solar panel turn sunlight into electricity?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-03",
       "format": "build-up",
       "style": "blueprint",
       "claimed_at": "2026-12-03T01:26:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-03",
+      "long_title": "Your Solar Panel Is a One-Way Slope (How Solar Panels Work)",
+      "short_title": "A Solar Panel Has No Moving Parts #Shorts",
+      "description": "A solar panel has no moving parts and no fuel, yet light goes in and electricity comes out. We build one from scratch: one silicon atom, a photon that frees an electron, phosphorus and boron, the p-n junction's built-in field, a real cell, a panel, and the trip to your socket.\n\n0:00 Sunlight in, power out\n0:18 What we'll build\n0:34 Step 1: One atom\n1:13 Step 2: Light frees an electron\n2:16 Step 3: Add impurities\n3:21 Step 4: The junction\n4:47 Step 5: A real cell\n5:54 Step 6: A panel\n6:36 Step 7: To your socket\n8:26 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a QR code store information (and still work when it's scratched)?\n\n#SolarPanel #SolarEnergy #Semiconductors #HowItWorks #Engineering #Tech101",
+      "short_description": "A solar panel has no moving parts: light frees electrons in silicon, and a built-in field at the p-n junction pushes them one way, so current flows. Watch the full video, \"Your Solar Panel Is a One-Way Slope\", on Ravi's Tech Lab.\n\n#Shorts #SolarPanel #SolarEnergy #HowItWorks #Tech101",
+      "tags": [
+        "how solar panels work",
+        "solar panel",
+        "solar cell",
+        "photovoltaic effect",
+        "p-n junction",
+        "silicon semiconductor",
+        "n-type and p-type",
+        "band gap",
+        "bypass diodes",
+        "MPPT",
+        "solar inverter",
+        "engineering explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Sunlight in, power out / 0:18 What we'll build / 0:34 Step 1: One atom / 1:13 Step 2: Light frees an electron / 2:16 Step 3: Add impurities / 3:21 Step 4: The junction / 4:47 Step 5: A real cell / 5:54 Step 6: A panel / 6:36 Step 7: To your socket / 8:26 Recap",
+      "long_length": "8:58",
+      "short_seconds": 43,
+      "drive_folder_id": "13YmnjIGipfb67Gi5K86knoNH91pPj4mS",
+      "drive_date_folder_id": "1WsStBTOJhKe_PDqxp-TBymO-FloAnSwH",
+      "drive_files": {
+        "long": "1wYRJglBU5DYam1b2lh9RqTut5yji9NVj",
+        "short": "1UMdAcWMh4-YIARgKdTMuQjgKLIridR4d",
+        "thumb": "1p71FYe4dl7KCdBQifqTL-5xbVLrfgZLk"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep25 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.4 dB mean); Short about -16.6 dB mean."
     },
     {
       "n": 26,
@@ -881,6 +913,11 @@
     {
       "n": 30,
       "topic": "How does a robot vacuum map your home? (lidar, bump sensors and SLAM)",
+      "status": "queued"
+    },
+    {
+      "n": 31,
+      "topic": "How does an electric car's motor drive the wheels and charge the battery when you brake?",
       "status": "queued"
     }
   ],
