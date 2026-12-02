@@ -851,7 +851,12 @@
     {
       "n": 25,
       "topic": "How does a solar panel turn sunlight into electricity?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-03",
+      "format": "build-up",
+      "style": "blueprint",
+      "claimed_at": "2026-12-03T01:26:00+04:00",
+      "attempts": 1
     },
     {
       "n": 26,
