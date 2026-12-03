@@ -893,13 +893,43 @@
     {
       "n": 26,
       "topic": "How does a QR code store information (and still work when it's scratched)?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-03",
       "format": "deep-dive",
       "style": "chalk",
       "claimed_at": "2026-12-03T07:25:00+04:00",
       "attempts": 1,
-      "created": "2026-12-03"
+      "created": "2026-12-03",
+      "long_title": "Scratch It and It Still Scans (How QR Codes Really Work)",
+      "short_title": "This QR Code Is Damaged. It Still Scans #Shorts",
+      "description": "A QR code can lose a whole chunk and still scan perfectly. We take one real code apart: the finder patterns and their 1:1:3:1:1 rhythm, how TECH 101 becomes bits, the Reed-Solomon spare bytes that repair damage, the zigzag and the mask, and what your phone does in a fraction of a second.\n\n0:00 A worn code that still scans\n0:19 What we'll cover\n0:40 Step 1: The patterns\n2:50 Step 2: Text to bits\n4:17 Step 3: Spare bytes\n5:41 Step 4: Place and mask\n7:09 Step 5: The scan\n8:11 Step 6: Real life\n9:12 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How is a computer chip actually made? (from sand to silicon)\n\n#QRCode #ErrorCorrection #ReedSolomon #HowItWorks #Engineering #Tech101",
+      "short_description": "This QR code has a whole chunk worn away, and it still scans: 28 Reed-Solomon spare bytes rebuild the damage. Watch the full video, \"Scratch It and It Still Scans\", on Ravi's Tech Lab.\n\n#Shorts #QRCode #ReedSolomon #HowItWorks #Tech101",
+      "tags": [
+        "how QR codes work",
+        "QR code",
+        "QR code error correction",
+        "Reed-Solomon",
+        "finder patterns",
+        "QR code masking",
+        "alphanumeric mode",
+        "QR code versions",
+        "barcode scanning",
+        "error correcting codes",
+        "engineering explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 A worn code that still scans / 0:19 What we'll cover / 0:40 Step 1: The patterns / 2:50 Step 2: Text to bits / 4:17 Step 3: Spare bytes / 5:41 Step 4: Place and mask / 7:09 Step 5: The scan / 8:11 Step 6: Real life / 9:12 Recap",
+      "long_length": "9:41",
+      "short_seconds": 42,
+      "drive_folder_id": "1vnwy_7a5hMahyLSh3t1x0hHmOS-vWBW2",
+      "drive_date_folder_id": "1WsStBTOJhKe_PDqxp-TBymO-FloAnSwH",
+      "drive_files": {
+        "long": "1_LLJppIJqkNfGoyw6zLEe5M-EhVGMGiG",
+        "short": "1hRJNakQhDa-X1RCPU441vmzG-9_LL-4v",
+        "thumb": "1NYNqP2iBBXm7TNPbopczEEf72aQhBQTz"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep26 in 'Tech101 Video Log'. Uses a real version 2-H code holding 'TECH 101' (checked with OpenCV: worn and logo variants decode; 'too much damage' and 'finder covered' variants fail). Long-form in Drive is the CRF 23 upload copy (about -16.8 dB mean); Short about -17.4 dB mean."
     },
     {
       "n": 27,
@@ -924,6 +954,11 @@
     {
       "n": 31,
       "topic": "How does an electric car's motor drive the wheels and charge the battery when you brake?",
+      "status": "queued"
+    },
+    {
+      "n": 32,
+      "topic": "How does face unlock recognise you? (depth sensing and neural networks)",
       "status": "queued"
     }
   ],
