@@ -893,7 +893,13 @@
     {
       "n": 26,
       "topic": "How does a QR code store information (and still work when it's scratched)?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-03",
+      "format": "deep-dive",
+      "style": "chalk",
+      "claimed_at": "2026-12-03T07:25:00+04:00",
+      "attempts": 1,
+      "created": "2026-12-03"
     },
     {
       "n": 27,
