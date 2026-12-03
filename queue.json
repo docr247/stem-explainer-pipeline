@@ -1009,7 +1009,12 @@
     {
       "n": 28,
       "topic": "How does your phone know which way is up? (accelerometers and gyroscopes)",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-04",
+      "format": "versus",
+      "style": "blueprint",
+      "claimed_at": "2026-12-04T01:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 29,
