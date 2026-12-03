@@ -945,12 +945,44 @@
     {
       "n": 27,
       "topic": "How is a computer chip actually made? (from sand to silicon)",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-03",
       "format": "what-happens-if",
       "style": "paper",
       "claimed_at": "2026-12-03T13:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-03",
+      "long_title": "Your Chip Was Printed With Light (How Computer Chips Are Made)",
+      "short_title": "Your Chip Was Printed With Light #Shorts",
+      "description": "The chip in your phone holds billions of tiny switches, and nobody assembled them one by one: they were printed with light onto almost perfectly pure silicon. We follow one piece of quartz rock all the way to a finished chip: purifying silicon to nine nines, growing a single crystal, slicing wafers, photolithography with deep and extreme ultraviolet, building and wiring transistors, then testing and packaging.\n\n0:00 Rock to chip?\n0:19 The route\n0:38 Step 1: Purify\n1:43 Step 2: One crystal\n2:41 Step 3: Wafers\n3:39 Step 4: Print with light\n5:29 Step 5: Transistors\n6:48 Step 6: Wire it up\n7:49 Step 7: Test and package\n8:46 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does your phone know which way is up? (accelerometers and gyroscopes)\n\n#Semiconductors #ComputerChips #Photolithography #HowItWorks #Engineering #Tech101",
+      "short_description": "Your phone's chip started as quartz rock. It's purified, grown into one crystal, sliced into wafers, then printed with light, layer after layer. Watch the full video, \"Your Chip Was Printed With Light\", on Ravi's Tech Lab.\n\n#Shorts #Semiconductors #ComputerChips #HowItWorks #Tech101",
+      "tags": [
+        "how computer chips are made",
+        "semiconductor manufacturing",
+        "chip fabrication",
+        "photolithography",
+        "silicon wafer",
+        "Czochralski process",
+        "EUV lithography",
+        "transistor",
+        "FinFET",
+        "ion implantation",
+        "clean room",
+        "engineering explained",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Rock to chip? / 0:19 The route / 0:38 Step 1: Purify / 1:43 Step 2: One crystal / 2:41 Step 3: Wafers / 3:39 Step 4: Print with light / 5:29 Step 5: Transistors / 6:48 Step 6: Wire it up / 7:49 Step 7: Test and package / 8:46 Recap",
+      "long_length": "9:16",
+      "short_seconds": 36,
+      "drive_folder_id": "15DBz2MlfORoHhf4PSZ-nS8DZS1pM2ayR",
+      "drive_date_folder_id": "1WsStBTOJhKe_PDqxp-TBymO-FloAnSwH",
+      "drive_files": {
+        "long": "14DYAk_cuqo8uUe0fcfHsh_jni8b_YMAA",
+        "short": "1Dm42Xxugj_sf-bV5YDQFIRag8NGc6t18",
+        "thumb": "16xMSz3ktn5z35h2v2Lp84j3kJ_5R81bt"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep27 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.3 dB mean), copied in via Zapier from the media branch (removed after); Short about -16.1 dB mean."
     },
     {
       "n": 28,
@@ -975,6 +1007,11 @@
     {
       "n": 32,
       "topic": "How does face unlock recognise you? (depth sensing and neural networks)",
+      "status": "queued"
+    },
+    {
+      "n": 33,
+      "topic": "How does an SSD remember your files with the power off? (flash memory)",
       "status": "queued"
     }
   ],
