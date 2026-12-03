@@ -183,7 +183,9 @@
       "rtl_short_title": "Your CPU Never Checks This Button #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgehIVMBH8g/",
+      "fb_post_link": "https://www.facebook.com/reel/2048652122501523"
     },
     {
       "n": 8,
@@ -851,7 +853,7 @@
     {
       "n": 25,
       "topic": "How does a solar panel turn sunlight into electricity?",
-      "status": "made",
+      "status": "published",
       "planned_for": "2026-12-03",
       "format": "build-up",
       "style": "blueprint",
@@ -888,7 +890,16 @@
         "thumb": "1p71FYe4dl7KCdBQifqTL-5xbVLrfgZLk"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep25 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.4 dB mean); Short about -16.6 dB mean."
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep25 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.4 dB mean); Short about -16.6 dB mean.",
+      "rtl_long_id": "IEMC9owWuLQ",
+      "rtl_short_id": "s452GNXCkOI",
+      "rtl_long_title": "Your Solar Panel Is a One-Way Slope (How Solar Panels Work)",
+      "rtl_short_title": "A Solar Panel Has No Moving Parts #Shorts",
+      "rtl_published": "2026-12-03",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgehMUDBvdR/",
+      "fb_post_link": "https://www.facebook.com/reel/2294961451360636"
     },
     {
       "n": 26,
