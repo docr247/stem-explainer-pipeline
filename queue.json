@@ -945,7 +945,12 @@
     {
       "n": 27,
       "topic": "How is a computer chip actually made? (from sand to silicon)",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-03",
+      "format": "what-happens-if",
+      "style": "paper",
+      "claimed_at": "2026-12-03T13:25:00+04:00",
+      "attempts": 1
     },
     {
       "n": 28,
