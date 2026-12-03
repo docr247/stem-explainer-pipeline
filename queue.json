@@ -245,7 +245,9 @@
       "rtl_short_title": "Your Wi-Fi Wiggles 2.4 Billion Times a Second #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgfzWxQBN_7/",
+      "fb_post_link": "https://www.facebook.com/reel/2178273956112311"
     },
     {
       "n": 11,
@@ -956,7 +958,7 @@
     {
       "n": 27,
       "topic": "How is a computer chip actually made? (from sand to silicon)",
-      "status": "made",
+      "status": "published",
       "planned_for": "2026-12-03",
       "format": "what-happens-if",
       "style": "paper",
@@ -993,7 +995,16 @@
         "thumb": "16xMSz3ktn5z35h2v2Lp84j3kJ_5R81bt"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep27 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.3 dB mean), copied in via Zapier from the media branch (removed after); Short about -16.1 dB mean."
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep27 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (audio -2 dB to about -17.3 dB mean), copied in via Zapier from the media branch (removed after); Short about -16.1 dB mean.",
+      "rtl_long_id": "idWIH1g6qmk",
+      "rtl_short_id": "CZUix2q2gxo",
+      "rtl_long_title": "Your Chip Was Printed With Light (How Computer Chips Are Made)",
+      "rtl_short_title": "Your Chip Was Printed With Light #Shorts",
+      "rtl_published": "2026-12-03",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgfzWosIuSp/",
+      "fb_post_link": "https://www.facebook.com/reel/915277694941107"
     },
     {
       "n": 28,
