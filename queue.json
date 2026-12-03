@@ -1009,12 +1009,44 @@
     {
       "n": 28,
       "topic": "How does your phone know which way is up? (accelerometers and gyroscopes)",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-04",
       "format": "versus",
       "style": "blueprint",
       "claimed_at": "2026-12-04T01:25:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-04",
+      "long_title": "Your Phone Feels Gravity (Accelerometer vs Gyroscope Explained)",
+      "short_title": "Your Phone Feels Gravity #Shorts",
+      "description": "Lay your phone flat on a table and its accelerometer says it's accelerating upward at 9.8 m/s². That's not a fault: it's how your phone knows which way is up. We pit the accelerometer against the gyroscope: a silicon weight on springs versus a vibrating mass that feels the Coriolis effect, then catch each one failing and see how your phone fuses them.\n\n0:00 Lying still, going up?\n0:18 What we'll cover\n0:38 Step 1: Meet the pair\n1:19 Step 2: Inside the accelerometer\n2:37 Step 3: Finding down\n4:05 Step 4: Inside the gyroscope\n5:29 Step 5: Head to head\n7:04 Step 6: Teamwork\n8:13 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a fibre-optic cable carry the internet on light?\n\n#Accelerometer #Gyroscope #MEMS #Sensors #Engineering #Tech101",
+      "short_description": "Lying still, your phone's accelerometer says it's accelerating upward: a tiny silicon weight on springs feels gravity, and that's how it knows which way is up. Watch the full video, \"Your Phone Feels Gravity\", on Ravi's Tech Lab.\n\n#Shorts #Accelerometer #Gyroscope #Sensors #Tech101",
+      "tags": [
+        "accelerometer",
+        "gyroscope",
+        "accelerometer vs gyroscope",
+        "MEMS sensor",
+        "IMU",
+        "how phone screen rotation works",
+        "Coriolis effect",
+        "sensor fusion",
+        "complementary filter",
+        "gyroscope drift",
+        "magnetometer",
+        "smartphone sensors",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Lying still, going up? / 0:18 What we'll cover / 0:38 Step 1: Meet the pair / 1:19 Step 2: Inside the accelerometer / 2:37 Step 3: Finding down / 4:05 Step 4: Inside the gyroscope / 5:29 Step 5: Head to head / 7:04 Step 6: Teamwork / 8:13 Recap",
+      "long_length": "8:44",
+      "short_seconds": 46,
+      "drive_folder_id": "1FohXmeO5dEuLdTMn5YWBIUz9GG8oufYf",
+      "drive_date_folder_id": "1KQAyKWHEJAenotefZsvRoWL4S0Cc8D0G",
+      "drive_files": {
+        "long": "1f9_FmXTSssf6JVKxdYNvzlDlvcWUoVIn",
+        "short": "1J8R5BMzUSpNxv_yy6u2hLm2n-coJogNw",
+        "thumb": "1NwpQJ1Y-T9eefaqYAseON3wWNPYMIACt"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-04 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep28 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.4 dB mean), copied in via Zapier from the media branch (removed after); Short about -16.7 dB mean."
     },
     {
       "n": 29,
@@ -1039,6 +1071,11 @@
     {
       "n": 33,
       "topic": "How does an SSD remember your files with the power off? (flash memory)",
+      "status": "queued"
+    },
+    {
+      "n": 34,
+      "topic": "How does a smoke alarm actually detect smoke? (ionisation vs photoelectric)",
       "status": "queued"
     }
   ],
