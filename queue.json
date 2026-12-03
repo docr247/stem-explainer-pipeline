@@ -209,7 +209,9 @@
       "rtl_short_title": "Your Chip Guesses 12 Times to Read a Voltage #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgfKRiZgsJC/",
+      "fb_post_link": "https://www.facebook.com/reel/1641996340399269"
     },
     {
       "n": 9,
@@ -904,7 +906,7 @@
     {
       "n": 26,
       "topic": "How does a QR code store information (and still work when it's scratched)?",
-      "status": "made",
+      "status": "published",
       "planned_for": "2026-12-03",
       "format": "deep-dive",
       "style": "chalk",
@@ -940,7 +942,16 @@
         "thumb": "1NYNqP2iBBXm7TNPbopczEEf72aQhBQTz"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep26 in 'Tech101 Video Log'. Uses a real version 2-H code holding 'TECH 101' (checked with OpenCV: worn and logo variants decode; 'too much damage' and 'finder covered' variants fail). Long-form in Drive is the CRF 23 upload copy (about -16.8 dB mean); Short about -17.4 dB mean."
+      "note": "Made 2026-12-03 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep26 in 'Tech101 Video Log'. Uses a real version 2-H code holding 'TECH 101' (checked with OpenCV: worn and logo variants decode; 'too much damage' and 'finder covered' variants fail). Long-form in Drive is the CRF 23 upload copy (about -16.8 dB mean); Short about -17.4 dB mean.",
+      "rtl_long_id": "mlruWHGrSnc",
+      "rtl_short_id": "Nh1BNMuBGrw",
+      "rtl_long_title": "Scratch It and It Still Scans (How QR Codes Really Work)",
+      "rtl_short_title": "This QR Code Is Damaged. It Still Scans #Shorts",
+      "rtl_published": "2026-12-03",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgfKRJdh_Wx/",
+      "fb_post_link": "https://www.facebook.com/reel/2039265770081937"
     },
     {
       "n": 27,
