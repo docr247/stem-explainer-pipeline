@@ -1168,12 +1168,44 @@
     {
       "n": 31,
       "topic": "How does an electric car's motor drive the wheels and charge the battery when you brake?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-05",
       "format": "what-happens-if",
       "style": "blueprint",
       "claimed_at": "2026-12-05T01:24:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-05",
+      "long_title": "Your Electric Car Charges When You Brake (How EV Motors Work)",
+      "short_title": "Your Electric Car Charges When You Brake #Shorts",
+      "description": "An electric car has no gearbox to shift and no clutch, and when you lift your foot, the same motor that drives it starts charging the battery. We follow one press of the pedal from your foot to the road: the torque request, the inverter's six switches turning DC into three-phase AC, the rotating magnetic field, permanent-magnet and induction rotors, a single reduction gear, and then lift off to see regenerative braking send energy back.\n\n0:00 Lift your foot\n0:17 The six steps\n0:34 Step 1: Press\n1:14 Step 2: DC to AC\n2:55 Step 3: Spin\n4:26 Step 4: Torque\n5:31 Step 5: Wheels\n6:34 Step 6: Lift off\n8:41 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does face unlock recognise you? (depth sensing and neural networks)\n\n#ElectricCar #EV #RegenerativeBraking #ElectricMotor #Engineering #Tech101",
+      "short_description": "Lift your foot off the pedal of an electric car and it starts charging its own battery. An inverter turns the battery's DC into three alternating currents that make a spinning magnetic field; lift off, and the motor becomes a generator whose magnetic drag slows the car. Watch the full video, \"Your Electric Car Charges When You Brake\", on Ravi's Tech Lab.\n\n#Shorts #ElectricCar #EV #HowItWorks #Tech101",
+      "tags": [
+        "electric car",
+        "how electric cars work",
+        "EV motor",
+        "electric motor",
+        "regenerative braking",
+        "how regenerative braking works",
+        "inverter",
+        "three-phase AC",
+        "rotating magnetic field",
+        "permanent magnet motor",
+        "induction motor",
+        "back EMF",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Lift your foot / 0:17 The six steps / 0:34 Step 1: Press / 1:14 Step 2: DC to AC / 2:55 Step 3: Spin / 4:26 Step 4: Torque / 5:31 Step 5: Wheels / 6:34 Step 6: Lift off / 8:41 Recap",
+      "long_length": "9:12",
+      "short_seconds": 47,
+      "drive_folder_id": "1MQAFLXroCQHOo4icJFT78RrJhYI3lAAR",
+      "drive_date_folder_id": "19eG5QyonciQi6TBNB4oDJ2Zats79r5fw",
+      "drive_files": {
+        "long": "1jLV9jq2q81T_hy368omcAIs-gK13zGc9",
+        "short": "1eoWvu_9yyTX4QFAKBuhJXGtJdQLtcsEe",
+        "thumb": "1WSMXwmkBfBveLGkTUdhFBMdOwqdr9BPp"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep31 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.3 dB mean); Short about -16.6 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly."
     },
     {
       "n": 32,
@@ -1198,6 +1230,11 @@
     {
       "n": 36,
       "topic": "How does a speaker turn electricity into sound? (voice coils, magnets and cones)",
+      "status": "queued"
+    },
+    {
+      "n": 37,
+      "topic": "How does a heat pump move heat from cold air into a warm house? (refrigerant, compressor and the vapour-compression cycle)",
       "status": "queued"
     }
   ],
