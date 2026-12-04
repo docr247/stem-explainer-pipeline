@@ -1051,12 +1051,44 @@
     {
       "n": 29,
       "topic": "How does a fibre-optic cable carry the internet on light?",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-04",
       "format": "what-happens-if",
       "style": "chalk",
       "claimed_at": "2026-12-04T07:24:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-04",
+      "long_title": "Your Internet Is Made of Light (How Fibre-Optic Cables Work)",
+      "short_title": "Your Internet Is Made of Light #Shorts",
+      "description": "That video from another continent probably crossed the ocean as flashes of infrared light, inside a glass thread about as thick as a hair. We follow one bit across an ocean: from laser to light, trapped by total internal reflection, dimmed by scattering, boosted by erbium-doped fibre amplifiers, sharing the fibre with dozens of other wavelengths, and turned back into bits by a photodiode.\n\n0:00 Glass on the sea floor\n0:18 The route\n0:36 Step 1: Light on\n1:35 Step 2: Trapped\n3:01 Step 3: Fading\n4:07 Step 4: Boosted\n5:33 Step 5: Smeared and shared\n6:44 Step 6: Light off\n8:39 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a robot vacuum map your home? (lidar, bump sensors and SLAM)\n\n#FibreOptics #Internet #Networking #Photonics #Engineering #Tech101",
+      "short_description": "Your internet crosses oceans as flashes of light in hair-thin glass. Total internal reflection traps the light, and erbium-doped fibre amplifiers boost it every 50 to 100 km without turning it into electricity. Watch the full video, \"Your Internet Is Made of Light\", on Ravi's Tech Lab.\n\n#Shorts #FibreOptics #Internet #HowItWorks #Tech101",
+      "tags": [
+        "fibre optics",
+        "fiber optic cable",
+        "how fibre optics work",
+        "total internal reflection",
+        "undersea internet cable",
+        "submarine cable",
+        "optical fibre",
+        "erbium-doped fibre amplifier",
+        "EDFA",
+        "wavelength division multiplexing",
+        "single-mode fibre",
+        "how the internet works",
+        "Tech 101"
+      ],
+      "chapters": "0:00 Glass on the sea floor / 0:18 The route / 0:36 Step 1: Light on / 1:35 Step 2: Trapped / 3:01 Step 3: Fading / 4:07 Step 4: Boosted / 5:33 Step 5: Smeared and shared / 6:44 Step 6: Light off / 8:39 Recap",
+      "long_length": "9:12",
+      "short_seconds": 45,
+      "drive_folder_id": "1y75vJxwClBowSg4UqGS08ejfzN18ui3c",
+      "drive_date_folder_id": "1KQAyKWHEJAenotefZsvRoWL4S0Cc8D0G",
+      "drive_files": {
+        "long": "1-nnsMjIiuCVnmSIDj-qRV0EN_vwguLcw",
+        "short": "1-DqWtzNCdegaQMhJNbBXx5uUcn23nEMY",
+        "thumb": "1Ajoshuz1q05mE_fTxVZ4NXEtxmWEA5qH"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-04 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep29 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -16.7 dB mean). Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly."
     },
     {
       "n": 30,
@@ -1081,6 +1113,11 @@
     {
       "n": 34,
       "topic": "How does a smoke alarm actually detect smoke? (ionisation vs photoelectric)",
+      "status": "queued"
+    },
+    {
+      "n": 35,
+      "topic": "How does a website store your password without knowing it? (hashing and salting)",
       "status": "queued"
     }
   ],
