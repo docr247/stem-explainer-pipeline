@@ -1051,7 +1051,12 @@
     {
       "n": 29,
       "topic": "How does a fibre-optic cable carry the internet on light?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-04",
+      "format": "what-happens-if",
+      "style": "chalk",
+      "claimed_at": "2026-12-04T07:24:00+04:00",
+      "attempts": 1
     },
     {
       "n": 30,
