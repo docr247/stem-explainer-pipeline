@@ -1104,7 +1104,12 @@
     {
       "n": 30,
       "topic": "How does a robot vacuum map your home? (lidar, bump sensors and SLAM)",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-04",
+      "format": "deep-dive",
+      "style": "paper",
+      "claimed_at": "2026-12-04T13:24:00+04:00",
+      "attempts": 1
     },
     {
       "n": 31,
