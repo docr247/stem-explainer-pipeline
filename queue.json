@@ -1168,7 +1168,12 @@
     {
       "n": 31,
       "topic": "How does an electric car's motor drive the wheels and charge the battery when you brake?",
-      "status": "queued"
+      "status": "producing",
+      "planned_for": "2026-12-05",
+      "format": "what-happens-if",
+      "style": "blueprint",
+      "claimed_at": "2026-12-05T01:24:00+04:00",
+      "attempts": 1
     },
     {
       "n": 32,
