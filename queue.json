@@ -1104,12 +1104,44 @@
     {
       "n": 30,
       "topic": "How does a robot vacuum map your home? (lidar, bump sensors and SLAM)",
-      "status": "producing",
+      "status": "made",
       "planned_for": "2026-12-04",
       "format": "deep-dive",
       "style": "paper",
       "claimed_at": "2026-12-04T13:24:00+04:00",
-      "attempts": 1
+      "attempts": 1,
+      "created": "2026-12-04",
+      "long_title": "Your Robot Vacuum Draws a Map (How Lidar and SLAM Work)",
+      "short_title": "Your Robot Vacuum Draws a Map #Shorts",
+      "description": "Many robot vacuums come back from their very first run with a floor plan of your home, and know where they are on it. We go step by step: bump and cliff sensors, wheel encoders and odometry, a spinning lidar (time of flight and triangulation), the occupancy grid, SLAM with scan matching and loop closure, and finally planning rooms, cleaning lanes and the way back to the dock.\n\n0:00 A map on the first run\n0:16 The six steps\n0:34 Step 1: Feel\n1:29 Step 2: Count\n2:26 Step 3: See\n3:48 Step 4: Map\n4:46 Step 5: Locate\n6:22 Step 6: Plan\n7:33 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an electric car's motor drive the wheels and charge the battery when you brake?\n\n#RobotVacuum #Lidar #SLAM #Robotics #Engineering #Tech101",
+      "short_description": "Your robot vacuum draws a map of your home on its first run. A spinning laser measures hundreds of distances every turn, the readings fill a grid of free and occupied squares, and scan matching corrects where it thinks it is. Watch the full video, \"Your Robot Vacuum Draws a Map\", on Ravi's Tech Lab.\n\n#Shorts #RobotVacuum #Lidar #HowItWorks #Tech101",
+      "tags": [
+        "robot vacuum",
+        "how robot vacuums work",
+        "robot vacuum mapping",
+        "lidar",
+        "how lidar works",
+        "SLAM",
+        "simultaneous localization and mapping",
+        "occupancy grid",
+        "odometry",
+        "wheel encoder",
+        "time of flight",
+        "robotics",
+        "Tech 101"
+      ],
+      "chapters": "0:00 A map on the first run / 0:16 The six steps / 0:34 Step 1: Feel / 1:29 Step 2: Count / 2:26 Step 3: See / 3:48 Step 4: Map / 4:46 Step 5: Locate / 6:22 Step 6: Plan / 7:33 Recap",
+      "long_length": "8:01",
+      "short_seconds": 34,
+      "drive_folder_id": "1Z2QV1Kz0I02JG2FmNkDCcri2LhlyQV8l",
+      "drive_date_folder_id": "1KQAyKWHEJAenotefZsvRoWL4S0Cc8D0G",
+      "drive_files": {
+        "long": "1a376ywnUpnqJBeJEHCTGJAaRT-HC8g7G",
+        "short": "1t4mjqiKX-0k9I9E2etiTPww-h6_b7wcz",
+        "thumb": "1VCUKqNNVVBc8lMi3tL7C7NyKsaBUBJ8-"
+      },
+      "drive_backup": true,
+      "note": "Made 2026-12-04 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep30 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.7 dB mean); Short about -16.7 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly. Zapier wrote the long-form twice: the Ep30 folder also holds an identical duplicate ep30_long_robot_vacuum_mapping.mp4 (ID 1XzoY8KzpwqObB7TOTq3LZ0K08nN8PPMi, same size); use the drive_files ID above. The connector can't trash it."
     },
     {
       "n": 31,
@@ -1134,6 +1166,11 @@
     {
       "n": 35,
       "topic": "How does a website store your password without knowing it? (hashing and salting)",
+      "status": "queued"
+    },
+    {
+      "n": 36,
+      "topic": "How does a speaker turn electricity into sound? (voice coils, magnets and cones)",
       "status": "queued"
     }
   ],
