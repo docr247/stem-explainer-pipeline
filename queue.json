@@ -323,7 +323,9 @@
       "rtl_short_title": "Your Watch Reads Your Pulse With a Green Light #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgiYPiyOG82/",
+      "fb_post_link": "https://www.facebook.com/reel/1752296799649997"
     },
     {
       "n": 14,
@@ -1115,7 +1117,7 @@
     {
       "n": 30,
       "topic": "How does a robot vacuum map your home? (lidar, bump sensors and SLAM)",
-      "status": "made",
+      "status": "published",
       "planned_for": "2026-12-04",
       "format": "deep-dive",
       "style": "paper",
@@ -1152,7 +1154,16 @@
         "thumb": "1VCUKqNNVVBc8lMi3tL7C7NyKsaBUBJ8-"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-04 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep30 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.7 dB mean); Short about -16.7 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly. Zapier wrote the long-form twice: the Ep30 folder also holds an identical duplicate ep30_long_robot_vacuum_mapping.mp4 (ID 1XzoY8KzpwqObB7TOTq3LZ0K08nN8PPMi, same size); use the drive_files ID above. The connector can't trash it."
+      "note": "Made 2026-12-04 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep30 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.7 dB mean); Short about -16.7 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly. Zapier wrote the long-form twice: the Ep30 folder also holds an identical duplicate ep30_long_robot_vacuum_mapping.mp4 (ID 1XzoY8KzpwqObB7TOTq3LZ0K08nN8PPMi, same size); use the drive_files ID above. The connector can't trash it.",
+      "rtl_long_id": "LKu-_ABPcmE",
+      "rtl_short_id": "jUQ4WeicNvw",
+      "rtl_long_title": "Your Robot Vacuum Draws a Map (How Lidar and SLAM Work)",
+      "rtl_short_title": "Your Robot Vacuum Draws a Map #Shorts",
+      "rtl_published": "2026-12-04T22:44:00+04:00",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgiYPEkMazO/",
+      "fb_post_link": "https://www.facebook.com/reel/1478063870960858"
     },
     {
       "n": 31,
