@@ -1327,13 +1327,44 @@
   {
    "n": 34,
    "topic": "How does a smoke alarm actually detect smoke? (ionisation vs photoelectric)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-06",
    "format": "versus",
    "style": "blueprint",
    "claimed_at": "2026-12-06T01:25:00+04:00",
    "attempts": 1,
-   "created": "2026-12-06"
+   "created": "2026-12-06",
+   "long_title": "Some Smoke Alarms Use Radiation (Ionisation vs Photoelectric)",
+   "short_title": "Radiation vs Light: Inside Smoke Alarms #Shorts",
+   "description": "Burnt toast sets off one smoke alarm, while a smouldering sofa sets off a different kind first. We put ionisation and photoelectric alarms head to head: what smoke really is, the tiny alpha source that makes a current and why smoke makes it drop, the dark labyrinth where smoke scatters an LED's light onto a sensor, three races (flaming fire, smouldering fire, burnt toast), the chip, horn and low-battery chirp, and what to put on your ceiling.\n\n0:00 Two alarms\n0:16 Head to head\n0:32 Step 1: Smoke\n1:13 Step 2: Ionisation\n3:26 Step 3: Photoelectric\n4:49 Step 4: Three races\n6:17 Step 5: The rest\n7:39 Step 6: Which one?\n8:44 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a website store your password without knowing it? (hashing and salting)\n\n#SmokeAlarm #HowItWorks #FireSafety #Physics #Engineering #Tech101",
+   "short_description": "An ionisation smoke alarm uses a tiny alpha source to make a current that drops when smoke soaks up the charges. A photoelectric alarm shines light past a sensor, and smoke scatters it in. Each is quicker on a different kind of fire. Watch the full video, \"Some Smoke Alarms Use Radiation\", on Ravi's Tech Lab.\n\n#Shorts #SmokeAlarm #HowItWorks #Tech101",
+   "tags": [
+    "smoke alarm",
+    "smoke detector",
+    "how smoke alarms work",
+    "ionisation smoke alarm",
+    "photoelectric smoke alarm",
+    "optical smoke alarm",
+    "americium-241",
+    "alpha particles",
+    "light scattering",
+    "heat alarm",
+    "fire safety",
+    "smouldering fire",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Two alarms / 0:16 Head to head / 0:32 Step 1: Smoke / 1:13 Step 2: Ionisation / 3:26 Step 3: Photoelectric / 4:49 Step 4: Three races / 6:17 Step 5: The rest / 7:39 Step 6: Which one? / 8:44 Recap",
+   "long_length": "9:16",
+   "short_seconds": 50,
+   "drive_folder_id": "1shflrxXQHgjVF3_BhV-C_cyJlxahtg9o",
+   "drive_date_folder_id": "1mdulHqhwyUW2CyxzT2r1EsAGjeQhSsJM",
+   "drive_files": {
+    "long": "1NS7_0fPa_KsZ-7rpOK79ffr3MUkbkYo6",
+    "short": "1PgyaJA1_fB2U2Gf32DYMbLQ--AzQided",
+    "thumb": "1LFmcPcYGECsTtx6ktJ4DMpHQZblxAhE6"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-06 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep34 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -18.0 dB mean); Short as rendered (about -16.8 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after)."
   },
   {
    "n": 35,
@@ -1358,6 +1389,11 @@
   {
    "n": 39,
    "topic": "How does your phone keep a call going as you move between cell towers? (cells, handover)",
+   "status": "queued"
+  },
+  {
+   "n": 40,
+   "topic": "How does an induction hob heat the pan but not the glass? (eddy currents and magnetic fields)",
    "status": "queued"
   }
  ],
