@@ -371,7 +371,9 @@
       "rtl_short_title": "Your Bionic Hand Listens to Muscles, Not Your Mind #Shorts",
       "rtl_published": "2026-11-29",
       "rtl_thumbnail": true,
-      "rtl_playlist": true
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgjqjCdAG3k/",
+      "fb_post_link": "https://www.facebook.com/reel/2293882304503211"
     },
     {
       "n": 15,
@@ -1168,7 +1170,7 @@
     {
       "n": 31,
       "topic": "How does an electric car's motor drive the wheels and charge the battery when you brake?",
-      "status": "made",
+      "status": "published",
       "planned_for": "2026-12-05",
       "format": "what-happens-if",
       "style": "blueprint",
@@ -1205,7 +1207,16 @@
         "thumb": "1WSMXwmkBfBveLGkTUdhFBMdOwqdr9BPp"
       },
       "drive_backup": true,
-      "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep31 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.3 dB mean); Short about -16.6 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly."
+      "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep31 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy (about -16.3 dB mean); Short about -16.6 dB mean. Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly.",
+      "rtl_long_id": "kHA5OnUSrig",
+      "rtl_short_id": "YFRZR04703E",
+      "rtl_long_title": "Your Electric Car Charges When You Brake (How EV Motors Work)",
+      "rtl_short_title": "Your Electric Car Charges When You Brake #Shorts",
+      "rtl_published": "2026-12-05T10:43:00+04:00",
+      "rtl_thumbnail": true,
+      "rtl_playlist": true,
+      "ig_reel_permalink": "https://www.instagram.com/reel/DgjqjnUhdeR/",
+      "fb_post_link": "https://www.facebook.com/reel/1911193696705493"
     },
     {
       "n": 32,
