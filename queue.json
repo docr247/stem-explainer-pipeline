@@ -1327,7 +1327,13 @@
   {
    "n": 34,
    "topic": "How does a smoke alarm actually detect smoke? (ionisation vs photoelectric)",
-   "status": "queued"
+   "status": "producing",
+   "planned_for": "2026-12-06",
+   "format": "versus",
+   "style": "blueprint",
+   "claimed_at": "2026-12-06T01:25:00+04:00",
+   "attempts": 1,
+   "created": "2026-12-06"
   },
   {
    "n": 35,
