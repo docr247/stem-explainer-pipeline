@@ -1263,13 +1263,44 @@
   {
    "n": 33,
    "topic": "How does an SSD remember your files with the power off? (flash memory)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-05",
    "format": "build-up",
    "style": "paper",
    "claimed_at": "2026-12-05T13:25:00+04:00",
    "attempts": 1,
-   "created": "2026-12-05"
+   "created": "2026-12-05",
+   "long_title": "Your Files Are Trapped Electrons (How an SSD Remembers)",
+   "short_title": "Your Files Are Trapped Electrons #Shorts",
+   "description": "Unplug a laptop for a year and your files are still there, while its RAM forgets everything within moments. We build an SSD up from a single transistor: the threshold voltage, a floating gate sealed in insulator, tunnelling electrons in and out, reading one or several bits per cell, NAND strings, pages, blocks and 3D stacking, and the controller that keeps a map, collects garbage, levels wear and corrects errors.\n\n0:00 Unplugged for a year\n0:19 Six layers\n0:37 Step 1: Switch\n1:40 Step 2: Trap\n2:45 Step 3: Write\n3:50 Step 4: Read\n4:54 Step 5: Chip\n6:02 Step 6: Controller\n7:25 The answer\n7:45 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a smoke alarm actually detect smoke? (ionisation vs photoelectric)\n\n#SSD #FlashMemory #HowItWorks #Electronics #Engineering #Tech101",
+   "short_description": "An SSD keeps your files with the power off by trapping electrons in a floating gate sealed in insulator. A high voltage tunnels them in, and trapped charge makes the cell harder to switch on: that's a 0. Watch the full video, \"Your Files Are Trapped Electrons\", on Ravi's Tech Lab.\n\n#Shorts #SSD #FlashMemory #HowItWorks #Tech101",
+   "tags": [
+    "SSD",
+    "how SSDs work",
+    "flash memory",
+    "NAND flash",
+    "floating gate",
+    "charge trap",
+    "quantum tunnelling",
+    "threshold voltage",
+    "SLC MLC TLC QLC",
+    "3D NAND",
+    "wear levelling",
+    "garbage collection",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Unplugged for a year / 0:19 Six layers / 0:37 Step 1: Switch / 1:40 Step 2: Trap / 2:45 Step 3: Write / 3:50 Step 4: Read / 4:54 Step 5: Chip / 6:02 Step 6: Controller / 7:25 The answer / 7:45 Recap",
+   "long_length": "8:17",
+   "short_seconds": 36,
+   "drive_folder_id": "1zw6ZtGRZczAiBlxnXQZAvuZnbPJo-s0y",
+   "drive_date_folder_id": "19eG5QyonciQi6TBNB4oDJ2Zats79r5fw",
+   "drive_files": {
+    "long": "1fIZ0sI_ZoFuOuZxOR2DBjzZ1gIMzX35z",
+    "short": "1vCHiwb-gPlyDpXzB0QqsPDBCl24Tzpbb",
+    "thumb": "1T-aobUShp72opi2i109P2vG-CLTJBqK1"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep33 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.8 dB mean); Short -1.5 dB (about -17.3 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after)."
   },
   {
    "n": 34,
@@ -1294,6 +1325,11 @@
   {
    "n": 38,
    "topic": "How does a rocket engine push itself through empty space? (thrust, nozzles and Newton's third law)",
+   "status": "queued"
+  },
+  {
+   "n": 39,
+   "topic": "How does your phone keep a call going as you move between cell towers? (cells, handover)",
    "status": "queued"
   }
  ],
