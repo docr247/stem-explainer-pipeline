@@ -420,7 +420,9 @@
    "rtl_short_title": "A Brain Implant Counts Spikes, Not Thoughts #Shorts",
    "rtl_published": "2026-11-29",
    "rtl_thumbnail": true,
-   "rtl_playlist": true
+   "rtl_playlist": true,
+   "ig_reel_permalink": "https://www.instagram.com/reel/DgkT0qTTyl2/",
+   "fb_post_link": "https://www.facebook.com/reel/4639804176301910"
   },
   {
    "n": 16,
@@ -1221,7 +1223,7 @@
   {
    "n": 32,
    "topic": "How does face unlock recognise you? (depth sensing and neural networks)",
-   "status": "made",
+   "status": "published",
    "planned_for": "2026-12-05",
    "format": "myth-buster",
    "style": "chalk",
@@ -1258,7 +1260,16 @@
     "thumb": "1mjHeLWTzATd1Wcn2JACnXuIEkq38wcZY"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep32 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -16.6 dB mean). Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly."
+   "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep32 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -16.6 dB mean). Videos copied in via Zapier from the media branch (removed after); thumbnail uploaded directly.",
+   "rtl_long_id": "aOADGpt9yss",
+   "rtl_short_id": "1yi5zIVNk9Y",
+   "rtl_long_title": "Your Phone Sees Your Face in 3D (How Face Unlock Really Works)",
+   "rtl_short_title": "Your Phone Sees Your Face in 3D #Shorts",
+   "rtl_published": "2026-12-05T16:43:00+04:00",
+   "rtl_thumbnail": true,
+   "rtl_playlist": true,
+   "ig_reel_permalink": "https://www.instagram.com/reel/DgkT0PChS9z/",
+   "fb_post_link": "https://www.facebook.com/reel/2239438213451789"
   },
   {
    "n": 33,
