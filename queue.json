@@ -468,7 +468,9 @@
    "rtl_short_title": "GPS Satellites Don't Know Where You Are #Shorts",
    "rtl_published": "2026-11-30",
    "rtl_thumbnail": true,
-   "rtl_playlist": true
+   "rtl_playlist": true,
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dgk85HuhPpZ/",
+   "fb_post_link": "https://www.facebook.com/reel/4352398634893088"
   },
   {
    "n": 17,
@@ -1274,7 +1276,7 @@
   {
    "n": 33,
    "topic": "How does an SSD remember your files with the power off? (flash memory)",
-   "status": "made",
+   "status": "published",
    "planned_for": "2026-12-05",
    "format": "build-up",
    "style": "paper",
@@ -1311,7 +1313,16 @@
     "thumb": "1T-aobUShp72opi2i109P2vG-CLTJBqK1"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep33 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.8 dB mean); Short -1.5 dB (about -17.3 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after)."
+   "note": "Made 2026-12-05 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep33 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.8 dB mean); Short -1.5 dB (about -17.3 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after).",
+   "rtl_long_id": "dZu_3WqFu0g",
+   "rtl_short_id": "EajPgw79q5I",
+   "rtl_long_title": "Your Files Are Trapped Electrons (How an SSD Remembers)",
+   "rtl_short_title": "Your Files Are Trapped Electrons #Shorts",
+   "rtl_published": "2026-12-05",
+   "rtl_thumbnail": true,
+   "rtl_playlist": true,
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dgk84uPhHdF/",
+   "fb_post_link": "https://www.facebook.com/reel/2169172667069787"
   },
   {
    "n": 34,
