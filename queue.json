@@ -1422,12 +1422,44 @@
   {
    "n": 36,
    "topic": "How does a speaker turn electricity into sound? (voice coils, magnets and cones)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-06",
    "format": "what-happens-if",
    "style": "paper",
    "claimed_at": "2026-12-06T13:25:00+04:00",
-   "attempts": 1
+   "attempts": 1,
+   "created": "2026-12-06",
+   "long_title": "Your Speaker Is a Motor (How Speakers Turn Electricity Into Sound)",
+   "short_title": "Your Speaker Is Secretly a Motor #Shorts",
+   "description": "Every speaker is really a motor: a coil of wire, a magnet and a paper cone pushing the air back and forth. We follow one drum hit from your phone to your ear: sound as a pressure wave, samples and the DAC, amplifiers (including class D), the voice coil and the push from current in a magnetic field, how the cone makes sound waves, why speakers need a box, woofers vs tweeters and the crossover, why speakers are mostly heaters, your ear, and how a speaker run backwards becomes a microphone.\n\n0:00 A motor for air\n0:20 Follow one drum hit\n0:40 Step 1: Numbers\n1:21 Step 2: Voltage\n2:20 Step 3: Push\n3:58 Step 4: Air\n4:58 Step 5: Box\n6:33 Step 6: Ear\n7:16 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a heat pump move heat from cold air into a warm house? (refrigerant, compressor and the vapour-compression cycle)\n\n#Speakers #HowItWorks #Audio #Physics #Engineering #Tech101",
+   "short_description": "A speaker is a coil of wire in a magnet's field, glued to a cone. Current in the coil makes a push, the push follows the music, and the cone squeezes and stretches the air. Big cones do the bass, small light ones the treble. Watch the full video, \"Your Speaker Is a Motor\", on Ravi's Tech Lab.\n\n#Shorts #Speakers #HowItWorks #Tech101",
+   "tags": [
+    "how speakers work",
+    "loudspeaker",
+    "voice coil",
+    "speaker magnet",
+    "speaker cone",
+    "sound waves",
+    "DAC",
+    "class D amplifier",
+    "woofer and tweeter",
+    "crossover",
+    "speaker enclosure",
+    "dynamic microphone",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A motor for air / 0:20 Follow one drum hit / 0:40 Step 1: Numbers / 1:21 Step 2: Voltage / 2:20 Step 3: Push / 3:58 Step 4: Air / 4:58 Step 5: Box / 6:33 Step 6: Ear / 7:16 Recap",
+   "long_length": "7:46",
+   "short_seconds": 39,
+   "drive_folder_id": "1L3b3gPgkBcu9FtkU3H5ZY19N9g0gwKSl",
+   "drive_date_folder_id": "1mdulHqhwyUW2CyxzT2r1EsAGjeQhSsJM",
+   "drive_files": {
+    "long": "1YQmGLiAYdAjGELGC8n1hUTjCvPpvnZss",
+    "short": "15wMBNv5u4Y8vJGxklmWRS9PZtpqb3IVx",
+    "thumb": "1jtse88EeRNu8CPLPoY6_XJ9ACmiFyoLd"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-06 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep36 in 'Tech101 Video Log'. Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.3 dB mean); Short -1.5 dB (about -17.3 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after)."
   },
   {
    "n": 37,
@@ -1447,6 +1479,16 @@
   {
    "n": 40,
    "topic": "How does an induction hob heat the pan but not the glass? (eddy currents and magnetic fields)",
+   "status": "queued"
+  },
+  {
+   "n": 41,
+   "topic": "How does a CPU cache keep a processor fed? (memory hierarchy, hits and misses)",
+   "status": "queued"
+  },
+  {
+   "n": 42,
+   "topic": "How does a weather satellite see clouds at night? (infrared imaging and geostationary orbit)",
    "status": "queued"
   }
  ],
