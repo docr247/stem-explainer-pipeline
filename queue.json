@@ -1473,13 +1473,44 @@
   {
    "n": 37,
    "topic": "How does a heat pump move heat from cold air into a warm house? (refrigerant, compressor and the vapour-compression cycle)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-07",
    "format": "myth-buster",
    "style": "blueprint",
    "claimed_at": "2026-12-07T07:25:00+04:00",
    "attempts": 1,
-   "created": "2026-12-07"
+   "created": "2026-12-07",
+   "long_title": "Your Heat Pump Doesn't Make Heat (How Heat Pumps Really Work)",
+   "short_title": "Heat Pumps Don't Make Heat #Shorts",
+   "description": "A heat pump can pull heat out of freezing air and deliver around three units of heat for every unit of electricity. We test three common myths and see how it really works: why heat flows downhill and needs a pump, the coefficient of performance (C O P), refrigerants that boil far below freezing, how pressure moves the boiling point, the four-part vapour-compression cycle (evaporator, compressor, condenser, expansion valve), why cold weather lowers efficiency but doesn't stop it, frost and defrost, why your fridge and air conditioner are heat pumps too, and why lower radiator temperatures help.\n\n0:00 Heat from freezing air\n0:19 Three myths\n0:38 Myth 1: Just a heater?\n1:40 Step 2: The trick\n2:45 Step 3: The cycle\n4:42 Myth 2: Freezing weather\n6:11 Myth 3: Air conditioner?\n7:07 In your home\n8:11 Recap\n\nPart of the Tech 101 series on Tech101Daily.\nNext episode: How does a rocket engine push itself through empty space? (thrust, nozzles and Newton's third law)\n\n#HeatPump #HowItWorks #Engineering #Physics #Energy #Tech101",
+   "short_description": "A heat pump doesn't make heat, it moves it: a refrigerant boils cold outside, soaking up heat even from freezing air, then a compressor squeezes it hot to warm your home. On a typical day that's around three units of heat per unit of electricity. Watch the full video, \"Your Heat Pump Doesn't Make Heat\", on Tech101Daily.\n\n#Shorts #HeatPump #HowItWorks #Tech101",
+   "tags": [
+    "how heat pumps work",
+    "heat pump",
+    "air source heat pump",
+    "heat pump myths",
+    "vapour compression cycle",
+    "refrigerant",
+    "compressor",
+    "coefficient of performance",
+    "COP",
+    "heat pump in cold weather",
+    "defrost cycle",
+    "reversing valve",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Heat from freezing air / 0:19 Three myths / 0:38 Myth 1: Just a heater? / 1:40 Step 2: The trick / 2:45 Step 3: The cycle / 4:42 Myth 2: Freezing weather / 6:11 Myth 3: Air conditioner? / 7:07 In your home / 8:11 Recap",
+   "long_length": "8:41",
+   "short_seconds": 44,
+   "drive_folder_id": "1_LkaR5jdz39XkE4FZovYS6oXPF9BsrX1",
+   "drive_date_folder_id": "1bIJ_YcOk927ymdoZWEId4nj2I7wkRKeF",
+   "drive_files": {
+    "long": "1bZYeH4RroXqqfB9wQW-wg3QBG7aXKu9x",
+    "short": "1VAiGWA2O3rfOyoTie7xrxyY7Ly1kAIH-",
+    "thumb": "1X7IptBm4Cc26_TXO1QX55N-UTr1PbcX9"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-07 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep37 in 'Tech101 Video Log'. Channel: Tech101Daily. Long-form in Drive is the CRF 23 upload copy (about -16.5 dB mean); Short about -16.7 dB mean. Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). COP figures are labelled examples; ideal limits computed as T_hot/(T_hot-T_cold) in kelvin."
   },
   {
    "n": 38,
@@ -1504,6 +1535,11 @@
   {
    "n": 42,
    "topic": "How does a weather satellite see clouds at night? (infrared imaging and geostationary orbit)",
+   "status": "queued"
+  },
+  {
+   "n": 43,
+   "topic": "How does video streaming keep playing when your internet slows down? (compression, buffering and adaptive bitrate)",
    "status": "queued"
   }
  ],
