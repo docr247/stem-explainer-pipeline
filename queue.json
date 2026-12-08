@@ -1515,13 +1515,44 @@
   {
    "n": 38,
    "topic": "How does a rocket engine push itself through empty space? (thrust, nozzles and Newton's third law)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-08",
    "format": "deep-dive",
    "style": "chalk",
    "claimed_at": "2026-12-08T07:24:00+04:00",
    "attempts": 1,
-   "created": "2026-12-08"
+   "created": "2026-12-08",
+   "long_title": "Rockets Don't Push Against Air (How Rocket Engines Really Work)",
+   "short_title": "Rockets Don't Push Against Air #Shorts",
+   "description": "There's no air in space, so what does a rocket push against? Nothing at all: it throws hot gas backwards, and in a vacuum the same engine actually pushes harder. We cover Newton's third law and where the push really lands, why rockets carry their own oxidiser, the combustion chamber and how its walls are cooled by the fuel, turbopumps, the converging-diverging nozzle that makes exhaust supersonic, exhaust speeds, sea-level vs vacuum bells, thrust, the rocket equation and why rockets are mostly propellant, staging, and how a swivelling engine steers.\n\n0:00 No air in space\n0:16 What we'll cover\n0:34 Step 1: The push\n1:52 Step 2: The fire\n3:38 Step 3: The nozzle\n5:38 Step 4: Fuel maths\n7:08 Step 5: Steering\n7:49 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does your phone keep a call going as you move between cell towers? (cells, handover)\n\n#Rockets #HowItWorks #Space #Physics #Engineering #Tech101",
+   "short_description": "Rockets don't push against the air. They throw hot gas backwards, and the gas pushes them forwards. A nozzle squeezes the gas to the speed of sound, then widens so it goes even faster, and in a vacuum the same engine pushes harder. Watch the full video, \"Rockets Don't Push Against Air\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Rockets #HowItWorks #Tech101",
+   "tags": [
+    "how rocket engines work",
+    "rocket engine",
+    "rocket propulsion",
+    "Newton's third law",
+    "thrust",
+    "rocket nozzle",
+    "de Laval nozzle",
+    "combustion chamber",
+    "regenerative cooling",
+    "turbopump",
+    "rocket equation",
+    "rocket staging",
+    "Tech 101"
+   ],
+   "chapters": "0:00 No air in space / 0:16 What we'll cover / 0:34 Step 1: The push / 1:52 Step 2: The fire / 3:38 Step 3: The nozzle / 5:38 Step 4: Fuel maths / 7:08 Step 5: Steering / 7:49 Recap",
+   "long_length": "8:22",
+   "short_seconds": 43,
+   "drive_folder_id": "18yKDLZu736KA6IGzXdZ2r-oBKWNZR6Ai",
+   "drive_date_folder_id": "1vCepIyW-LOMNf-tdQYsI0Klwx5-k9Ipy",
+   "drive_files": {
+    "long": "148AW_8UeDJuL6DgMsGWJoat4fUCjufob",
+    "short": "1szcQqhmkPi7IAdWwrJX_HinkhGxoN1bc",
+    "thumb": "1YlV2cpPIBeWygcQ2-RhyYQ8pDpdAU7qQ"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-08 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep38 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -16.8 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (removed after). Typical/example values labelled on screen; rocket-equation example computed with math.exp (9.4 km/s, 3 km/s exhaust)."
   },
   {
    "n": 39,
@@ -1546,6 +1577,11 @@
   {
    "n": 43,
    "topic": "How does video streaming keep playing when your internet slows down? (compression, buffering and adaptive bitrate)",
+   "status": "queued"
+  },
+  {
+   "n": 44,
+   "topic": "How does a cochlear implant let a deaf person hear? (microphone, sound processor, electrodes and the auditory nerve)",
    "status": "queued"
   }
  ],
