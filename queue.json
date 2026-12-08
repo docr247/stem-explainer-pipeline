@@ -1515,7 +1515,13 @@
   {
    "n": 38,
    "topic": "How does a rocket engine push itself through empty space? (thrust, nozzles and Newton's third law)",
-   "status": "queued"
+   "status": "producing",
+   "planned_for": "2026-12-08",
+   "format": "deep-dive",
+   "style": "chalk",
+   "claimed_at": "2026-12-08T07:24:00+04:00",
+   "attempts": 1,
+   "created": "2026-12-08"
   },
   {
    "n": 39,
