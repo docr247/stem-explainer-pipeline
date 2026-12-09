@@ -1477,7 +1477,7 @@
   {
    "n": 37,
    "topic": "How does a heat pump move heat from cold air into a warm house? (refrigerant, compressor and the vapour-compression cycle)",
-   "status": "made",
+   "status": "uploaded",
    "planned_for": "2026-12-07",
    "format": "myth-buster",
    "style": "blueprint",
@@ -1514,7 +1514,11 @@
     "thumb": "1X7IptBm4Cc26_TXO1QX55N-UTr1PbcX9"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-07 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep37 in 'Tech101 Video Log'. Channel: Tech101Daily. Long-form in Drive is the CRF 23 upload copy (about -16.5 dB mean); Short about -16.7 dB mean. Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). COP figures are labelled examples; ideal limits computed as T_hot/(T_hot-T_cold) in kelvin."
+   "note": "Made 2026-12-07 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep37 in 'Tech101 Video Log'. Channel: Tech101Daily. Long-form in Drive is the CRF 23 upload copy (about -16.5 dB mean); Short about -16.7 dB mean. Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). COP figures are labelled examples; ideal limits computed as T_hot/(T_hot-T_cold) in kelvin.",
+   "rtl_long_id": "90dWcrOZY0U",
+   "t101d_short_id": "YXHs6JrNvpw",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dgum9VvzGvl/",
+   "fb_post_link": "https://www.facebook.com/reel/1535004389690989"
   },
   {
    "n": 38,
