@@ -1561,13 +1561,44 @@
   {
    "n": 39,
    "topic": "How does your phone keep a call going as you move between cell towers? (cells, handover)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-09",
    "format": "myth-buster",
    "style": "paper",
    "claimed_at": "2026-12-09T07:23:00+04:00",
    "attempts": 1,
-   "created": "2026-12-09"
+   "created": "2026-12-09",
+   "long_title": "Your Call Jumps Between Towers (How Cell Handover Really Works)",
+   "short_title": "Your Call Jumps Towers Mid-Sentence #Shorts",
+   "description": "Your phone can hand a call from one cell tower to the next, mid-sentence, and you never hear it. We test three myths: does your phone always use the nearest tower, does your phone decide when to switch, and does switching cut your call? Along the way: cells and sectors, frequency reuse and cell IDs, dBm and why the best signal beats the nearest, idle-mode cell reselection and paging, measurement reports with a margin and a timer, ping-pong, the handover messages step by step, data forwarding and the path switch, the 4G break-before-make gap, and 3G soft handover.\n\n0:00 Your call is jumping towers\n0:16 Three myths to test\n0:33 Step 1: Cells\n1:33 Step 2: Nearest tower?\n2:44 Step 3: Who decides?\n4:47 Step 4: The handover\n6:06 Step 5: Does it cut your call?\n7:19 Scorecard\n7:35 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an induction hob heat the pan but not the glass? (eddy currents and magnetic fields)\n\n#MobileNetworks #HowItWorks #Smartphones #4G #Engineering #Tech101",
+   "short_description": "Your phone can switch cell towers in the middle of a call. It doesn't just pick the nearest tower: it measures the signals and the best one wins. On a call, your phone reports and the network gives the order, and the switch itself takes just tens of milliseconds. Watch the full video, \"Your Call Jumps Between Towers\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #MobileNetworks #HowItWorks #Tech101",
+   "tags": [
+    "how cell towers work",
+    "cell handover",
+    "handoff",
+    "mobile network",
+    "cellular network",
+    "4G LTE",
+    "5G",
+    "cell tower",
+    "signal strength dBm",
+    "cell reselection",
+    "soft handover",
+    "how phones work",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Your call is jumping towers / 0:16 Three myths to test / 0:33 Step 1: Cells / 1:33 Step 2: Nearest tower? / 2:44 Step 3: Who decides? / 4:47 Step 4: The handover / 6:06 Step 5: Does it cut your call? / 7:19 Scorecard / 7:35 Recap",
+   "long_length": "8:02",
+   "short_seconds": 38,
+   "drive_folder_id": "1Fc9HsMHuPVzWYI4IsQqIFhJbDUfz_faS",
+   "drive_date_folder_id": "1sULHxg9q7GGsFzMHtJHMWi_94tQ6lX3d",
+   "drive_files": {
+    "long": "1PTT5POhS-_rSH3MOHawdGqjBBjkseIYP",
+    "short": "1O0V7BhtUTSnCLfRJau-s17VFozo8HWyt",
+    "thumb": "1qI-Q9VuvwHyNyxQ0wRdNUsWGTKoLbfla"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-09 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep39 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.4 dB mean); Short -1.5 dB (about -17.2 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example values (dBm, 3 dB margin, 0.32 s timer, ~40 ms gap, cell IDs, distances) labelled on screen."
   },
   {
    "n": 40,
@@ -1592,6 +1623,11 @@
   {
    "n": 44,
    "topic": "How does a cochlear implant let a deaf person hear? (microphone, sound processor, electrodes and the auditory nerve)",
+   "status": "queued"
+  },
+  {
+   "n": 45,
+   "topic": "How does a smart speaker hear its wake word without sending everything to the cloud? (always-on microphones, keyword spotting on the device)",
    "status": "queued"
   }
  ],
