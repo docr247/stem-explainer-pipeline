@@ -1607,7 +1607,12 @@
   {
    "n": 40,
    "topic": "How does an induction hob heat the pan but not the glass? (eddy currents and magnetic fields)",
-   "status": "queued"
+   "status": "producing",
+   "planned_for": "2026-12-10",
+   "format": "what-happens-if",
+   "style": "blueprint",
+   "claimed_at": "2026-12-10T07:30:00+04:00",
+   "attempts": 1
   },
   {
    "n": 41,
