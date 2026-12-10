@@ -1607,12 +1607,44 @@
   {
    "n": 40,
    "topic": "How does an induction hob heat the pan but not the glass? (eddy currents and magnetic fields)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-10",
    "format": "what-happens-if",
    "style": "blueprint",
    "claimed_at": "2026-12-10T07:30:00+04:00",
-   "attempts": 1
+   "attempts": 1,
+   "created": "2026-12-10",
+   "long_title": "Your Pan Heats Itself (How Induction Hobs Really Work)",
+   "short_title": "Only Half This Egg Cooks #Shorts",
+   "description": "Cut a frying pan in half, crack an egg across the edge, and only the half on the metal cooks. Why? Because an induction hob doesn't heat your pan: your pan heats itself. We follow the energy from the wall socket into the metal: the coil and inverter, the fast-flipping magnetic field, Faraday's discovery, eddy currents, why glass doesn't heat itself (but can still burn you), the fridge magnet test and why copper fails, how the hob detects a pan, why it buzzes, and how it compares with gas.\n\n0:00 Half a pan, one egg\n0:19 What we'll cover\n0:38 Step 1: The coil\n1:58 Step 2: The swirl\n3:19 Step 3: The cool glass\n4:14 Step 4: The right pan\n5:43 Step 5: The clever bits\n6:46 Step 6: Is it better?\n7:46 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a CPU cache keep a processor fed? (memory hierarchy, hits and misses)\n\n#Induction #HowItWorks #Physics #Engineering #Electromagnetism #Tech101",
+   "short_description": "Same induction hob, same egg, but only the half on the metal cooks. The hob makes a fast-flipping magnetic field that passes through the glass and stirs up electric currents in the pan, so the pan heats itself. Watch the full video, \"Your Pan Heats Itself\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Induction #HowItWorks #Tech101",
+   "tags": [
+    "how induction cooking works",
+    "induction hob",
+    "induction cooktop",
+    "eddy currents",
+    "electromagnetic induction",
+    "Faraday's law",
+    "magnetic field",
+    "induction vs gas",
+    "skin effect",
+    "why copper pans don't work on induction",
+    "physics explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Half a pan, one egg / 0:19 What we'll cover / 0:38 Step 1: The coil / 1:58 Step 2: The swirl / 3:19 Step 3: The cool glass / 4:14 Step 4: The right pan / 5:43 Step 5: The clever bits / 6:46 Step 6: Is it better? / 7:46 Recap",
+   "long_length": "8:17",
+   "short_seconds": 46,
+   "drive_folder_id": "1FXGE1cA8KY4hUNiHHKWJ0z5A7yBCPk_2",
+   "drive_date_folder_id": "1dCJVLmYICKYa7kNbcZ0i0lbWO2e4tb7R",
+   "drive_files": {
+    "long": "1ed1cytkkrtIO1HRGfoHyQiSZB6rls3RG",
+    "short": "1KXH40sIg4zHlZ9xiLxzyoRq_G8VV2qLy",
+    "thumb": "17b-g3la58Wn7itYdukDE_FpeNh24amxi"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-10 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep40 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.4 dB mean); Short -1 dB (about -17.8 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example/typical values (25 kHz, skin depths, efficiencies, 2 kW litre race) labelled on screen."
   },
   {
    "n": 41,
@@ -1637,6 +1669,11 @@
   {
    "n": 45,
    "topic": "How does a smart speaker hear its wake word without sending everything to the cloud? (always-on microphones, keyword spotting on the device)",
+   "status": "queued"
+  },
+  {
+   "n": 46,
+   "topic": "How does a lift (elevator) stop itself from falling? (counterweights, brakes and the overspeed governor)",
    "status": "queued"
   }
  ],
