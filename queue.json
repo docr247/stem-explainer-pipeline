@@ -1569,7 +1569,7 @@
   {
    "n": 39,
    "topic": "How does your phone keep a call going as you move between cell towers? (cells, handover)",
-   "status": "made",
+   "status": "uploaded",
    "planned_for": "2026-12-09",
    "format": "myth-buster",
    "style": "paper",
@@ -1606,7 +1606,11 @@
     "thumb": "1qI-Q9VuvwHyNyxQ0wRdNUsWGTKoLbfla"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-09 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep39 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.4 dB mean); Short -1.5 dB (about -17.2 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example values (dBm, 3 dB margin, 0.32 s timer, ~40 ms gap, cell IDs, distances) labelled on screen."
+   "note": "Made 2026-12-09 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep39 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.4 dB mean); Short -1.5 dB (about -17.2 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example values (dBm, 3 dB margin, 0.32 s timer, ~40 ms gap, cell IDs, distances) labelled on screen.",
+   "rtl_long_id": "Tv2EWR0zR-k",
+   "t101d_short_id": "M6CuEUdVgPU",
+   "ig_reel_permalink": "https://www.instagram.com/reel/DgzwdqGBR9y/",
+   "fb_post_link": "https://www.facebook.com/reel/1845314046719490"
   },
   {
    "n": 40,
