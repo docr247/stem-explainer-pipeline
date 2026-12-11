@@ -1653,12 +1653,44 @@
   {
    "n": 41,
    "topic": "How does a CPU cache keep a processor fed? (memory hierarchy, hits and misses)",
-   "status": "producing",
+   "status": "made",
    "planned_for": "2026-12-11",
    "format": "myth-buster",
    "style": "chalk",
    "claimed_at": "2026-12-11T07:23:00+04:00",
-   "attempts": 1
+   "attempts": 1,
+   "created": "2026-12-11",
+   "long_title": "Your RAM Is Too Slow for Your CPU (How CPU Cache Really Works)",
+   "short_title": "Your CPU Waits Hundreds of Ticks for RAM #Shorts",
+   "description": "Your processor can tick hundreds of times while it waits for one number from main memory. So how does it ever get anything done? We test three myths: is memory fast enough to keep up, is a bigger cache always better, and does the same work always take the same time? Along the way: latency vs bandwidth, DRAM vs SRAM, the memory wall, hits and misses, temporal and spatial locality, 64-byte cache lines, why every percent of hit rate counts, the L1/L2/L3 ladder, how tag, set and offset bits find data instantly, eviction and write-back, why walking a table by columns can be several times slower than by rows, prefetchers, pointer chasing, and cache coherence.\n\n0:00 Waiting for one number\n0:16 Three myths to test\n0:34 Step 1: Is memory fast enough?\n2:18 Step 2: The cache\n3:48 Step 3: Is bigger better?\n5:01 Step 4: Finding data\n5:52 Step 5: Same work, same speed?\n7:32 Step 6: Many cores\n7:51 Scorecard\n8:01 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a weather satellite see clouds at night? (infrared imaging and geostationary orbit)\n\n#CPU #HowItWorks #ComputerScience #Programming #Engineering #Tech101",
+   "short_description": "Your processor can tick hundreds of times while it waits for one number from main memory. So it keeps a tiny, fast memory right next to it: the cache. It grabs whole 64-byte lines, which is why the order you walk through memory can change your code's speed several times over. Watch the full video, \"Your RAM Is Too Slow for Your CPU\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #CPU #HowItWorks #Tech101",
+   "tags": [
+    "how CPU cache works",
+    "CPU cache",
+    "L1 L2 L3 cache",
+    "memory hierarchy",
+    "cache hit and miss",
+    "cache line",
+    "RAM latency",
+    "memory wall",
+    "locality of reference",
+    "computer architecture",
+    "programming performance",
+    "how computers work",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Waiting for one number / 0:16 Three myths to test / 0:34 Step 1: Is memory fast enough? / 2:18 Step 2: The cache / 3:48 Step 3: Is bigger better? / 5:01 Step 4: Finding data / 5:52 Step 5: Same work, same speed? / 7:32 Step 6: Many cores / 7:51 Scorecard / 8:01 Recap",
+   "long_length": "8:32",
+   "short_seconds": 40,
+   "drive_folder_id": "1zNCdDuUaHxcseHzY9rX7Sgelz0d_iIUC",
+   "drive_date_folder_id": "1DtPg7nL62rynggbtBw4kpBK9HpLLZfhd",
+   "drive_files": {
+    "long": "1HSs63bElOZJPUqBOjkdFwzaCIrsMaRIf",
+    "short": "12eT_3lSyd92QwxVSNptTpWYJnfoK9Knv",
+    "thumb": "1Vh7W1838fN_3o7Eqm_dAZMBS2Qd2aWHg"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-11 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep41 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -16.4 dB mean); Short -2 dB (about -16.8 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example/typical values (4 GHz, 80 ns = 320 ticks, L1/L2/L3 ranges, 64-byte lines, 4/300-tick hit-rate example, 32 KB 8-way = 64 sets) labelled on screen; memory-wall chart and row/column timing bars labelled illustrative."
   },
   {
    "n": 42,
@@ -1683,6 +1715,11 @@
   {
    "n": 46,
    "topic": "How does a lift (elevator) stop itself from falling? (counterweights, brakes and the overspeed governor)",
+   "status": "queued"
+  },
+  {
+   "n": 47,
+   "topic": "How does an aeroplane wing actually create lift? (pressure differences, angle of attack, and the equal-transit-time myth)",
    "status": "queued"
   }
  ],
