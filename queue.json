@@ -1653,7 +1653,12 @@
   {
    "n": 41,
    "topic": "How does a CPU cache keep a processor fed? (memory hierarchy, hits and misses)",
-   "status": "queued"
+   "status": "producing",
+   "planned_for": "2026-12-11",
+   "format": "myth-buster",
+   "style": "chalk",
+   "claimed_at": "2026-12-11T07:23:00+04:00",
+   "attempts": 1
   },
   {
    "n": 42,
