@@ -1699,7 +1699,44 @@
   {
    "n": 42,
    "topic": "How does a weather satellite see clouds at night? (infrared imaging and geostationary orbit)",
-   "status": "queued"
+   "status": "made",
+   "planned_for": "2026-12-12",
+   "format": "versus",
+   "style": "paper",
+   "claimed_at": "2026-12-12T07:23:00+04:00",
+   "attempts": 1,
+   "created": "2026-12-12",
+   "long_title": "Satellites See Cold, Not Clouds (How Weather Satellites Really Work)",
+   "short_title": "How Satellites See Clouds at Night #Shorts",
+   "description": "At midnight there's no sunlight on the clouds, yet weather satellites keep sending pictures every few minutes. The trick: they don't look for light, they measure heat. We put visible light and infrared head to head: geostationary vs polar orbits, why the Sun glows short and the Earth glows long, the atmospheric window, why visible goes black at night, why higher clouds are colder, brightness temperature, why cold is painted white, the low-fog problem and the two-channel trick, the water vapour channel, scanning mirrors and chilled detectors, how often a new picture arrives, cloud-tracked winds, and what the pretty night-time Earth images really show.\n\n0:00 Midnight, still cloud pictures\n0:16 Visible vs infrared\n0:35 Step 1: The orbit\n1:38 Step 2: The light\n2:41 Step 3: Visible\n3:40 Step 4: Infrared\n5:06 Step 5: Water vapour\n5:30 Step 6: Inside the camera\n6:33 Step 7: To a forecast\n7:12 Scorecard\n7:31 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does video streaming keep playing when your internet slows down? (compression, buffering and adaptive bitrate)\n\n#WeatherSatellite #Infrared #HowItWorks #Space #Meteorology #Tech101",
+   "short_description": "At midnight there's no sunlight on the clouds, so how do weather satellites still see them? They measure heat: cold cloud tops glow less infrared than the warm ground, and cold is painted white. Low fog is the tricky one, so forecasters compare two infrared channels. Watch the full video, \"Satellites See Cold, Not Clouds\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #WeatherSatellite #Infrared #Tech101",
+   "tags": [
+    "how weather satellites work",
+    "weather satellite",
+    "infrared satellite image",
+    "geostationary orbit",
+    "polar orbiting satellite",
+    "visible vs infrared",
+    "brightness temperature",
+    "atmospheric window",
+    "water vapour satellite image",
+    "fog detection satellite",
+    "meteorology explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Midnight, still cloud pictures / 0:16 Visible vs infrared / 0:35 Step 1: The orbit / 1:38 Step 2: The light / 2:41 Step 3: Visible / 3:40 Step 4: Infrared / 5:06 Step 5: Water vapour / 5:30 Step 6: Inside the camera / 6:33 Step 7: To a forecast / 7:12 Scorecard / 7:31 Recap",
+   "long_length": "8:02",
+   "short_seconds": 40,
+   "drive_date_folder_id": "1sMacMlJxk3f2K2rlXduPi-tdGVhn_KzY",
+   "drive_folder_id": "1qLENERAosGLx_0AtP1MXgbOfs3tYVgGh",
+   "drive_files": {
+    "long": "1ST8JurDAHPXR1xAjKCKyGpUv5I5JU3Uu",
+    "short": "1j0PHbULh11uCkxGE7mcRqVERhFlZVlzT",
+    "thumb": "1B3TuUbSpIFqmS-sItWbZDJnBRq9YEQ8L"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-12 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep42 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain; Long-form about -17.4 dB mean; Short -2 dB (about -17.5 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). All satellite pictures are drawn from an invented weather scene (labelled on screen), not real imagery. Typical values (35,800 km, ~40% of surface, ~800 km polar, 0.5 km vs 2 km pixels, 10-15 min full disc, ~1 min small areas, 6.5 C/km average lapse rate, -45 C colour threshold as an example) labelled on screen; window/transmission chart labelled simplified; wind arrows labelled illustrative."
   },
   {
    "n": 43,
@@ -1724,6 +1761,11 @@
   {
    "n": 47,
    "topic": "How does an aeroplane wing actually create lift? (pressure differences, angle of attack, and the equal-transit-time myth)",
+   "status": "queued"
+  },
+  {
+   "n": 48,
+   "topic": "How does a car's airbag know when to fire? (crash-sensing accelerometers, the decision in milliseconds, and the gas generator)",
    "status": "queued"
   }
  ],
