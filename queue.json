@@ -1662,7 +1662,7 @@
   {
    "n": 41,
    "topic": "How does a CPU cache keep a processor fed? (memory hierarchy, hits and misses)",
-   "status": "made",
+   "status": "uploaded",
    "planned_for": "2026-12-11",
    "format": "myth-buster",
    "style": "chalk",
@@ -1699,7 +1699,11 @@
     "thumb": "1Vh7W1838fN_3o7Eqm_dAZMBS2Qd2aWHg"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-11 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep41 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -16.4 dB mean); Short -2 dB (about -16.8 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example/typical values (4 GHz, 80 ns = 320 ticks, L1/L2/L3 ranges, 64-byte lines, 4/300-tick hit-rate example, 32 KB 8-way = 64 sets) labelled on screen; memory-wall chart and row/column timing bars labelled illustrative."
+   "note": "Made 2026-12-11 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep41 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -16.4 dB mean); Short -2 dB (about -16.8 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). Example/typical values (4 GHz, 80 ns = 320 ticks, L1/L2/L3 ranges, 64-byte lines, 4/300-tick hit-rate example, 32 KB 8-way = 64 sets) labelled on screen; memory-wall chart and row/column timing bars labelled illustrative.",
+   "rtl_long_id": "aTUukAiUFvA",
+   "t101d_short_id": "QWv2Qksomdc",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dg46FxxNSzJ/",
+   "fb_post_link": "https://www.facebook.com/reel/1477298594518655"
   },
   {
    "n": 42,
