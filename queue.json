@@ -1746,7 +1746,44 @@
   {
    "n": 43,
    "topic": "How does video streaming keep playing when your internet slows down? (compression, buffering and adaptive bitrate)",
-   "status": "queued"
+   "status": "made",
+   "planned_for": "2026-12-13",
+   "format": "myth-buster",
+   "style": "blueprint",
+   "claimed_at": "2026-12-13T07:23:00+04:00",
+   "attempts": 1,
+   "created": "2026-12-13",
+   "long_title": "Your Video Isn't One File (How Video Streaming Really Works)",
+   "short_title": "Why Your Video Goes Blurry, Not Stuck #Shorts",
+   "description": "Your internet slows right down, yet the video keeps playing: it just goes a little softer, then sharpens again. That's your video player making a choice, on purpose. We test three common myths about streaming: that a video is sent as a series of pictures (compression, keyframes, predicted frames and motion vectors), that you're downloading one big file (chunks, the bitrate ladder, the manifest and content delivery networks), and that buffering means your internet is too slow (the buffer as a tank, timing every chunk, the rules players use to pick a quality, why videos start blurry, and when it really stalls). Plus why 'auto' quality usually beats forcing the top setting.\n\n0:00 Softer, but still playing\n0:19 Three myths\n0:39 Myth 1: A series of pictures?\n1:23 Step 2: The squeeze\n2:44 Myth 2: One big file?\n4:04 Step 4: The delivery\n4:45 Myth 3: Buffering = slow internet?\n7:06 Step 6: In your home\n7:45 Scorecard\n8:04 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a cochlear implant let a deaf person hear? (microphone, sound processor, electrodes and the auditory nerve)\n\n#VideoStreaming #HowItWorks #Internet #Compression #Networking #Tech101",
+   "short_description": "Your internet slowed down but the video kept playing, just blurrier. That's on purpose: the video is cut into chunks of a few seconds, each made at several qualities, and your player picks one per chunk to keep its buffer from running dry. Watch the full video, \"Your Video Isn't One File\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #VideoStreaming #HowItWorks #Tech101",
+   "tags": [
+    "how video streaming works",
+    "adaptive bitrate streaming",
+    "video buffering",
+    "why videos go blurry",
+    "video compression",
+    "keyframes and motion vectors",
+    "bitrate ladder",
+    "HLS and DASH",
+    "content delivery network",
+    "buffering explained",
+    "internet explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Softer, but still playing / 0:19 Three myths / 0:39 Myth 1: A series of pictures? / 1:23 Step 2: The squeeze / 2:44 Myth 2: One big file? / 4:04 Step 4: The delivery / 4:45 Myth 3: Buffering = slow internet? / 7:06 Step 6: In your home / 7:45 Scorecard / 8:04 Recap",
+   "long_length": "8:34",
+   "short_seconds": 40,
+   "drive_date_folder_id": "1vANBRZVdszmKliygRw5yGw49ouV_LfK_",
+   "drive_folder_id": "1vRWi8-Si56d8OQk-1r-tdlOihYFIwaUT",
+   "drive_files": {
+    "long": "1RtM2A_Js5oZ8nXv-_ScISJvFhRO_gfzk",
+    "short": "1oIupacvJpYN8nnEL5J3p0g2celmfjG81",
+    "thumb": "1NIob9aNxPxdj22UoNcOGtcp54v6f229M"
+   },
+   "drive_backup": true,
+   "note": "Made 2026-12-13 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep43 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.5 dB mean); Short -1 dB (about -17.6 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). The test picture is an invented scene. Example/typical values labelled on screen: ~1.5 Gbit/s raw 1080p30 vs ~5 Mbit/s stream (~300x), example bitrate ladder (240p 0.4 to 4K 16 Mbit/s), 4 s chunks, 20 Mbit/s worked example, buffer levels and charts marked illustrative; frame sizes marked illustrative; compression stages marked not to scale."
   },
   {
    "n": 44,
@@ -1771,6 +1808,11 @@
   {
    "n": 48,
    "topic": "How does a car's airbag know when to fire? (crash-sensing accelerometers, the decision in milliseconds, and the gas generator)",
+   "status": "queued"
+  },
+  {
+   "n": 49,
+   "topic": "How does a phone's fingerprint sensor read your finger? (capacitive, optical and ultrasonic sensors, ridges and valleys, matching minutiae, and why a photo of a fingerprint usually isn't enough)",
    "status": "queued"
   }
  ],
