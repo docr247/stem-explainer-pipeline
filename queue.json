@@ -1792,7 +1792,13 @@
   {
    "n": 44,
    "topic": "How does a cochlear implant let a deaf person hear? (microphone, sound processor, electrodes and the auditory nerve)",
-   "status": "queued"
+   "status": "queued",
+   "format": "what-happens-if",
+   "style": "chalk",
+   "planned_for": "2026-12-14",
+   "claimed_at": "2026-12-14T07:23:00+04:00",
+   "attempts": 1,
+   "note": "2026-12-14 maker run: src/ep44.py, short44.py, thumb_ep44.py written and rendered (long 7:13, Short 41.5 s, QA ok). Thumbnail saved to Drive 2026-12-14/Ep44_cochlear_implant (folder 1zord7dhSSqz70FvX4WfVbI1wH2HPPIcp, thumb 1VrfmYyd_jmZGmNsrS2TPHrvasCQFQYvG). Videos NOT saved: Short (8.4 MB) and long (53 MB) exceed the Drive connector's per-call limit, and the force-push to the media branch for the Zapier copy was refused by the run's permission check. Not logged in the sheet yet; waiting on Ravi."
   },
   {
    "n": 45,
