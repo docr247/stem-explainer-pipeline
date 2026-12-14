@@ -1708,7 +1708,7 @@
   {
    "n": 42,
    "topic": "How does a weather satellite see clouds at night? (infrared imaging and geostationary orbit)",
-   "status": "made",
+   "status": "uploaded",
    "planned_for": "2026-12-12",
    "format": "versus",
    "style": "paper",
@@ -1745,7 +1745,11 @@
     "thumb": "1B3TuUbSpIFqmS-sItWbZDJnBRq9YEQ8L"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-12 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep42 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain; Long-form about -17.4 dB mean; Short -2 dB (about -17.5 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). All satellite pictures are drawn from an invented weather scene (labelled on screen), not real imagery. Typical values (35,800 km, ~40% of surface, ~800 km polar, 0.5 km vs 2 km pixels, 10-15 min full disc, ~1 min small areas, 6.5 C/km average lapse rate, -45 C colour threshold as an example) labelled on screen; window/transmission chart labelled simplified; wind arrows labelled illustrative."
+   "note": "Made 2026-12-12 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep42 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain; Long-form about -17.4 dB mean; Short -2 dB (about -17.5 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). All satellite pictures are drawn from an invented weather scene (labelled on screen), not real imagery. Typical values (35,800 km, ~40% of surface, ~800 km polar, 0.5 km vs 2 km pixels, 10-15 min full disc, ~1 min small areas, 6.5 C/km average lapse rate, -45 C colour threshold as an example) labelled on screen; window/transmission chart labelled simplified; wind arrows labelled illustrative.",
+   "rtl_long_id": "mxDlgtnRwt8",
+   "t101d_short_id": "EbvGrI1O2WQ",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dg7e44OAECp/",
+   "fb_post_link": "https://www.facebook.com/reel/3323233937879737"
   },
   {
    "n": 43,
