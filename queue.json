@@ -1754,7 +1754,7 @@
   {
    "n": 43,
    "topic": "How does video streaming keep playing when your internet slows down? (compression, buffering and adaptive bitrate)",
-   "status": "made",
+   "status": "uploaded",
    "planned_for": "2026-12-13",
    "format": "myth-buster",
    "style": "blueprint",
@@ -1791,7 +1791,11 @@
     "thumb": "1NIob9aNxPxdj22UoNcOGtcp54v6f229M"
    },
    "drive_backup": true,
-   "note": "Made 2026-12-13 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep43 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.5 dB mean); Short -1 dB (about -17.6 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). The test picture is an invented scene. Example/typical values labelled on screen: ~1.5 Gbit/s raw 1080p30 vs ~5 Mbit/s stream (~300x), example bitrate ladder (240p 0.4 to 4K 16 Mbit/s), 4 s chunks, 20 Mbit/s worked example, buffer levels and charts marked illustrative; frame sizes marked illustrative; compression stages marked not to scale."
+   "note": "Made 2026-12-13 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep43 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.5 dB mean); Short -1 dB (about -17.6 dB mean). Short and thumbnail uploaded directly; long-form copied in via Zapier from the media branch (removed after). The test picture is an invented scene. Example/typical values labelled on screen: ~1.5 Gbit/s raw 1080p30 vs ~5 Mbit/s stream (~300x), example bitrate ladder (240p 0.4 to 4K 16 Mbit/s), 4 s chunks, 20 Mbit/s worked example, buffer levels and charts marked illustrative; frame sizes marked illustrative; compression stages marked not to scale.",
+   "rtl_long_id": "GSmhm0dBsII",
+   "t101d_short_id": "RAVjFzGhF5o",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dg-Dv1js23B/",
+   "fb_post_link": "https://www.facebook.com/reel/2767385250366990"
   },
   {
    "n": 44,
