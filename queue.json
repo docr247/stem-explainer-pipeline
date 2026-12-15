@@ -1796,13 +1796,44 @@
   {
    "n": 44,
    "topic": "How does a cochlear implant let a deaf person hear? (microphone, sound processor, electrodes and the auditory nerve)",
-   "status": "queued",
+   "status": "made",
    "format": "what-happens-if",
    "style": "chalk",
    "planned_for": "2026-12-14",
    "claimed_at": "2026-12-14T07:23:00+04:00",
    "attempts": 1,
-   "note": "2026-12-14 maker run: src/ep44.py, short44.py, thumb_ep44.py written and rendered (long 7:13, Short 41.5 s, QA ok). Thumbnail saved to Drive 2026-12-14/Ep44_cochlear_implant (folder 1zord7dhSSqz70FvX4WfVbI1wH2HPPIcp, thumb 1VrfmYyd_jmZGmNsrS2TPHrvasCQFQYvG). Videos NOT saved: Short (8.4 MB) and long (53 MB) exceed the Drive connector's per-call limit, and the force-push to the media branch for the Zapier copy was refused by the run's permission check. Not logged in the sheet yet; waiting on Ravi."
+   "note": "Scripts written and thumbnail saved 2026-12-14; videos re-rendered and saved 2026-12-15 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Kept in the existing Drive folder 2026-12-14/Ep44_cochlear_implant beside the thumbnail made on 2026-12-14. Logged as Ep44 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -3 dB gain (about -17.3 dB mean); Short -2.5 dB (about -17.3 dB mean). Both videos copied in via Zapier from the media branch (normal push, no force; cleared after). Thumbnail is the 2026-12-14 upload. Example/typical values labelled on screen: 8 bands drawn (real implants ~12-22), ~3,500 inner hair cells, ~3.5 cm unrolled, ~30,000 nerve fibres, ~8 effective channels for many users; envelope, pulse map and learning curve marked illustrative/example; head and implant drawings generic.",
+   "created": "2026-12-14",
+   "long_title": "Your Implant Doesn't Make Sound Louder (How Cochlear Implants Work)",
+   "short_title": "How a Deaf Ear Hears Electricity #Shorts",
+   "description": "A cochlear implant doesn't make sound louder. It turns sound into tiny pulses of electric current, delivered straight to the hearing nerve. We follow one word, \"hello\", from the air to the brain: how the cochlea sorts pitch like a piano, why hearing aids can't help when hair cells are gone, how the sound processor splits speech into pitch bands and keeps each band's loudness, how power and data cross the skin by radio with no battery inside, how contacts along the cochlea fire balanced pulses, why current spread limits the number of separate pitches, and how the brain learns to hear again after switch-on.\n\n0:00 Hearing without louder sound\n0:18 Follow one word\n0:34 Step 1: The ear\n1:51 Step 2: The parts\n2:12 Step 3: The processor\n3:33 Step 4: Through the skin\n4:12 Step 5: Into the cochlea\n5:19 Step 6: To the brain\n6:40 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a smart speaker hear its wake word without sending everything to the cloud?\n\n#CochlearImplant #Hearing #HowItWorks #Biomedical #Neuroscience #Tech101",
+   "short_description": "A cochlear implant doesn't make sound louder. A processor splits sound into pitch bands, a coil sends the data and the power through the skin by radio, and contacts along the cochlea fire tiny pulses at the hearing nerve. Watch the full video, \"Your Implant Doesn't Make Sound Louder\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #CochlearImplant #HowItWorks #Tech101",
+   "tags": [
+    "how cochlear implants work",
+    "cochlear implant",
+    "cochlear implant explained",
+    "how hearing works",
+    "cochlea",
+    "hair cells",
+    "auditory nerve",
+    "hearing aid vs cochlear implant",
+    "sound processor",
+    "biomedical engineering",
+    "neuroprosthetics",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Hearing without louder sound / 0:18 Follow one word / 0:34 Step 1: The ear / 1:51 Step 2: The parts / 2:12 Step 3: The processor / 3:33 Step 4: Through the skin / 4:12 Step 5: Into the cochlea / 5:19 Step 6: To the brain / 6:40 Recap",
+   "long_length": "7:13",
+   "short_seconds": 41.5,
+   "drive_date_folder_id": "13VHlwUXfnPmYXv-4UEfhX1SBrJU_PyVU",
+   "drive_folder_id": "1zord7dhSSqz70FvX4WfVbI1wH2HPPIcp",
+   "drive_files": {
+    "long": "1Gaoy9d_AqHDcpYr6dKYWvyUyn_aG2-pr",
+    "short": "14ume5RFUBlO4RTI_QNovSe0xy6ZwzQdz",
+    "thumb": "1VrfmYyd_jmZGmNsrS2TPHrvasCQFQYvG"
+   },
+   "drive_backup": true
   },
   {
    "n": 45,
