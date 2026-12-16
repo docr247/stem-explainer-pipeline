@@ -1842,7 +1842,44 @@
   {
    "n": 45,
    "topic": "How does a smart speaker hear its wake word without sending everything to the cloud? (always-on microphones, keyword spotting on the device)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "paper",
+   "planned_for": "2026-12-16",
+   "claimed_at": "2026-12-16T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-16 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep45 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.3 dB mean); Short -2 dB (about -17.6 dB mean). Long-form copied in via Zapier from the media branch (normal push, no force; cleared after); Short and thumbnail uploaded directly. Wake word 'Hey Pico' is invented; speaker, TV and phone drawings generic. Example/typical values labelled on screen: e.g. 6 mics, often 16,000 samples a second, slices about 10 ms apart (typical), made-up spectrogram, score curves and trade-off bars illustrative; two-stage detection 'details vary by device'; cloud second check said as 'some systems'; hardware mute as 'on many speakers'.",
+   "created": "2026-12-16",
+   "long_title": "Your Smart Speaker Only Knows One Word (How Wake Words Really Work)",
+   "short_title": "Your Speaker Listens for Just One Word #Shorts",
+   "description": "Is your smart speaker listening right now? Yes, all the time, but only for one word, and it spots that word on the device itself. We test three common myths: that it only listens after you say its name (always-on microphones and a rolling buffer of the last few seconds), that it sends everything you say to the cloud (spectrogram slices, a tiny on-device neural network, a score and a threshold, two-stage low-power detection), and that it understands every word (one sound pattern, false wakes, false accepts vs false rejects, why you only get a few wake words). Plus beamforming, echo cancellation, what happens after the wake word, and the controls you have: hardware mute and voice history.\n\n0:00 Is it listening right now?\n0:18 Three myths\n0:37 Myth 1: Only listens after its name?\n1:34 Step 2: The ears\n2:16 Myth 2: Sends everything to the cloud?\n4:17 Step 4: After the wake word\n5:17 Myth 3: Understands every word?\n6:56 Step 6: Your controls\n7:33 Scorecard\n7:56 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a lift (elevator) stop itself from falling?\n\n#SmartSpeaker #WakeWord #HowItWorks #MachineLearning #Privacy #Tech101",
+   "short_description": "Is your smart speaker always listening? Yes, but only for one word. Its mics feed a rolling buffer of the last few seconds, a tiny neural network on the device scores every moment, and only when the score crosses a line does your request go to the cloud. Watch the full video, \"Your Smart Speaker Only Knows One Word\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #SmartSpeaker #WakeWord #HowItWorks #Tech101",
+   "tags": [
+    "how smart speakers work",
+    "wake word",
+    "wake word detection",
+    "keyword spotting",
+    "is my smart speaker always listening",
+    "smart speaker privacy",
+    "voice assistant explained",
+    "beamforming",
+    "echo cancellation",
+    "on-device AI",
+    "neural network explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Is it listening right now? / 0:18 Three myths / 0:37 Myth 1: Only listens after its name? / 1:34 Step 2: The ears / 2:16 Myth 2: Sends everything to the cloud? / 4:17 Step 4: After the wake word / 5:17 Myth 3: Understands every word? / 6:56 Step 6: Your controls / 7:33 Scorecard / 7:56 Recap",
+   "long_length": "8:26",
+   "short_seconds": 40.7,
+   "drive_date_folder_id": "1g2LvIjOVYFVAGk60cN-q3FBNGDjskaVT",
+   "drive_folder_id": "13s1xRPPaZuFf1k9NMo8masDBU-IpqJNd",
+   "drive_files": {
+    "long": "1PpG475njQLsUaljuVyeUFgAqdAIIUYfr",
+    "short": "1Tco8T19ti7jKj8caotk1sYNPJvwprkn8",
+    "thumb": "1hPQohJ47RtzPGCTkSrNpdqYcxgRpD45U"
+   },
+   "drive_backup": true
   },
   {
    "n": 46,
@@ -1862,6 +1899,16 @@
   {
    "n": 49,
    "topic": "How does a phone's fingerprint sensor read your finger? (capacitive, optical and ultrasonic sensors, ridges and valleys, matching minutiae, and why a photo of a fingerprint usually isn't enough)",
+   "status": "queued"
+  },
+  {
+   "n": 50,
+   "topic": "How does a quartz watch keep time? (a crystal that vibrates 32,768 times a second, piezoelectricity, and a counter that divides it down to one tick per second)",
+   "status": "queued"
+  },
+  {
+   "n": 51,
+   "topic": "How does a computer make a random number? (pseudo-random generators, seeds, and true randomness from physical noise)",
    "status": "queued"
   }
  ],
