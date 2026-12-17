@@ -1888,7 +1888,44 @@
   {
    "n": 46,
    "topic": "How does a lift (elevator) stop itself from falling? (counterweights, brakes and the overspeed governor)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "blueprint",
+   "planned_for": "2026-12-17",
+   "claimed_at": "2026-12-17T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-17 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep46 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.4 dB mean); Short as rendered (about -16.9 dB mean). Long-form copied in via Zapier from the media branch (normal push, no force; cleared after); Short and thumbnail uploaded directly. Example/typical values labelled on screen: counterweight ~ empty car + 40-50% of rated load (typical), 'often 4 or more' ropes, safety factor 'often more than ten times' (illustrative bars), speed graph uses an example 1.0 m/s lift with an example ~1.2 m/s trip limit ('limits vary'), free-fall speeds computed from g, instantaneous vs progressive stop curves and jump bars illustrative; 1854 New York demonstration shown as a simplified drawing with the inventor unnamed; lift, car and people drawings generic.",
+   "created": "2026-12-17",
+   "long_title": "Your Lift Can Catch Itself (How Elevator Safety Really Works)",
+   "short_title": "What If Your Lift's Ropes Snapped? #Shorts",
+   "description": "What would really happen if every rope holding your lift snapped at once? Almost certainly, the lift would catch itself. We follow that one impossible moment through every layer of protection: how a lift hangs (traction ropes over a grooved sheave, a counterweight, several ropes each strong enough alone, a big safety factor), the spring-applied brake that clamps when power is lost, the safety chain of switches and locked landing doors, the overspeed governor with its own rope loop and flyweights, the safety gear whose wedges bite the guide rails (instantaneous vs progressive), the buffers in the pit, and why modern lifts also guard against speeding upward. Plus the jump myth, and what to do if you're ever stuck.\n\n0:00 What if every rope snapped?\n0:20 1854: cut the rope\n0:42 Follow one impossible moment\n1:01 Step 1: How it hangs\n2:23 Step 2: The first line\n3:26 Step 3: The snap\n4:48 Step 4: The grab\n5:50 Step 5: The last resort\n6:55 Step 6: If you're inside\n7:40 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an aeroplane wing actually create lift?\n\n#Elevator #Lift #HowItWorks #Engineering #Safety #Tech101",
+   "short_description": "What if every rope on your lift snapped? A governor wheel spins with the car and trips if it goes too fast, pulling wedges that bite the steel guide rails, and the motor brake is held off only by electricity, so cutting the power clamps it shut. Watch the full video, \"Your Lift Can Catch Itself\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Elevator #HowItWorks #Tech101",
+   "tags": [
+    "how elevators work",
+    "how lifts work",
+    "elevator safety",
+    "what if elevator cables snap",
+    "overspeed governor",
+    "elevator safety brake",
+    "safety gear",
+    "counterweight",
+    "traction elevator",
+    "elevator brake",
+    "mechanical engineering",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 What if every rope snapped? / 0:20 1854: cut the rope / 0:42 Follow one impossible moment / 1:01 Step 1: How it hangs / 2:23 Step 2: The first line / 3:26 Step 3: The snap / 4:48 Step 4: The grab / 5:50 Step 5: The last resort / 6:55 Step 6: If you're inside / 7:40 Recap",
+   "long_length": "8:10",
+   "short_seconds": 35.8,
+   "drive_date_folder_id": "1spf4L2euAfp8dz4ZOjAUDhc5gHg9mEMA",
+   "drive_folder_id": "1GuKu9pw9C4hngDX4wb-usN9ntK407uEv",
+   "drive_files": {
+    "long": "1nVRN66CTJ5Q2HREsdzel2EG__hRCCoZi",
+    "short": "1FRA-3RvlVJ-iGzKwcsATVeXxWGSQyQWH",
+    "thumb": "1ol7SpA8FPK_q-HriDXJK97VM7awIj3Qy"
+   },
+   "drive_backup": true
   },
   {
    "n": 47,
@@ -1913,6 +1950,11 @@
   {
    "n": 51,
    "topic": "How does a computer make a random number? (pseudo-random generators, seeds, and true randomness from physical noise)",
+   "status": "queued"
+  },
+  {
+   "n": 52,
+   "topic": "How does a wind turbine turn wind into electricity? (blades that work like wings, pitch and yaw control, gearbox or direct drive, the generator, and why the blades are so long)",
    "status": "queued"
   }
  ],
