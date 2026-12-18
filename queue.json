@@ -1934,7 +1934,44 @@
   {
    "n": 47,
    "topic": "How does an aeroplane wing actually create lift? (pressure differences, angle of attack, and the equal-transit-time myth)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "chalk",
+   "planned_for": "2026-12-18",
+   "claimed_at": "2026-12-18T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-18 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep47 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -17.0 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (normal push, no force; cleared after; Short was over the connector's ~7 MB direct-upload limit). Streamlines, smoke-puff race, pressure colours, surface arrows and the quoted speeds (about 1.35x above, 0.82x below mid-chord at an example 6 degrees) come from an ideal potential-flow Joukowski aerofoil with the Kutta condition (src/wingflow.py), labelled 'computed: ideal-flow model' on screen. Hand-drawn and labelled illustrative/sketch: stall scene and lift-vs-angle chart ('often around 15 degrees for many wings'), flaps/slats, tip vortices. Example/computed values: 700 kg/m^2 wing loading x 9.81 = ~6,900 Pa vs 101,325 Pa (under 7%); ~30% density at ~11 km (typical) -> sqrt(1/0.3) = ~1.8x airspeed. Aircraft drawings generic; no people named except the principles (Bernoulli, Newton).",
+   "created": "2026-12-18",
+   "long_title": "Wings Don't Work the Way You Were Taught (How Lift Really Works)",
+   "short_title": "The Wing Lift Explanation You Learned Is Wrong #Shorts",
+   "description": "Most of us were taught that air over the top of a wing has to keep pace with the air underneath, and that's why wings lift. It's one of the most popular explanations in science, and it's wrong. We test three common myths: that the air must meet up again at the back (a smoke-puff race shows the top air arrives first), that lift is either Bernoulli or Newton (it's one flow, described two ways), and that a wing needs a curved top (flat paper wings and upside-down flight say otherwise). Along the way: downwash, the pressure pattern around a wing, why the pressure difference is so small, angle of attack, what lift depends on, stalls, flaps and slats, wingtip vortices, and flying in thin air. The flow pictures come from an ideal-flow model of a wing.\n\n0:00 Is the textbook wrong?\n0:17 Three myths\n0:35 Myth 1: Must the air meet up?\n1:47 Step 2: Turning air\n3:29 Myth 2: Bernoulli or Newton?\n4:06 Step 3: The angle\n5:24 Myth 3: A curved top?\n6:29 Step 5: The wingtips\n7:12 Step 6: Up high\n7:35 Scorecard\n7:50 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a car's airbag know when to fire?\n\n#Aerodynamics #HowItWorks #Physics #Aviation #Engineering #Tech101",
+   "short_description": "You were probably taught that air over a wing must meet the air underneath at the back. It doesn't: the top air gets there first. What a wing really does is turn air downward, and the air pushes back, as lower pressure on top and higher pressure below. Watch the full video, \"Wings Don't Work the Way You Were Taught\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Aerodynamics #HowItWorks #Tech101",
+   "tags": [
+    "how wings work",
+    "how do planes fly",
+    "lift explained",
+    "aerodynamics",
+    "equal transit time myth",
+    "Bernoulli vs Newton",
+    "angle of attack",
+    "stall",
+    "downwash",
+    "wingtip vortices",
+    "flaps and slats",
+    "physics explained",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Is the textbook wrong? / 0:17 Three myths / 0:35 Myth 1: Must the air meet up? / 1:47 Step 2: Turning air / 3:29 Myth 2: Bernoulli or Newton? / 4:06 Step 3: The angle / 5:24 Myth 3: A curved top? / 6:29 Step 5: The wingtips / 7:12 Step 6: Up high / 7:35 Scorecard / 7:50 Recap",
+   "long_length": "8:22",
+   "short_seconds": 39.9,
+   "drive_date_folder_id": "1M0Z3PqisPFJcl4Y0CEH-52y12hMjvMBG",
+   "drive_folder_id": "1kNl6nhIpI6b_Awk9-ocgorbgQpTnGGb5",
+   "drive_files": {
+    "long": "19b7VTHMO4w_dLMK61Q2COPjBqKQqjuZ6",
+    "short": "1Mn3Zs8-6M6sAfLdyGZeKPeUR6eA5Dh4O",
+    "thumb": "1ByndaM6e-tjzFjSES3oGoM_-8Bs8GdOg"
+   },
+   "drive_backup": true
   },
   {
    "n": 48,
@@ -1959,6 +1996,11 @@
   {
    "n": 52,
    "topic": "How does a wind turbine turn wind into electricity? (blades that work like wings, pitch and yaw control, gearbox or direct drive, the generator, and why the blades are so long)",
+   "status": "queued"
+  },
+  {
+   "n": 53,
+   "topic": "How do USB and Ethernet cables carry fast data without errors? (differential pairs, twisted wires, and cancelling noise by subtraction)",
    "status": "queued"
   }
  ],
