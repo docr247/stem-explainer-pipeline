@@ -1980,7 +1980,44 @@
   {
    "n": 48,
    "topic": "How does a car's airbag know when to fire? (crash-sensing accelerometers, the decision in milliseconds, and the gas generator)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "paper",
+   "planned_for": "2026-12-19",
+   "claimed_at": "2026-12-19T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-19 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep48 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Follows one example frontal crash (belted driver, 50 km/h, solid wall) on a 0-150 ms timeline labelled 'typical frontal crash, illustrative': decide ~17 ms, fire, bag full ~50 ms, meet it ~75 ms, soft by ~120 ms. Deceleration traces (pothole, hard braking ~1 g, crash tens of g) and the speed-lost (delta-V) curves are illustrative shapes; the 17 ms crossing is computed from those example curves against an illustrative 3.5 km/h line. Physics example computed: 13.9 m/s stopped in 5 cm = ~197 g average vs 50 cm = ~20 g. Sodium azide reaction 2 NaN3 -> 2 Na + 3 N2 shown as 'older designs'. Safety tips: ~25 cm (10 in) chest to wheel centre, belt, hands on the sides, feet off the dash, never a rear-facing child seat in front of an active airbag. Car, seat, inflator and people drawings generic; no brands or recalls named. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.8 dB mean); Short -1 dB (about -16.7 dB mean). Thumbnail and Short uploaded directly; long-form copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-19",
+   "long_title": "Your Airbag Decides in Milliseconds (How Airbags Really Work)",
+   "short_title": "Your Airbag Is Full Before You Blink #Shorts",
+   "description": "In a crash, your airbag can be completely full before you could blink. But how does the car know it's a real crash and not a pothole, and how does it make a bag of gas appear that fast? We follow one example crash, millisecond by millisecond: the accelerometers that feel the car slowing (a tiny mass on springs), the control unit's self-test and its own energy store, how it tells a crash from a pothole or hard braking by adding up the speed lost, the second safing sensor that must agree, why the decision has to come so early, the igniter, the inflator and its filter, what makes the gas (sodium azide in older designs), the bag bursting through its seam, vents that turn it into a cushion, why a longer stop means a smaller force, seat belt pretensioners and load limiters, seat sensors and two-stage inflators, side and curtain airbags, the white powder, crash data, and how to sit so your airbag can do its job.\n\n0:00 A crash in a blink\n0:17 One crash, step by step\n0:37 Step 1: Feel\n2:00 Step 2: Decide\n3:25 Step 3: Fire\n4:51 Step 4: Cushion\n5:49 Step 5: Partners\n7:00 Step 6: Afterwards\n7:58 The whole story\n8:20 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does your phone's fingerprint sensor read your finger?\n\n#Airbags #HowItWorks #CarSafety #Engineering #Sensors #Tech101",
+   "short_description": "In a crash, your airbag can be full in about fifty thousandths of a second, faster than you can blink. Accelerometers feel the car slowing, a control unit adds up the speed lost, and only a real crash crosses the line. Then an igniter lights the propellant, the bag fills, and vents let it catch you gently. Watch the full video, \"Your Airbag Decides in Milliseconds\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Airbags #HowItWorks #Tech101",
+   "tags": [
+    "how airbags work",
+    "airbag",
+    "car safety",
+    "crash sensor",
+    "accelerometer",
+    "airbag control unit",
+    "delta-V",
+    "airbag inflator",
+    "sodium azide",
+    "seat belt pretensioner",
+    "side airbags",
+    "engineering explained",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A crash in a blink / 0:17 One crash, step by step / 0:37 Step 1: Feel / 2:00 Step 2: Decide / 3:25 Step 3: Fire / 4:51 Step 4: Cushion / 5:49 Step 5: Partners / 7:00 Step 6: Afterwards / 7:58 The whole story / 8:20 Recap",
+   "short_seconds": 43.9,
+   "drive_date_folder_id": "1w4UITjh3Ux9ds8RwW8HBT_7ZC4nvC6jG",
+   "drive_folder_id": "1fRmVX1I71j4mEoaFduUixMB5GDMGqJ1K",
+   "drive_files": {
+    "long": "1fLTZ8L2Q5j60YXoTKxeSkhslqDMH7Fj6",
+    "short": "1fjQ34T5D6a7PILrWy6jlUO29q1iYGv3T",
+    "thumb": "1CzWkvmhyVTSjQKSVXCJnDxua0X96sjsg"
+   },
+   "long_length": "8:49",
+   "drive_backup": true
   },
   {
    "n": 49,
@@ -2005,6 +2042,11 @@
   {
    "n": 53,
    "topic": "How do USB and Ethernet cables carry fast data without errors? (differential pairs, twisted wires, and cancelling noise by subtraction)",
+   "status": "queued"
+  },
+  {
+   "n": 54,
+   "topic": "How does an infrared space telescope stay cold enough to see? (why heat glows in infrared, a sunshield with layers, a far-away orbit, radiators and coolers)",
    "status": "queued"
   }
  ],
