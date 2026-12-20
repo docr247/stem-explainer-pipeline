@@ -2026,7 +2026,44 @@
   {
    "n": 49,
    "topic": "How does a phone's fingerprint sensor read your finger? (capacitive, optical and ultrasonic sensors, ridges and valleys, matching minutiae, and why a photo of a fingerprint usually isn't enough)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "blueprint",
+   "planned_for": "2026-12-20",
+   "claimed_at": "2026-12-20T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-20 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep49 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). All fingerprints are generated in code (src/fingerprint.py: whorl/loop/arch phase fields, minutiae placed as phase defects); no real person's print. Typical/illustrative values labelled on screen: ridges ~0.5 mm apart (typical adult); ~500 dpi -> ~0.05 mm pixel -> ~10 pixels per ridge+valley; capacitance-per-plate bars, optical/ultrasonic stack drawings, score and threshold curves are illustrative; template table values are example numbers computed from the drawn points; '~1 in 50,000 strangers' shown as a typical design target. Claims kept general: optical under-display sensors image through gaps between display pixels; ultrasonic can sense some depth; templates encrypted in a secure area on most modern phones, apps get yes/no; moulded fakes (e.g. glue, gelatin) have fooled sensors in research tests; PIN required after restart or several failed tries. No brands or products named. Long-form in Drive is the CRF 23 upload copy (about -16.6 dB mean); Short about -17.1 dB mean. Thumbnail and Short uploaded directly; long-form copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-20",
+   "long_title": "Your Phone Has No Picture of Your Finger (How Fingerprint ID Works)",
+   "short_title": "Your Phone Has No Picture of Your Finger #Shorts",
+   "description": "You touch your phone and it knows it's you in a fraction of a second, but the sensor is smaller than your fingertip and, on a well-designed phone, a picture of your finger isn't even kept. So what is it actually doing? We test three common myths: that the sensor is a tiny camera (only optical ones use light; capacitive sensors measure electric charge and ultrasonic ones listen for echoes), that your phone keeps a picture of your fingerprint (it keeps an encrypted template of points and directions), and that a photo of your print could unlock it (flat photos usually fail; careful moulded fakes are why sensors add anti-spoofing checks). Along the way: ridges and valleys, why capacitive sensors hide in buttons, about 500 dots per inch, why setup asks for so many touches, minutiae, how matching scores a rotated, partial touch, false accepts vs false rejects, the secure area apps never see, and why your PIN is still the master key. All fingerprints shown are generated in code.\n\n0:00 Touch, and it knows\n0:15 Three myths\n0:34 Step 1: Your finger\n1:16 Myth 1: A tiny camera?\n3:27 Step 3: The image\n4:07 Myth 2: A picture of your finger?\n6:06 Myth 3: Can a photo unlock it?\n7:37 Scorecard\n7:58 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a quartz watch keep time?\n\n#Fingerprint #HowItWorks #Smartphone #Biometrics #Engineering #Tech101",
+   "short_description": "Your phone doesn't keep a picture of your fingerprint. In many phones the sensor reads your ridges and valleys with electric charge, not light. Then software finds the tiny details, where ridges end and split, and keeps only those points as an encrypted template. Apps just get a yes or a no. Watch the full video, \"Your Phone Has No Picture of Your Finger\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Fingerprint #HowItWorks #Tech101",
+   "tags": [
+    "how fingerprint sensors work",
+    "fingerprint scanner",
+    "fingerprint unlock",
+    "capacitive fingerprint sensor",
+    "optical fingerprint sensor",
+    "ultrasonic fingerprint sensor",
+    "in-display fingerprint",
+    "minutiae",
+    "biometrics",
+    "phone security",
+    "false accept rate",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Touch, and it knows / 0:15 Three myths / 0:34 Step 1: Your finger / 1:16 Myth 1: A tiny camera? / 3:27 Step 3: The image / 4:07 Myth 2: A picture of your finger? / 6:06 Myth 3: Can a photo unlock it? / 7:37 Scorecard / 7:58 Recap",
+   "long_length": "8:26",
+   "short_seconds": 39.1,
+   "drive_date_folder_id": "1H3qJaLJWRwMgVEKeMC948_XTsSig6uyp",
+   "drive_folder_id": "15QVY9ZSBhKc6QUGcf6riguqrXMmSWVCV",
+   "drive_files": {
+    "long": "1WPTkL7xZ0Tq38tphmu4T0SZXVmUMYQ4i",
+    "short": "1Tgze8ky3ms10jzBsaJUy9b8wWpU1rAJK",
+    "thumb": "1R0c_-vbLROMdi1dihU6ocCXuexRnNzZp"
+   },
+   "drive_backup": true
   },
   {
    "n": 50,
