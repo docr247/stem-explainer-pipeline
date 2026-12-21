@@ -2072,7 +2072,44 @@
   {
    "n": 50,
    "topic": "How does a quartz watch keep time? (a crystal that vibrates 32,768 times a second, piezoelectricity, and a counter that divides it down to one tick per second)",
-   "status": "queued"
+   "status": "made",
+   "format": "deep-dive",
+   "style": "chalk",
+   "planned_for": "2026-12-21",
+   "claimed_at": "2026-12-21T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-21 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep50 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep50.py: 1 part in 10,000 = 8.6 s/day; 1 ppm = 86.4 ms/day = 2.6 s/month; ~15 s/month typical quartz spec = ~6 ppm; mechanical example 5 s/day = ~58 ppm; temperature curve -0.034 ppm/C^2 with turnover near 25 C (typical datasheet values) -> at 5 C about -14 ppm = ~1.2 s/day slow; example 30 mAh cell at 1 microamp = ~3.4 years. 32,768 = 2^15, 15 divide-by-2 stages; stepping-motor rotor half a turn per pulse, alternating pulses of a few ms (typical), 30:1 to the second hand (gear train sketch labelled as simplified); pulse-skipping trim stated as used in many movements, not all. Dates: first quartz clock 1927, first quartz wristwatches on sale 1969. No brands or products. Long-form in Drive is the CRF 23 upload copy, audio -2 dB (about -16.3 dB mean); Short about -17.1 dB mean. Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-21",
+   "long_title": "Your Watch Counts to 32,768 Every Second (How Quartz Watches Work)",
+   "short_title": "Your Watch Counts to 32,768 Every Second #Shorts",
+   "description": "Your watch isn't really timing seconds. Inside it, a tiny quartz tuning fork vibrates 32,768 times a second, and the watch counts every single vibration. Step by step: why every clock is really a counter and how tiny errors add up, why quartz is piezoelectric (bend it and you get a voltage, apply a voltage and it bends), the tuning-fork crystal sealed in a vacuum can and trimmed by laser, why it rings so cleanly, the amplifier loop that turns noise into one steady frequency, why the number is 32,768 (2 to the power 15), how 15 flip-flops halve it down to exactly one pulse a second, the tiny stepping motor and gears that make the tick, digital watches, and how accurate it all is: parts per million, temperature, pulse-skipping trims and years on one button cell. Plus the same crystal in the real-time clock of computers, phones and microcontroller boards.\n\n0:00 32,768 every second\n0:19 What we'll cover\n0:39 Step 1: Counting time\n1:24 Step 2: The crystal\n2:52 Step 3: The oscillator\n4:00 Step 4: The counter\n4:58 Step 5: The tick\n5:59 Step 6: How accurate?\n7:26 Step 7: Everywhere\n8:11 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a computer make a random number?\n\n#QuartzWatch #HowItWorks #Electronics #Engineering #Tech101",
+   "short_description": "Your watch counts to 32,768 every second. Inside is a tiny quartz tuning fork: bend quartz and it makes a voltage, apply a voltage and it bends, so a circuit keeps it vibrating. The chip halves that 15 times to get exactly one pulse a second, and a tiny motor steps the second hand. Watch the full video, \"Your Watch Counts to 32,768 Every Second\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #QuartzWatch #HowItWorks #Tech101",
+   "tags": [
+    "how a quartz watch works",
+    "quartz crystal",
+    "quartz oscillator",
+    "32768 Hz",
+    "32.768 kHz crystal",
+    "piezoelectric effect",
+    "tuning fork crystal",
+    "flip-flop frequency divider",
+    "stepper motor watch",
+    "real-time clock",
+    "watch accuracy",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 32,768 every second / 0:19 What we'll cover / 0:39 Step 1: Counting time / 1:24 Step 2: The crystal / 2:52 Step 3: The oscillator / 4:00 Step 4: The counter / 4:58 Step 5: The tick / 5:59 Step 6: How accurate? / 7:26 Step 7: Everywhere / 8:11 Recap",
+   "long_length": "8:45",
+   "short_seconds": 45.8,
+   "drive_date_folder_id": "13_ELqNrskThh3PmBQZbLy3bIu-b4RgBs",
+   "drive_folder_id": "1v9LR6MnyJyK96fz2YSa-R5mlFilUPdt1",
+   "drive_files": {
+    "long": "1HUcFWqE8lv3Z1gpOQq4cbv_VHUSFvM8O",
+    "short": "1sbiT8k_uA4zUuNeqUs72QvDwtdtWacEv",
+    "thumb": "11FJiC8OW-xZV2IFJzGb0jC_27p3Jo9PF"
+   },
+   "drive_backup": true
   },
   {
    "n": 51,
@@ -2092,6 +2129,16 @@
   {
    "n": 54,
    "topic": "How does an infrared space telescope stay cold enough to see? (why heat glows in infrared, a sunshield with layers, a far-away orbit, radiators and coolers)",
+   "status": "queued"
+  },
+  {
+   "n": 55,
+   "topic": "How does a hard disk drive store data on a spinning platter? (magnetic regions, a read/write head flying a tiny gap above the disk, tracks and sectors)",
+   "status": "queued"
+  },
+  {
+   "n": 56,
+   "topic": "How does an MRI scanner see inside your body? (a strong magnet, hydrogen nuclei, radio pulses, gradient coils and building an image)",
    "status": "queued"
   }
  ],
