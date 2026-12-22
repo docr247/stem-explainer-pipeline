@@ -2120,7 +2120,44 @@
   {
    "n": 51,
    "topic": "How does a computer make a random number? (pseudo-random generators, seeds, and true randomness from physical noise)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "paper",
+   "planned_for": "2026-12-22",
+   "claimed_at": "2026-12-22T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-22 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep51 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep51.py: P(run of 4+ in 20 fair flips) = 76.8%; toy LCG x -> (5x+3) mod 16 from seed 7 gives 7,6,1,8,11,10,5,12,15,14,9,0,3,2,13,4 then repeats (full period 16); lattice plot uses toy LCG (21x+1) mod 256; 86,400 s per day; 2^128 = 3.4e38. Stated facts: RANDU (1960s) triples lie on 15 planes; Mersenne Twister period 2^19937-1 and state recoverable from 624 outputs; thermal (Johnson) noise and free-running-oscillator jitter as entropy sources; many CPUs have a hardware random instruction (no brands named); OS pool mixes event timings with a cryptographic hash and seeds a CSPRNG; von Neumann debiasing shown as a classic trick assuming independent bits. Coin sequences on screen labelled as one example / typical. No brands, products or people. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -16.8 dB mean); Short -1 dB (about -16.8 dB mean). Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-22",
+   "long_title": "Your Computer Fakes Random Numbers (How Randomness Really Works)",
+   "short_title": "Your Computer Fakes Random Numbers #Shorts",
+   "description": "Your computer can't roll dice. It follows exact rules, so most of the random numbers it gives you are fake: they come from a formula. We bust three common myths: that the random numbers in your apps are truly random, that computers can't make true randomness at all, and that any random number is fine for a password. Along the way: why real randomness has streaks, how a pseudo-random generator works (with a tiny worked example), seeds and why the same seed gives the same numbers, hidden patterns like RANDU's 15 planes, why a clock seed is easy to guess, thermal noise and timing jitter, your operating system's entropy pool, fixing lopsided noise, why ordinary generators can be predicted, cryptographically secure generators, which one to use when, and how your phone makes a 128-bit secret key.\n\n0:00 Pick a random number\n0:20 Three myths to bust\n0:39 Step 1: What is random?\n1:32 Step 2: Myth 1, truly random?\n3:31 Step 3: Seeds\n4:07 Step 4: Myth 2, no true randomness?\n5:45 Step 5: Myth 3, fine for passwords?\n6:55 Step 6: All together\n7:17 Scorecard\n7:35 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a wind turbine turn wind into electricity?\n\n#RandomNumbers #HowItWorks #ComputerScience #Cryptography #Programming #Tech101",
+   "short_description": "Your computer can't roll dice, so most random numbers are fake: a formula plus a starting number called the seed. Same seed, same numbers, every time. For real randomness it listens to physics, like tiny thermal noise in its circuits, and for passwords it uses a secure generator. Watch the full video, \"Your Computer Fakes Random Numbers\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #RandomNumbers #HowItWorks #Tech101",
+   "tags": [
+    "how computers make random numbers",
+    "random number generator",
+    "pseudo-random numbers",
+    "PRNG",
+    "random seed",
+    "true random number generator",
+    "entropy pool",
+    "Mersenne Twister",
+    "linear congruential generator",
+    "cryptographically secure random",
+    "thermal noise",
+    "computer science explained",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Pick a random number / 0:20 Three myths to bust / 0:39 Step 1: What is random? / 1:32 Step 2: Myth 1, truly random? / 3:31 Step 3: Seeds / 4:07 Step 4: Myth 2, no true randomness? / 5:45 Step 5: Myth 3, fine for passwords? / 6:55 Step 6: All together / 7:17 Scorecard / 7:35 Recap",
+   "long_length": "8:03",
+   "short_seconds": 42.9,
+   "drive_date_folder_id": "1ZQIZOyn0SRxnFc4NHnG5Dd2iCnxt85HA",
+   "drive_folder_id": "1HhPtrD-ETwDIkqoQlWkxFKh9iUb3TATm",
+   "drive_files": {
+    "long": "1fZL-Y_hERBOovKp98YPbs-prEl5q-fiM",
+    "short": "1PtbUg1u5g2LeiffctRIyLWkPFgoydWuD",
+    "thumb": "1XE3n4Mi3ex_-i1ZVyfjE9ueSRcT0A-oR"
+   },
+   "drive_backup": true
   },
   {
    "n": 52,
@@ -2145,6 +2182,11 @@
   {
    "n": 56,
    "topic": "How does an MRI scanner see inside your body? (a strong magnet, hydrogen nuclei, radio pulses, gradient coils and building an image)",
+   "status": "queued"
+  },
+  {
+   "n": 57,
+   "topic": "How does the padlock in your browser keep you safe? (HTTPS, public-key encryption, certificates, and agreeing a secret key with a stranger)",
    "status": "queued"
   }
  ],
