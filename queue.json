@@ -2170,7 +2170,44 @@
   {
    "n": 52,
    "topic": "How does a wind turbine turn wind into electricity? (blades that work like wings, pitch and yaw control, gearbox or direct drive, the generator, and why the blades are so long)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "blueprint",
+   "planned_for": "2026-12-23",
+   "claimed_at": "2026-12-23T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-23 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep52 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values shown as example/typical: tip speed computed for a 50 m blade at 15 rpm (2*pi*50*15/60 = 78.5 m/s = 283 km/h); air ~1.2 kg/m^3 at sea level; P = 1/2 rho A v^3 (x1, x8, x27 for 5/10/15 m/s); Betz limit 16/27 = 59.3%, good rotors ~45-50% at peak (typical); power curve cut-in ~3, rated ~12, cut-out ~25 m/s (example turbine); rotor ~10-20 rpm on typical large turbines, generators often ~1,000-1,800 rpm; gearbox example 15 rpm x 100 = 1,500 rpm (stages x5 x5 x4); direct drive with many poles; generator output often < 1,000 V stepped up to tens of kV; 1.1^3 = 1.33; capacity factor often ~25-50% depending on site; largest offshore blades longer than a football pitch. Week-of-output bar chart is an invented example (labelled). No brands, products or people. Long-form in Drive is the CRF 23 upload copy with -1 dB gain (about -17.4 dB mean); Short about -16.9 dB mean. Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-23",
+   "long_title": "Wind Turbine Blades Are Wings (How Wind Turbines Really Work)",
+   "short_title": "Wind Turbine Blades Are Wings, Not Sails #Shorts",
+   "description": "Those giant blades seem to turn lazily, but on a big turbine the tips can be moving at close to 300 km/h. So how does that motion end up as electricity in your socket? We follow one gust of wind all the way: how much energy moving air carries and why power grows with the cube of wind speed, the Betz limit (you can never catch more than about 59%), why the blades are wings rather than sails, the slanted 'apparent' wind a blade feels, why blades are twisted, why three blades, yaw and pitch control, the power curve, the slow rotor and the gearbox (or direct drive), how magnets and coils make AC, power electronics that match the grid's 50 or 60 Hz, transformers, why the blades and towers are so big, what happens in a storm, and capacity factor.\n\n0:00 Follow one gust\n0:21 Six stops\n0:38 Step 1: The wind\n1:51 Step 2: The blades\n3:26 Step 3: Steering\n4:39 Step 4: The nacelle\n5:46 Step 5: The generator\n7:05 Step 6: Why so big?\n8:37 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How do USB and Ethernet cables carry fast data without errors?\n\n#WindTurbine #WindPower #RenewableEnergy #HowItWorks #Engineering #Tech101",
+   "short_description": "Wind turbine blades aren't sails, they're wings: lift lets the tips race along several times faster than the wind. Power grows with the wind speed cubed, so double the wind means eight times the power. Then the turbine steers itself, twists its blades, and a gearbox speeds up the slow rotor so magnets and coils can make electricity. Watch the full video, \"Wind Turbine Blades Are Wings\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #WindTurbine #HowItWorks #Tech101",
+   "tags": [
+    "how wind turbines work",
+    "wind turbine",
+    "wind power",
+    "wind energy",
+    "renewable energy",
+    "Betz limit",
+    "wind turbine blades",
+    "pitch control",
+    "yaw control",
+    "wind turbine gearbox",
+    "direct drive generator",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Follow one gust / 0:21 Six stops / 0:38 Step 1: The wind / 1:51 Step 2: The blades / 3:26 Step 3: Steering / 4:39 Step 4: The nacelle / 5:46 Step 5: The generator / 7:05 Step 6: Why so big? / 8:37 Recap",
+   "long_length": "9:14",
+   "short_seconds": 41.4,
+   "drive_date_folder_id": "197WmvFqnF-bf6XvBWmDNGv9bIyx_d_y9",
+   "drive_folder_id": "1AvrBKKKgq5uZIdM4XYWcG9CwHOs_stc8",
+   "drive_files": {
+    "long": "1GJCg88_BbBTGLHgBqa95bYAWJkkvvxW_",
+    "short": "1supGqcVvpXr8IzIwh0LMyfMBBKhv-T5A",
+    "thumb": "1PcPYKDeqi3oU4d6_oQnfrsM4EnNxz0NS"
+   },
+   "drive_backup": true
   },
   {
    "n": 53,
@@ -2195,6 +2232,11 @@
   {
    "n": 57,
    "topic": "How does the padlock in your browser keep you safe? (HTTPS, public-key encryption, certificates, and agreeing a secret key with a stranger)",
+   "status": "queued"
+  },
+  {
+   "n": 58,
+   "topic": "How does a drone hover and stay steady in the wind? (four propellers, spinning in opposite directions to cancel twist, tilting to move, gyroscope and accelerometer sensors, and a control loop that corrects hundreds of times a second)",
    "status": "queued"
   }
  ],
