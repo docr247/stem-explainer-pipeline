@@ -2174,7 +2174,7 @@
   {
    "n": 52,
    "topic": "How does a wind turbine turn wind into electricity? (blades that work like wings, pitch and yaw control, gearbox or direct drive, the generator, and why the blades are so long)",
-   "status": "made",
+   "status": "published",
    "format": "what-happens-if",
    "style": "blueprint",
    "planned_for": "2026-12-23",
@@ -2211,7 +2211,11 @@
     "short": "1supGqcVvpXr8IzIwh0LMyfMBBKhv-T5A",
     "thumb": "1PcPYKDeqi3oU4d6_oQnfrsM4EnNxz0NS"
    },
-   "drive_backup": true
+   "drive_backup": true,
+   "rtl_long_id": "9N7iOp6IZRE",
+   "t101d_short_id": "Tdkzt9OubRs",
+   "ig_reel_permalink": "https://www.instagram.com/reel/DhVPCABAJqG/",
+   "fb_post_link": "https://www.facebook.com/reel/1641431181425946"
   },
   {
    "n": 53,
