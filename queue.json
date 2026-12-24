@@ -2216,7 +2216,44 @@
   {
    "n": 53,
    "topic": "How do USB and Ethernet cables carry fast data without errors? (differential pairs, twisted wires, and cancelling noise by subtraction)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "chalk",
+   "planned_for": "2026-12-24",
+   "claimed_at": "2026-12-24T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-24 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep53 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep53.py: 1 Gbit/s -> 1 ns per bit; typical cable signal speed ~20 cm/ns (~0.66 c) -> 20 cm per bit; example 5 cm extra length = 0.25 bit skew; worked example A=+0.2 V, B=-0.2 V, +0.5 V noise on both -> 0.7/0.3 V, A-B still 0.4 V (labelled example); example error-rate target 1e-10 -> ~1 bad bit per 10 s at 1 Gbit/s (labelled example). Stated facts: parallel printer/ribbon (PATA) cables, 80-wire ribbons with grounds between signals; USB, SATA, PCI Express, Ethernet are serial differential links with clock recovered from data; USB 2 high-speed swing a few hundred mV; impedance ~90 ohm USB, ~100 ohm Ethernet; twisted pairs cancel magnetic loop pickup and equalise electric pickup; different twist rate per pair; Ethernet 32-bit CRC frame check, bad frames dropped, TCP resends; USB packets have CRC, damaged packets not acknowledged and retried for bulk transfers, isochronous streams not retried; USB 2 cable = power, ground, one half-duplex pair, 480 Mbit/s; USB 3 adds two shielded pairs (send/receive); 1000BASE-T uses all four pairs both directions with echo cancellation, transformers at each end, up to 100 m. No brands, products or people. Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -1.5 dB (about -16.3 dB mean). Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-24",
+   "long_title": "Your Cable Beats Noise With Subtraction (How Data Cables Really Work)",
+   "short_title": "Your Cable Cancels Noise With Subtraction #Shorts",
+   "description": "Your network cable carries a billion bits a second through noisy copper, and almost every one arrives right. The trick behind it is simple: subtraction. We bust three common myths: that sending bits side by side on lots of wires is faster, that the twists in a network cable are just to keep it tidy, and that digital cables never make errors. Along the way: why one wire against ground is fragile, where electrical noise comes from, skew and crosstalk in old parallel cables, how a differential pair cancels noise (with a worked example), why the voltage swings can be so small, matched pairs and length-matching on circuit boards, impedance and echoes, how twists cancel magnetic and electric noise, error rates, the 32-bit check value on every Ethernet frame, resending with TCP and USB, and what's really inside USB and Ethernet cables.\n\n0:00 A billion bits through noisy copper\n0:18 Three myths to test\n0:36 Step 1: The problem\n1:17 Step 2: Myth 1, more wires = faster?\n2:40 Step 3: The pair\n4:29 Step 4: Myth 2, the twists\n5:45 Step 5: Myth 3, digital is perfect?\n7:07 Step 6: Real cables\n7:56 Scorecard\n8:13 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an infrared space telescope stay cold enough to see?\n\n#USB #Ethernet #Electronics #HowItWorks #Engineering #Tech101",
+   "short_description": "Fast USB and network cables send data on a pair of wires: one carries the signal, the other an upside-down copy. Noise hits both wires equally, so when the receiver subtracts one from the other, the noise cancels. And the twists keep the wires swapping places so they really do get the same noise. Watch the full video, \"Your Cable Beats Noise With Subtraction\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #USB #Ethernet #HowItWorks #Tech101",
+   "tags": [
+    "how data cables work",
+    "differential signalling",
+    "differential pair",
+    "twisted pair",
+    "why ethernet cables are twisted",
+    "USB cable",
+    "Ethernet cable",
+    "signal integrity",
+    "crosstalk",
+    "CRC error detection",
+    "electronics",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A billion bits through noisy copper / 0:18 Three myths to test / 0:36 Step 1: The problem / 1:17 Step 2: Myth 1, more wires = faster? / 2:40 Step 3: The pair / 4:29 Step 4: Myth 2, the twists / 5:45 Step 5: Myth 3, digital is perfect? / 7:07 Step 6: Real cables / 7:56 Scorecard / 8:13 Recap",
+   "long_length": "8:48",
+   "short_seconds": 47.0,
+   "drive_date_folder_id": "1dvFs4YkKkimFPq7ca5uyMpn1lkL-IvG7",
+   "drive_folder_id": "1b5ztYGP2dfveuZXG-pO4v_7ra_KKxpHZ",
+   "drive_files": {
+    "long": "1B02nppHFpy_uJYenly_d5SUyPAmpAPaY",
+    "short": "1b1FRA6lTKp_96x_pVxLlg2hal_vpnDFV",
+    "thumb": "155JkNA6iNVO43G6WhSPbWeHRQQwQM5O7"
+   },
+   "drive_backup": true
   },
   {
    "n": 54,
