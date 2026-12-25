@@ -2262,7 +2262,44 @@
   {
    "n": 54,
    "topic": "How does an infrared space telescope stay cold enough to see? (why heat glows in infrared, a sunshield with layers, a far-away orbit, radiators and coolers)",
-   "status": "queued"
+   "status": "made",
+   "format": "deep-dive",
+   "style": "paper",
+   "planned_for": "2026-12-25",
+   "claimed_at": "2026-12-25T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-25 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep54 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep54.py: Wien peak = 2898 um*K / T (Sun 5,800 K -> 0.50 um; you 310 K -> 9.3 um; 40 K -> 72 um); ideal blackbody glow at 10 um, 300 K vs 40 K -> ~3.5e13 ('about 35 trillion times'); Stefan-Boltzmann (300/40)^4 = 3,164; spinning black ball at 1 AU with 1,361 W/m^2 -> ~278 K (~5 C), labelled ideal; L2 1.5 million km / Moon 384,400 km -> ~4x. Stated facts (typical/approximate, labelled): visible ~0.4-0.7 um, infrared to ~1 mm; a large infrared telescope works ~0.6-28 um; deep space ~2.7 K (CMB); five-layer sunshield of aluminium-coated plastic film thinner than a hair, gaps widening to the edges, ~21 x 14 m (tennis court), heat escapes out the sides; sunny side can top 80 C, cold side ~-233 C (~40 K); low Earth orbit ~90 min; L2 halo orbit avoids Earth's shadow, needs small station-keeping nudges; cannot point towards the Sun, whole sky over a year; radiators to deep space, thin low-conduction supports, warm electronics on the sunny side; passive cooling to ~40 K took weeks; gold-coated mirror; mid-infrared detectors below ~7 K with a helium cryocooler; an earlier infrared space telescope launched 2003 with liquid helium, ran out 2009, continued at shortest wavelengths until 2020 (not named on screen). No logos, product photos or people; the hexagonal gold mirror is a generic drawing. Long-form in Drive is the CRF 23 upload copy with -2 dB gain (about -17.3 dB mean); Short -1.5 dB (about -16.9 dB mean). Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-25",
+   "long_title": "Space Isn't Cold Enough (How Infrared Space Telescopes Stay Cold)",
+   "short_title": "Why This Telescope Needs a Giant Sunshade #Shorts",
+   "description": "Space is freezing, so why does an infrared space telescope need a sunshade the size of a tennis court, with one side hotter than 80 °C and the other near −233 °C? Because to see the faintest infrared light, the telescope itself must barely glow. Step by step: why everything glows in infrared and how the glow shifts with temperature, why we look in infrared at all, how a warm telescope blinds itself, why space doesn't cool you for free (it's more like a vacuum flask), the heat sources and the 2.7 K sky, the five-layer sunshield and why heat escapes out of its sides, the fourth-power law, why low Earth orbit is a bad idea, the far orbit at L2, looping out of Earth's shadow, why it can never look towards the Sun, radiators, passive cooling to about 40 K, the gold mirror, the cryocooler for the coldest camera, the old liquid-helium tanks, and one photon's trip to the detector.\n\n0:00 Why a telescope wears a sunshade\n0:18 Six steps\n0:36 Step 1: Everything glows\n1:57 Step 2: Space isn't a fridge\n2:54 Step 3: The sunshield\n4:12 Step 4: The far orbit\n5:27 Step 5: Radiators and coolers\n6:52 Step 6: Follow the light\n7:33 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a hard disk drive store data on a spinning platter?\n\n#SpaceTelescope #Infrared #Space #HowItWorks #Engineering #Tech101",
+   "short_description": "Space isn't cold enough for an infrared telescope. Warm things glow in infrared, so a room-temperature telescope would blind itself. It hides behind a five-layer sunshield (80 °C+ on one side, about −233 °C on the other), orbits 1.5 million km out where the Sun, Earth and Moon are all on one side, and glows its leftover heat into deep space. Watch the full video, \"Space Isn't Cold Enough\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #SpaceTelescope #Infrared #HowItWorks #Tech101",
+   "tags": [
+    "how infrared telescopes work",
+    "space telescope",
+    "infrared telescope",
+    "sunshield",
+    "why space telescopes are cold",
+    "L2 orbit",
+    "Lagrange point",
+    "blackbody radiation",
+    "cryocooler",
+    "thermal radiation",
+    "space engineering",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Why a telescope wears a sunshade / 0:18 Six steps / 0:36 Step 1: Everything glows / 1:57 Step 2: Space isn't a fridge / 2:54 Step 3: The sunshield / 4:12 Step 4: The far orbit / 5:27 Step 5: Radiators and coolers / 6:52 Step 6: Follow the light / 7:33 Recap",
+   "long_length": "8:01",
+   "short_seconds": 51.0,
+   "drive_date_folder_id": "1udHa0k6gEFlxs37nMEZa8EETsYmw5DLp",
+   "drive_folder_id": "1bp1vkC61b9EgkoO4kv0-3k9UIDRX5hrv",
+   "drive_files": {
+    "long": "15EIV0FT8RAfwQGo7H_fCGqvHmp2Rech4",
+    "short": "1IVWOkdm0z_7PXYWHBDlHsvd8itRvyA4c",
+    "thumb": "1F52S6aS8x4EdBPfBMnTuP4a7zKf4_KcR"
+   },
+   "drive_backup": true
   },
   {
    "n": 55,
@@ -2282,6 +2319,11 @@
   {
    "n": 58,
    "topic": "How does a drone hover and stay steady in the wind? (four propellers, spinning in opposite directions to cancel twist, tilting to move, gyroscope and accelerometer sensors, and a control loop that corrects hundreds of times a second)",
+   "status": "queued"
+  },
+  {
+   "n": 59,
+   "topic": "How does wireless charging power your phone through the case? (two coils, a changing magnetic field, Faraday induction, why alignment matters, and why it runs warmer than a cable)",
    "status": "queued"
   }
  ],
