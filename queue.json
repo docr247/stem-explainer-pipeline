@@ -2309,7 +2309,44 @@
   {
    "n": 55,
    "topic": "How does a hard disk drive store data on a spinning platter? (magnetic regions, a read/write head flying a tiny gap above the disk, tracks and sectors)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "blueprint",
+   "planned_for": "2026-12-26",
+   "claimed_at": "2026-12-26T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-26 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep55 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values: 7,200 rpm = 120 rev/s, 8.3 ms per turn, average rotational wait half a turn ~4.2 ms; outer edge of a ~95 mm (3.5-inch) platter ~36 m/s ~130 km/h; example random read ~6 ms seek + ~4 ms wait ~10 ms = 30 million cycles at 3 GHz. Stated facts (typical, labelled): 5,400/7,200 rpm common; sectors 512 or 4,096 bytes (modern mostly 4,096); concentric tracks not a spiral, outer tracks hold more sectors; perpendicular (up/down) recording since the mid-2000s, earlier longitudinal; each bit a group of nanometre grains with rough boundaries; inductive write coil, separate magnetoresistive read sensor, noisy analogue signal, signal processing + per-sector error-correcting code; head flies a few nm on an air bearing balanced by a spring; hair ~50-100 um, dust a few um+, smoke ~0.1-1 um; clean-room assembly, sealed, ramp parking on most modern drives, head crash scrapes coating; some large drives helium-filled; servo marks written at the factory; sequential reads up to a few hundred MB/s; SSD random reads often ~100x quicker; delete removes the index entry and frees sectors, data stays until overwritten; one overwrite pass generally enough on modern HDDs, built-in secure erase, physical destruction; SSDs differ. No logos, product photos or people; drive drawings are generic. Long-form in Drive is the CRF 23 upload copy (about -16.4 dB mean); Short about -16.8 dB mean, no gain change. Thumbnail and Short uploaded directly; long-form copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-26",
+   "long_title": "The Head Never Touches the Disk (How Hard Drives Really Work)",
+   "short_title": "This Hard Drive Part Flies Nanometres Up #Shorts",
+   "description": "Inside a hard drive, a disk spins so fast its edge moves at highway speed, and the head flies just a few nanometres above it, thousands of times thinner than a hair. We test three myths: is each bit one tiny magnet, does the head touch the disk like a record needle, and does deleting a file wipe the data?\n\n0:00 A head that flies over your data\n0:19 Three myths\n0:37 Step 1: Inside the box\n1:47 Step 2: Is each bit one magnet?\n3:54 Step 3: Does the head touch the disk?\n5:27 Step 4: Finding your data\n6:30 Step 5: Does deleting wipe it?\n7:47 Scorecard and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an MRI scanner see inside your body?\n\n#HardDrive #HDD #ComputerScience #HowItWorks #Engineering #Tech101",
+   "short_description": "The head inside a hard drive never touches the disk: it flies on a cushion of moving air just a few nanometres up, thousands of times thinner than a hair, while the disk's edge moves at about 130 km/h. Watch the full video, \"The Head Never Touches the Disk\", for three hard drive myths busted.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #HardDrive #HDD #HowItWorks #Tech101",
+   "tags": [
+    "how hard drives work",
+    "hard disk drive",
+    "HDD",
+    "hard drive head",
+    "read write head",
+    "magnetic storage",
+    "tracks and sectors",
+    "head crash",
+    "data recovery",
+    "secure erase",
+    "computer storage",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A head that flies over your data / 0:19 Three myths / 0:37 Step 1: Inside the box / 1:47 Step 2: Is each bit one magnet? / 3:54 Step 3: Does the head touch the disk? / 5:27 Step 4: Finding your data / 6:30 Step 5: Does deleting wipe it? / 7:47 Scorecard and recap",
+   "long_length": "8:34",
+   "short_seconds": 39.8,
+   "drive_date_folder_id": "1sRcBHbZyyq5lByvEUXdtmaPM60JZcsPa",
+   "drive_folder_id": "17-UWGVGmlEzEGUiwJ2wW5Rt-o_GHhPSR",
+   "drive_files": {
+    "long": "1_QXgvSdyJYMgzWmhcTskCBznSgMKOoox",
+    "short": "1SVyb8th9TwZaMs3oMmjDuY9FA4v3wcij",
+    "thumb": "1bivC_DEVMs7__Ojvz6c2K1r53fGSitSI"
+   },
+   "drive_backup": true
   },
   {
    "n": 56,
