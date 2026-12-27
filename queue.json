@@ -2356,7 +2356,44 @@
   {
    "n": 56,
    "topic": "How does an MRI scanner see inside your body? (a strong magnet, hydrogen nuclei, radio pulses, gradient coils and building an image)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "chalk",
+   "planned_for": "2026-12-27",
+   "claimed_at": "2026-12-27T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-27 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep56 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep56.py: 1.5 T / ~50 uT Earth = 30,000x; Larmor 42.577 MHz/T -> 63.9 MHz at 1.5 T, 127.7 MHz at 3 T; Boltzmann excess gamma*hbar*B/(2kT) at 310 K = ~4.9 per million; 1 mm^3 water = ~6.7e19 H nuclei -> ~3.3e14 extra; example gradient 10 mT/m -> ~426 Hz/mm; example 256 phase-encode repeats x 0.5 s = 128 s. Stated facts (typical, labelled): 1.5 T and 3 T common; superconducting coil in liquid helium ~-269 C, field always on; steel projectile risk; nucleus of hydrogen = one proton, spin -> magnetic moment; precession; resonant RF pulse tips magnetisation (90 deg); Faraday induction in receiver coil; MRI uses no ionising radiation; gradient coils, slice select, frequency encoding + Fourier transform, phase encoding repeated; k-space centre = contrast, edges = detail; 2D FFT shown is computed from a drawn phantom (not a real scan); gradient switching Lorentz forces -> knocking often >100 dB; T1 regrowth, T2 dephasing, fat short T1 (bright on T1w), fluid long T2 (bright on T2w); echo time / repeat time set weighting; gadolinium-based agents shorten T1; exams often 20-60 min; motion blur/ghosting; implant screening; RF heating limited. No logos, products or people; scanner drawings are generic. Long-form in Drive is the CRF 23 upload copy with -2.5 dB gain (about -16.8 dB mean); Short -2 dB (about -16.6 dB mean). Thumbnail uploaded directly; both videos copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-27",
+   "long_title": "MRI Listens to the Water Inside You (How MRI Scanners Really Work)",
+   "short_title": "Your MRI Listens to the Water Inside You #Shorts",
+   "description": "An MRI scanner has no X-rays and no camera. It makes a picture of your insides by listening, with radio, to the hydrogen in the water and fat in your body. We follow one scan from start to finish: the superconducting magnet about 30,000 times stronger than Earth's field, how a tiny majority of hydrogen nuclei line up and wobble about 64 million times a second, the radio pulse that tips them over and the faint signal they send back, how gradient coils turn notes into positions (slice selection, frequency and phase encoding, and the Fourier transform), why the scanner knocks so loudly, how T1 and T2 make fat and fluid look different, contrast agents, and why you have to lie still.\n\n0:00 No X-rays, no camera\n0:18 Follow one scan\n0:38 Step 1: The magnet\n1:27 Step 2: Lining up\n3:04 Step 3: The radio pulse\n4:18 Step 4: Where did it come from?\n6:52 Step 5: Contrast\n8:00 Step 6: Lying still\n8:43 Recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does the padlock in your browser keep you safe?\n\n#MRI #MedicalImaging #Physics #HowItWorks #Engineering #Tech101",
+   "short_description": "An MRI scanner has no X-rays and no camera. Its giant magnet lines up the hydrogen in your body, a radio pulse tips it over, and the faint radio signal it sends back is turned into a picture. Watch the full video, \"MRI Listens to the Water Inside You\".\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #MRI #MedicalImaging #HowItWorks #Tech101",
+   "tags": [
+    "how MRI works",
+    "MRI scanner",
+    "magnetic resonance imaging",
+    "how MRI scanners work",
+    "MRI physics",
+    "Larmor frequency",
+    "gradient coils",
+    "T1 and T2",
+    "Fourier transform",
+    "medical imaging",
+    "biomedical engineering",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 No X-rays, no camera / 0:18 Follow one scan / 0:38 Step 1: The magnet / 1:27 Step 2: Lining up / 3:04 Step 3: The radio pulse / 4:18 Step 4: Where did it come from? / 6:52 Step 5: Contrast / 8:00 Step 6: Lying still / 8:43 Recap",
+   "long_length": "9:18",
+   "short_seconds": 47.7,
+   "drive_date_folder_id": "1zTVhGMt2oU4zL1MiS2ZJWlo5KLQl_ts-",
+   "drive_folder_id": "1SqxqX-5B0zOfbViy_Q-UZ0rMzLXIOD8t",
+   "drive_files": {
+    "long": "1cufYK59lzffNVj79XawTh7y4agqtKhCb",
+    "short": "18tOp_0fNKLhZ3nwWRM42ifajDiTpxaN0",
+    "thumb": "1udDWm0JkMp4sW3XaJqZELseChdBu22XX"
+   },
+   "drive_backup": true
   },
   {
    "n": 57,
@@ -2371,6 +2408,21 @@
   {
    "n": 59,
    "topic": "How does wireless charging power your phone through the case? (two coils, a changing magnetic field, Faraday induction, why alignment matters, and why it runs warmer than a cable)",
+   "status": "queued"
+  },
+  {
+   "n": 60,
+   "topic": "How does a touch-free automatic door know you're coming? (microwave Doppler motion sensors, passive infrared, safety beams, and the controller that decides when to open)",
+   "status": "queued"
+  },
+  {
+   "n": 61,
+   "topic": "How does a computer add two numbers? (logic gates from transistors, binary, a half adder, a full adder, and carries rippling through a chain)",
+   "status": "queued"
+  },
+  {
+   "n": 62,
+   "topic": "How does a pacemaker keep a heart beating on time? (the heart's own electrical timing, sensing each beat, pacing only when needed, leads and electrodes, and batteries that last for years)",
    "status": "queued"
   }
  ],
