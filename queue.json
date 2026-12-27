@@ -2314,7 +2314,7 @@
   {
    "n": 55,
    "topic": "How does a hard disk drive store data on a spinning platter? (magnetic regions, a read/write head flying a tiny gap above the disk, tracks and sectors)",
-   "status": "made",
+   "status": "published",
    "format": "myth-buster",
    "style": "blueprint",
    "planned_for": "2026-12-26",
@@ -2351,7 +2351,12 @@
     "short": "1SVyb8th9TwZaMs3oMmjDuY9FA4v3wcij",
     "thumb": "1bivC_DEVMs7__Ojvz6c2K1r53fGSitSI"
    },
-   "drive_backup": true
+   "drive_backup": true,
+   "rtl_long_id": "qXTxQGKW_0w",
+   "t101d_short_id": "KASa3cT98PU",
+   "published": "2026-12-27T16:43:00+04:00",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dhc9YsLBefh/",
+   "fb_post_link": "https://www.facebook.com/reel/1170713722511008"
   },
   {
    "n": 56,
