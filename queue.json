@@ -2403,7 +2403,44 @@
   {
    "n": 57,
    "topic": "How does the padlock in your browser keep you safe? (HTTPS, public-key encryption, certificates, and agreeing a secret key with a stranger)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "paper",
+   "planned_for": "2026-12-28",
+   "claimed_at": "2026-12-28T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-28 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep57 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep57.py: toy key exchange g=5, p=23, secrets 3 and 7 -> sent 10 and 17 -> shared 14 (5^3=125, 5^7=78,125, 17^3=4,913, 10^7); a 255-bit number has ~77 decimal digits (on-screen 77-digit number is labelled a made-up example). Stated facts (kept general, no product/version claims beyond TLS 1.3 one round trip): plain HTTP readable/changeable on the path; padlock = encrypted connection + valid certificate for that exact name, not honesty; some browsers replaced the padlock with a plainer icon because people misread it; certificates can be had for names you control, often free; certificate holds name, public key, expiry, issuer, issuer signature; private key signs, public key verifies; root -> intermediate -> site chain to a built-in trusted root list; name and expiry checked; server signs fresh handshake data with its private key, impostor without it triggers a warning; symmetric cipher needs a shared key; paint analogy; discrete-log style one-way maths, real connections use an elliptic-curve version with ~77-digit numbers, no known shortcut, fresh (ephemeral) secret per connection; fast cipher with authentication tags rejects tampered records; HTTPS hides content, cookies, path and query, but site name (usually), IP addresses, timing and size are visible; site itself decrypts everything. Look-alike domains use the reserved .example TLD and are labelled invented. No logos, brands, products or people. Long-form in Drive is the CRF 23 upload copy with -1.5 dB gain (about -17.0 dB mean); Short -1 dB (about -16.8 dB mean). Thumbnail and Short uploaded directly; long-form copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-28",
+   "long_title": "The Padlock Doesn't Mean Safe (How HTTPS Really Works)",
+   "short_title": "That Padlock Doesn't Mean the Site Is Safe #Shorts",
+   "description": "That little padlock next to a web address doesn't mean the website is safe. It means something cleverer: your browser just agreed a secret key with a computer it has never met, out in the open, in a fraction of a second. We test three myths: does the padlock mean the site is safe, do you have to send a secret key to share it, and does HTTPS hide everything you do online?\n\n0:00 A padlock, but is it safe?\n0:17 Three myths\n0:36 Step 1: The problem\n1:12 Myth 1: Does the padlock mean safe?\n2:04 Step 3: Certificates\n3:17 Myth 2: Must you send the key?\n4:56 Step 5: The handshake\n5:38 Myth 3: Does HTTPS hide everything?\n6:28 Scorecard and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a drone hover and stay steady in the wind?\n\n#HTTPS #CyberSecurity #Encryption #HowItWorks #ComputerScience #Tech101",
+   "short_description": "The padlock in your browser doesn't mean a website is safe: scam sites can get one too. It means your connection is encrypted and the server proved its name, with a secret key agreed in public and never sent. Watch the full video, \"The Padlock Doesn't Mean Safe\", for three HTTPS myths busted.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #HTTPS #CyberSecurity #HowItWorks #Tech101",
+   "tags": [
+    "how HTTPS works",
+    "HTTPS",
+    "browser padlock",
+    "TLS handshake",
+    "SSL certificate",
+    "digital certificates",
+    "public key cryptography",
+    "Diffie-Hellman key exchange",
+    "digital signature",
+    "encryption explained",
+    "phishing",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A padlock, but is it safe? / 0:17 Three myths / 0:36 Step 1: The problem / 1:12 Myth 1: Does the padlock mean safe? / 2:04 Step 3: Certificates / 3:17 Myth 2: Must you send the key? / 4:56 Step 5: The handshake / 5:38 Myth 3: Does HTTPS hide everything? / 6:28 Scorecard and recap",
+   "long_length": "7:15",
+   "short_seconds": 41.0,
+   "drive_date_folder_id": "12SNwuAhYBE5M8tDW6Hi8L5viDDMN4xKe",
+   "drive_folder_id": "1tvNwyGsjA4cYMKO3FpO3jeFBO7GtkU6z",
+   "drive_files": {
+    "long": "1tMpK9deZxvIj1CcXjHjC8kYxKQrHtYyx",
+    "short": "1gnUwpkED8Cb1txnhW77mQreXr0D4puhw",
+    "thumb": "1KbB99xtq8tv5z4RJVIFHZqBgl5Whb8ww"
+   },
+   "drive_backup": true
   },
   {
    "n": 58,
@@ -2428,6 +2465,11 @@
   {
    "n": 62,
    "topic": "How does a pacemaker keep a heart beating on time? (the heart's own electrical timing, sensing each beat, pacing only when needed, leads and electrodes, and batteries that last for years)",
+   "status": "queued"
+  },
+  {
+   "n": 63,
+   "topic": "How does an e-ink (electronic paper) screen show a page with no power? (tiny capsules of charged black and white pigment, electric fields pulling them up or down, why the image stays without power, and why pages flash when they refresh)",
    "status": "queued"
   }
  ],
