@@ -2449,7 +2449,44 @@
   {
    "n": 58,
    "topic": "How does a drone hover and stay steady in the wind? (four propellers, spinning in opposite directions to cancel twist, tilting to move, gyroscope and accelerometer sensors, and a control loop that corrects hundreds of times a second)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "blueprint",
+   "planned_for": "2026-12-29",
+   "claimed_at": "2026-12-29T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-29 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep58 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep58.py (asserted): example 1 kg drone, weight 9.81 N, 2.45 N per motor (~250 g each); thrust roughly proportional to speed squared, so 2x speed ~4x thrust and +10% thrust needs ~+4.9% speed; 20 deg tilt needs 1/cos20 = +6.4% thrust and gives g*tan20 = 3.57 m/s^2 sideways; 2 N example wind drag -> lean atan(2/9.81) = 11.5 deg; example gyro bias 0.5 deg/s -> 30 deg in a minute. Plots are simulations of a simple model (angular acceleration = control + disturbance; P only oscillates, PD settles, PD leaves steady offset under constant push, PID removes it) and of a 98/2 complementary filter, labelled simulated. Stated facts (typical, labelled): fixed-pitch props, control by motor speed only; reaction torque opposite to spin, diagonal pairs counter-rotate, yaw by speeding one pair (body turns opposite to the faster pair) with total thrust unchanged; roll/pitch by differential speed; mixer signs for X layout; no natural restoring force, needs active control; MEMS 3-axis gyro (rate) and accelerometer (gravity direction when steady, fooled by vibration/acceleration); real controllers use more elaborate filters; cascaded loops: rate loop hundreds to thousands per second, angle loop hundreds, position tens (labelled typical, varies by design); GNSS a few updates per second, metres accuracy; optical flow needs texture and light; barometer for height; magnetometer upset by metal; level is not stationary in moving air, leans into steady wind, I term holds the lean; ~2x weight total thrust is a rule of thumb; controllers cap tilt; makers state wind ratings. No logos, brands, products or people; drone drawings are generic. Long-form in Drive is the CRF 23 upload copy, no gain change (about -16.4 dB mean); Short about -16.7 dB mean. Thumbnail and Short uploaded directly; long-form copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-29",
+   "long_title": "Your Drone Is Fighting to Stay Still (How Drones Really Hover)",
+   "short_title": "A Drone Holding Still Is Actually Leaning #Shorts",
+   "description": "A hovering drone looks like it's just sitting in the air, but it is never still: its flight controller is measuring and correcting hundreds of times a second. We follow one gust of wind as it hits a hovering quadcopter: how four propellers make thrust, why two spin each way, how changing motor speeds tilts and turns it, how a gyroscope and accelerometer feel the tip, how a PID control loop catches it without wobbling, and why holding its spot in the wind means leaning into it.\n\n0:00 Never still\n0:16 Follow one gust\n0:33 Step 1: Staying up\n1:21 Step 2: Not spinning\n2:17 Step 3: Tilting to move\n3:20 Step 4: The gust hits\n4:45 Step 5: Catching itself\n6:30 Step 6: Holding its spot\n7:58 Replay and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does wireless charging power your phone through the case?\n\n#Drone #Quadcopter #ControlSystems #HowItWorks #Engineering #Tech101",
+   "short_description": "A drone holding still in the wind isn't level: it leans into the wind so part of its thrust pushes back, while its control loop catches every gust hundreds of times a second. Watch the full video, \"Your Drone Is Fighting to Stay Still\", to follow one gust through a drone.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Drone #Quadcopter #HowItWorks #Tech101",
+   "tags": [
+    "how drones work",
+    "how do drones hover",
+    "quadcopter",
+    "drone physics",
+    "flight controller",
+    "PID controller",
+    "control loop",
+    "gyroscope",
+    "accelerometer",
+    "sensor fusion",
+    "drone in wind",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Never still / 0:16 Follow one gust / 0:33 Step 1: Staying up / 1:21 Step 2: Not spinning / 2:17 Step 3: Tilting to move / 3:20 Step 4: The gust hits / 4:45 Step 5: Catching itself / 6:30 Step 6: Holding its spot / 7:58 Replay and recap",
+   "long_length": "8:49",
+   "short_seconds": 40.7,
+   "drive_date_folder_id": "1ENBJyxz2vBnLCg_k-SGv453bJ_7E_FaH",
+   "drive_folder_id": "1j03yR5gFtHG-q1axQBRmeGWIWDaKCSug",
+   "drive_files": {
+    "long": "1vUk_n9MEtS3zqHOXz_D1evEkW6bhmojx",
+    "short": "1_3aopuYjr9uKltOjiLv5i1jP1R1_YGWK",
+    "thumb": "1XSN5RtAyN5WCqQJ-E1EFLSmh1A1riOt5"
+   },
+   "drive_backup": true
   },
   {
    "n": 59,
@@ -2474,6 +2511,11 @@
   {
    "n": 63,
    "topic": "How does an e-ink (electronic paper) screen show a page with no power? (tiny capsules of charged black and white pigment, electric fields pulling them up or down, why the image stays without power, and why pages flash when they refresh)",
+   "status": "queued"
+  },
+  {
+   "n": 64,
+   "topic": "How does a VR headset make a flat screen look 3D? (a slightly different image for each eye, lenses that let you focus up close, head tracking with motion sensors and cameras, and why low delay prevents motion sickness)",
    "status": "queued"
   }
  ],
