@@ -2453,7 +2453,7 @@
   {
    "n": 58,
    "topic": "How does a drone hover and stay steady in the wind? (four propellers, spinning in opposite directions to cancel twist, tilting to move, gyroscope and accelerometer sensors, and a control loop that corrects hundreds of times a second)",
-   "status": "made",
+   "status": "published",
    "format": "what-happens-if",
    "style": "blueprint",
    "planned_for": "2026-12-29",
@@ -2490,7 +2490,11 @@
     "short": "1_3aopuYjr9uKltOjiLv5i1jP1R1_YGWK",
     "thumb": "1XSN5RtAyN5WCqQJ-E1EFLSmh1A1riOt5"
    },
-   "drive_backup": true
+   "drive_backup": true,
+   "rtl_long_id": "_MQCZaReeoY",
+   "t101d_short_id": "ZTXkgBnKeGM",
+   "ig_reel_permalink": "https://www.instagram.com/reel/Dhkryxdh9kX/",
+   "fb_post_link": "https://www.facebook.com/reel/1715075233610051"
   },
   {
    "n": 59,
