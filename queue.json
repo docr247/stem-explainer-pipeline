@@ -2495,7 +2495,44 @@
   {
    "n": 59,
    "topic": "How does wireless charging power your phone through the case? (two coils, a changing magnetic field, Faraday induction, why alignment matters, and why it runs warmer than a cable)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "chalk",
+   "planned_for": "2026-12-30",
+   "claimed_at": "2026-12-30T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-30 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep59 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep59.py (asserted): on-axis field of one 4 cm loop relative to centre (a^2/(a^2+z^2))^1.5 = 91% at 5 mm, 35% at 2 cm, 0.75% at 10 cm (labelled simple model); mutual inductance of two 4 cm single loops 5 mm apart by Neumann formula, 66% at 1 cm offset, 30% at 2 cm (labelled simple model). Example values labelled: 10 W sent -> ~7 W to battery by pad vs ~9 W by cable; FOD 8.0 W sent vs 7.6 W / 5.0 W received. Stated facts (typical, hedged): changing field needed (Faraday, 1830s); pads drive AC typically ~100-200 kHz; split-transformer analogy; ferrite sheets steer field and shield; gap a few mm, thin case OK, thick case/metal trouble; inverter, coil+capacitor resonance, rectifier, charging chip; ping then identify before power; phone talks back by switching a load (load modulation): more/less power, full; ring magnets in some phones/pads; loss sources; phones typically ~5-15 W, some higher; eddy-current heating of coins/keys, power-accounting foreign object detection, coil checks before charging; battery gets DC from a charging chip either way; heat (especially when full) ages Li-ion, phones throttle when warm. No logos, brands, products or people; generic sketches. Audio: -2 dB applied to both upload copies (long CRF 23 -16.3 dB mean, Short -16.5 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (Short was over the Drive connector's per-call size limit; normal push, no force; cleared after).",
+   "created": "2026-12-30",
+   "long_title": "Wireless Charging Isn't Really Wireless (How It Really Works)",
+   "short_title": "Wireless Charging Isn't Really Wireless #Shorts",
+   "description": "Wireless charging feels like power flying through the air, but lift your phone a centimetre or two and it stops. We test three myths and find out what's really happening: two coils, a magnetic field that flips over a hundred thousand times a second, and a gap of just a few millimetres.\n\n0:00 Is it really wireless?\n0:16 Three myths\n0:37 Step 1: The trick\n1:57 Myth 1: Power through the air?\n3:18 Step 3: Inside the chain\n4:43 Myth 2: As good as a cable?\n6:03 Step 5: Safety\n6:44 Myth 3: Does it ruin your battery?\n7:38 Scorecard and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a touch-free automatic door know you're coming?\n\n#WirelessCharging #Electromagnetism #Induction #HowItWorks #Engineering #Tech101",
+   "short_description": "Lift your phone a centimetre or two off a wireless charger and it stops: it's really two coils and a flipping magnetic field that fades fast with distance, and more of the energy turns into heat than with a cable. Watch the full video, \"Wireless Charging Isn't Really Wireless\", to see how it really works.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #WirelessCharging #HowItWorks #Physics #Tech101",
+   "tags": [
+    "how wireless charging works",
+    "wireless charging",
+    "wireless charger",
+    "inductive charging",
+    "electromagnetic induction",
+    "Faraday's law",
+    "phone charging",
+    "coils",
+    "resonance",
+    "battery health",
+    "physics explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 Is it really wireless? / 0:16 Three myths / 0:37 Step 1: The trick / 1:57 Myth 1: Power through the air? / 3:18 Step 3: Inside the chain / 4:43 Myth 2: As good as a cable? / 6:03 Step 5: Safety / 6:44 Myth 3: Does it ruin your battery? / 7:38 Scorecard and recap",
+   "long_length": "8:27",
+   "short_seconds": 51.7,
+   "drive_date_folder_id": "1pp_lXnLaWYwgQG1W_YofbDNY-e8RoR0j",
+   "drive_folder_id": "1K9dzOcYJ0esBQfFYmdvlR4AQuXzwH6PI",
+   "drive_files": {
+    "long": "1_FAPvj1KazecFD9Z0b_PV9Vj58HpBX38",
+    "short": "1lzuJGGajLWVdvLvO_D-0bJRrddT9JNes",
+    "thumb": "14Y-ukv28vDxEYKlK8QhhxSEn3kZRak5O"
+   },
+   "drive_backup": true
   },
   {
    "n": 60,
@@ -2520,6 +2557,11 @@
   {
    "n": 64,
    "topic": "How does a VR headset make a flat screen look 3D? (a slightly different image for each eye, lenses that let you focus up close, head tracking with motion sensors and cameras, and why low delay prevents motion sickness)",
+   "status": "queued"
+  },
+  {
+   "n": 65,
+   "topic": "How do anti-lock brakes (ABS) stop a car skidding? (why a locked wheel slides and can't steer, wheel-speed sensors, the control unit spotting slip, valves pulsing brake pressure many times a second, the buzzing pedal, and why steering still works)",
    "status": "queued"
   }
  ],
