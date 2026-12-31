@@ -2541,7 +2541,44 @@
   {
    "n": 60,
    "topic": "How does a touch-free automatic door know you're coming? (microwave Doppler motion sensors, passive infrared, safety beams, and the controller that decides when to open)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "paper",
+   "planned_for": "2026-12-31",
+   "claimed_at": "2026-12-31T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2026-12-31 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep60 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed in src/ep60.py (asserted): 24.125 GHz wavelength c/f = 1.24 cm; Doppler shift 2v/lambda with example walking speed 1.4 m/s = 225 Hz (under 1 part in 1e8 of 24 GHz); at 10.525 GHz = 98 Hz; Wien peak for skin ~33 C (306 K) = 2898/306 = 9.5 um. Stated facts (typical, hedged): door radars typically ~10 or ~24 GHz, very weak microwaves; homodyne mixing of echo with transmitted signal gives a beat at the Doppler frequency; two outputs a quarter-wave apart (I/Q) show direction, many sensors can ignore people leaving; pure Doppler motion sensing can't see a stationary person; PIR is passive, pyroelectric element responds only to temperature change, Fresnel-type ribbed lens makes zones, dual opposite elements cancel uniform changes; radar best for approach, PIR best for crossing motion, false triggers from rain/plants vs sudden heat changes; header holds motor, toothed belt, carriages on a track, controller; encoder on the motor for position; opens fast then slows; hold-open time typically a few seconds and installer-set, restarted while sensors detect; active-infrared presence sensors project spots and learn the empty floor; threshold safety beam; safety rules in many countries require presence protection; obstruction detected by motor slowing/current rise -> stop and reverse; power failure behaviour depends on model (battery or push-open). Speed profile and motor current graphs are labelled sketches; wave squash labelled hugely exaggerated. No logos, brands, products or people; door and people drawings are generic. Audio: -1.5 dB applied to both Drive copies (long CRF 23 -16.8 dB mean, Short -17.3 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2026-12-31",
+   "long_title": "Automatic Doors Can't See You (How Automatic Doors Really Work)",
+   "short_title": "This Door Can't See You #Shorts",
+   "description": "An automatic door slides open before you touch it, but it has no camera and no idea you're a person. We follow one walk through the door: a tiny radar hearing your echo shift by a couple of hundred hertz, an infrared sensor feeling your warmth, the controller and its timer, and the presence sensors that stop it closing on you.\n\n0:00 It can't see you\n0:19 Follow one walk\n0:37 Step 1: The door\n1:16 Step 2: Noticing you\n3:12 Step 3: Feeling your warmth\n4:22 Step 4: The decision\n5:04 Step 5: In the doorway\n6:28 Step 6: Closing\n6:47 Replay and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a computer add two numbers?\n\n#AutomaticDoors #DopplerEffect #Sensors #HowItWorks #Engineering #Tech101",
+   "short_description": "An automatic door can't see you: a tiny radar above it hears your echo come back a couple of hundred hertz higher as you walk towards it. Stand still and it loses you, so infrared presence sensors watch the doorway too. Watch the full video, \"Automatic Doors Can't See You\", to follow one walk through the door.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #AutomaticDoors #DopplerEffect #HowItWorks #Tech101",
+   "tags": [
+    "how automatic doors work",
+    "automatic door",
+    "automatic door sensor",
+    "Doppler effect",
+    "microwave motion sensor",
+    "radar",
+    "PIR sensor",
+    "passive infrared",
+    "presence sensor",
+    "safety sensor",
+    "sensors explained",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 It can't see you / 0:19 Follow one walk / 0:37 Step 1: The door / 1:16 Step 2: Noticing you / 3:12 Step 3: Feeling your warmth / 4:22 Step 4: The decision / 5:04 Step 5: In the doorway / 6:28 Step 6: Closing / 6:47 Replay and recap",
+   "long_length": "7:38",
+   "short_seconds": 41.9,
+   "drive_date_folder_id": "1iPMnaMvkifgPVR9rKjTTFCdIxDJIUASb",
+   "drive_folder_id": "1fQK9AS-E172a2VyuJ0Z5YQmBsUHTjlk9",
+   "drive_files": {
+    "long": "1Scg4Z0bhd6iZQwM4Qyh_JPpR-CFt9PVU",
+    "short": "1A2RLp9PXv0e7vWgH1d1CfQOEA5Dp7D0K",
+    "thumb": "1gN2G3WtKP3kBCpgb5yjHO1WiOBmwPpsA"
+   },
+   "drive_backup": true
   },
   {
    "n": 61,
@@ -2566,6 +2603,11 @@
   {
    "n": 65,
    "topic": "How do anti-lock brakes (ABS) stop a car skidding? (why a locked wheel slides and can't steer, wheel-speed sensors, the control unit spotting slip, valves pulsing brake pressure many times a second, the buzzing pedal, and why steering still works)",
+   "status": "queued"
+  },
+  {
+   "n": 66,
+   "topic": "How does an optical mouse know how far you moved it? (an LED or laser lighting the desk, a tiny camera taking thousands of pictures a second, comparing frames to measure the shift, and why glass tables confuse it)",
    "status": "queued"
   }
  ],
