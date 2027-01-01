@@ -2587,7 +2587,44 @@
   {
    "n": 61,
    "topic": "How does a computer add two numbers? (logic gates from transistors, binary, a half adder, a full adder, and carries rippling through a chain)",
-   "status": "queued"
+   "status": "made",
+   "format": "myth-buster",
+   "style": "blueprint",
+   "planned_for": "2027-01-01",
+   "claimed_at": "2027-01-01T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2027-01-01 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep61 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed/asserted in src/ep61.py: ripple-carry adds 7+6=1101, 15+1=0000 carry out 1, 7-6 via two's complement (0111+1001+1) = 0001 carry out 1; 2^64 = 18,446,744,073,709,551,616; 2^128 ~ 3.4e38 rows (~340 trillion trillion trillion); 8-bit table 2^16 = 65,536 rows; example 10 ps per column x 64 = 640 ps vs 4 GHz tick = 250 ps (labelled example). Stated facts (hedged): transistor treated as a voltage-controlled switch, high = 1 / low = 0; series = AND, parallel = OR as an idea only (real chips use CMOS pairs); XOR = (A OR B) AND NOT (A AND B); each gate a few transistors; full adder a few dozen transistors; inside the processor numbers are binary, decimal converted for display, decimal formats still stored as bits; FPGAs use small lookup tables for a few bits, never one giant table; overflow recorded in a flag programs can check; gate delay a tiny fraction of a nanosecond in modern chips (diagram hugely exaggerated); carry-lookahead generate (A AND B) / propagate (A XOR B), prefix-tree idea: 8 bits 3 levels, 64 bits about 6 levels, costs more gates; fast adders usually finish within one clock tick, many processors do several additions per tick. No logos, brands, products or people; generic gate and switch diagrams. Audio: -0.5 dB applied to both Drive copies (long CRF 23 -17.0 dB mean, Short -17.3 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2027-01-01",
+   "long_title": "1 + 1 = 10 (How Computers Really Add Numbers)",
+   "short_title": "Inside Your Computer, 1 + 1 = 10 #Shorts",
+   "description": "Your computer adds billions of numbers a second, yet there isn't a single digit inside it: only switches, on or off. We test three myths and build an adder from scratch: logic gates from transistors, binary, a half adder, a full adder, and carries rippling through a chain.\n\n0:00 No digits inside\n0:20 Three myths\n0:41 Step 1: Switches and gates\n2:09 Myth 1: Decimal, like us?\n3:43 Myth 2: A giant table?\n5:16 Step 4: A chain of adders\n6:26 Myth 3: Is adding instant?\n8:00 Scorecard and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does a pacemaker keep a heart beating on time?\n\n#Binary #LogicGates #ComputerScience #HowItWorks #Engineering #Tech101",
+   "short_description": "Inside your computer, 1 + 1 = 10, and that's not a mistake: it counts in binary with switches, and just two logic gates (XOR and AND) add one column. Watch the full video, \"1 + 1 = 10 (How Computers Really Add Numbers)\", to see three myths about computer maths busted.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Binary #LogicGates #HowItWorks #Tech101",
+   "tags": [
+    "how computers add",
+    "binary addition",
+    "logic gates",
+    "half adder",
+    "full adder",
+    "ripple carry adder",
+    "carry lookahead",
+    "transistors",
+    "two's complement",
+    "computer science",
+    "digital electronics",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 No digits inside / 0:20 Three myths / 0:41 Step 1: Switches and gates / 2:09 Myth 1: Decimal, like us? / 3:43 Myth 2: A giant table? / 5:16 Step 4: A chain of adders / 6:26 Myth 3: Is adding instant? / 8:00 Scorecard and recap",
+   "long_length": "8:49",
+   "short_seconds": 42.1,
+   "drive_date_folder_id": "14Yr7OSkwqC6dANJFZLK7i7L2M_0s2W41",
+   "drive_folder_id": "1VXytAPrkQhqdgeN6zzZzDfjX7k1jXFQX",
+   "drive_files": {
+    "long": "1Yt61RhSzZdKx5k9a4guUYhiNbPfOR8CB",
+    "short": "1SS9mAF82jqFHTZdSylWzSaY3rn8wBxbg",
+    "thumb": "1qdzZfs6jzjJMB88u5e0-luobUjVX1zpa"
+   },
+   "drive_backup": true
   },
   {
    "n": 62,
@@ -2612,6 +2649,11 @@
   {
    "n": 66,
    "topic": "How does an optical mouse know how far you moved it? (an LED or laser lighting the desk, a tiny camera taking thousands of pictures a second, comparing frames to measure the shift, and why glass tables confuse it)",
+   "status": "queued"
+  },
+  {
+   "n": 67,
+   "topic": "How does a digital bathroom scale weigh you? (strain gauges that stretch under load, a Wheatstone bridge turning tiny resistance changes into a voltage, an amplifier and A D C, calibration and zeroing, and why standing still matters)",
    "status": "queued"
   }
  ],
