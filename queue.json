@@ -2591,7 +2591,7 @@
   {
    "n": 61,
    "topic": "How does a computer add two numbers? (logic gates from transistors, binary, a half adder, a full adder, and carries rippling through a chain)",
-   "status": "made",
+   "status": "published",
    "format": "myth-buster",
    "style": "blueprint",
    "planned_for": "2027-01-01",
@@ -2628,7 +2628,11 @@
     "short": "1SS9mAF82jqFHTZdSylWzSaY3rn8wBxbg",
     "thumb": "1qdzZfs6jzjJMB88u5e0-luobUjVX1zpa"
    },
-   "drive_backup": true
+   "drive_backup": true,
+   "rtl_long_id": "pleH_xDWXew",
+   "t101d_short_id": "iLbaLHJmIlw",
+   "ig_reel_permalink": "https://www.instagram.com/reel/DhsaPwfoDWU/",
+   "fb_post_link": "https://www.facebook.com/reel/29913017108334498"
   },
   {
    "n": 62,
