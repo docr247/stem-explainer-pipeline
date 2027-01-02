@@ -2633,7 +2633,44 @@
   {
    "n": 62,
    "topic": "How does a pacemaker keep a heart beating on time? (the heart's own electrical timing, sensing each beat, pacing only when needed, leads and electrodes, and batteries that last for years)",
-   "status": "queued"
+   "status": "made",
+   "format": "what-happens-if",
+   "style": "chalk",
+   "planned_for": "2027-01-02",
+   "claimed_at": "2027-01-02T07:23:00+04:00",
+   "attempts": 1,
+   "note": "Made 2027-01-02 by the Tech101 maker run (Drive + log only; uploads are done by a separate task). Logged as Ep62 in 'Tech101 Video Log'. Long-form -> Ravi's Tech Lab, Short -> Tech101Daily (rules of 2026-12-08). Values computed/asserted in src/ep62.py: 70/min x 1440 = 100,800 beats a day; 10 years = ~368 million beats; lower rate 60/min = 1000 ms; example 1 Ah / (10 x 8,766 h) = ~11.4 uA average; simple model E = V^2/R x t = 2.5^2/500 x 0.0004 = 5 uJ, 5 uW at 60/min. Stated facts (hedged): SA node in the right atrium, cells drift to threshold; AV node delay about 0.1 s; P/QRS/T; sinus pauses and heart block; resting sinus rate usually 60-100, junctional escape often ~40-60, ventricular often ~20-40; generator usually below the collarbone, lead via a vein often to the right ventricle, leadless capsules exist; active (screw) or passive (tines) fixation; one electrode senses and paces; example pulse 2.5 V / 0.4 ms, example threshold 0.8 V, output set above threshold with margin; paced beats wide with a spike; pacemaker is not an ICD, many ICDs also pace; sensing of a few mV, sensitivity line, blanking/refractory, over/undersensing; NBG letter code (VVI, AAI, DDD; I = inhibited); DDD example AV delay ~150 ms; accelerometer rate response, some use breathing; lithium battery typically ~5-15 years, generator replaced, leads usually kept, wireless programmer / remote monitoring. No logos, brands, products or people; generic heart, lead and device sketches. Audio: -2.5 dB applied to both Drive copies (long CRF 23 -16.8 dB mean, Short -17.2 dB mean). Thumbnail uploaded directly; long-form and Short copied in via Zapier from the media branch (normal push, no force; cleared after).",
+   "created": "2027-01-02",
+   "long_title": "Your Pacemaker Listens Before It Beats (How Pacemakers Really Work)",
+   "short_title": "Your Pacemaker Listens Before It Beats #Shorts",
+   "description": "A pacemaker doesn't jolt your heart or make every beat: most of the time it just listens, and steps in only when a beat goes missing. We follow one missed heartbeat through the heart's own electrical clock, the leads, the 1-second countdown, dual-chamber pacing and a battery that lasts for years.\n\n0:00 A missed beat\n0:17 The route\n0:37 Step 1: The heart's own clock\n1:45 Step 2: When the timing fails\n2:31 Step 3: The device\n4:07 Step 4: Listening first\n5:33 Step 5: Two chambers and exercise\n6:43 Step 6: Power for years\n7:48 Replay and recap\n\nPart of the Tech 101 series on Ravi's Tech Lab.\nNext episode: How does an e-ink screen show a page with no power?\n\n#Pacemaker #Heart #MedicalTechnology #HowItWorks #Engineering #Tech101",
+   "short_description": "Your pacemaker listens before it beats: it runs a countdown that every natural heartbeat resets, and sends one tiny pulse only when a beat goes missing. Watch the full video, \"Your Pacemaker Listens Before It Beats (How Pacemakers Really Work)\", to follow one missed beat all the way through.\n\nPart of the Tech 101 series on Tech101Daily.\n\n#Shorts #Pacemaker #Heart #HowItWorks #Tech101",
+   "tags": [
+    "how pacemakers work",
+    "pacemaker",
+    "heart pacemaker",
+    "sinoatrial node",
+    "heart block",
+    "ECG",
+    "cardiac pacing",
+    "demand pacing",
+    "dual chamber pacemaker",
+    "leadless pacemaker",
+    "biomedical engineering",
+    "how it works",
+    "Tech 101"
+   ],
+   "chapters": "0:00 A missed beat / 0:17 The route / 0:37 Step 1: The heart's own clock / 1:45 Step 2: When the timing fails / 2:31 Step 3: The device / 4:07 Step 4: Listening first / 5:33 Step 5: Two chambers and exercise / 6:43 Step 6: Power for years / 7:48 Replay and recap",
+   "long_length": "8:44",
+   "short_seconds": 45.4,
+   "drive_date_folder_id": "1dKibf-LPvKIU2B3AtPlt4i3oTje5BzT5",
+   "drive_folder_id": "18YbkbvZKMuUlEqy-Vql7tB13cR4YPZfa",
+   "drive_files": {
+    "long": "1ZkGdsOwyxbJckfwUSh6NCwLt81oFxrXd",
+    "short": "1dWc7n_1ehDkeuhw0DJpHJkYmU7pv2Hj5",
+    "thumb": "1sBcMompikY1SVwVSU58U_aQrfjInZELS"
+   },
+   "drive_backup": true
   },
   {
    "n": 63,
